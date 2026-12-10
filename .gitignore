@@ -17,3 +17,17 @@ models/_indobert_checkpoints/
 models/*.model
 models/*.npy
 models/fasttext_aspects.model*
+# Hugging Face model copies and fine-tuned transformers (hundreds of MB)
+models/hf/
+models/*_finetuned/
+
+# experiment cache and interrupted-run checkpoints
+models/cv_cache.json
+models/*_finetune_resume.pt
+models/*_finetune_resume.tmp
+models/*_pred_cache/
+models/*.partial.npz
+results/*.partial.json
+
+# course brief (distributed by the lecturer; not part of the project)
+NLP final project.pdf

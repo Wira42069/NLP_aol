@@ -1,0 +1,50 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "parameters": 124445189,
+  "trainable_parameters": 43121669,
+  "frozen_word_embeddings": true,
+  "frozen_encoder_layers": "6 of 12",
+  "gradient_checkpointing": true,
+  "max_len": 128,
+  "epochs": 3,
+  "lr": 3e-05,
+  "batch_size": 16,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "train_size": 3776,
+  "val_size": 945,
+  "device": "cpu",
+  "torch_threads": 8,
+  "batching": "length-bucketed",
+  "selection": "best validation Macro-F1 over epochs",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.97,
+      "val_macro_f1": 0.5507,
+      "val_accuracy": 0.636,
+      "epoch_seconds": 965.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6413,
+      "val_macro_f1": 0.6275,
+      "val_accuracy": 0.6815,
+      "epoch_seconds": 1526.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4979,
+      "val_macro_f1": 0.6461,
+      "val_accuracy": 0.6931,
+      "epoch_seconds": 1392.7
+    }
+  ],
+  "best_epoch": 3,
+  "train_seconds_total": 3898.1,
+  "restarts_after_crash": 1,
+  "peak_memory_gb": 3.35,
+  "test_inference_ms_per_review": 67.41,
+  "test_clean_macro_f1": 0.6671,
+  "test_noisy_macro_f1": 0.6362
+}

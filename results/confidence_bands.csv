@@ -1,0 +1,4 @@
+band,confidence_range,n,share_of_test,accuracy
+low,"[0.0, 0.5)",111,0.2114,0.4234
+medium,"[0.5, 0.7)",155,0.2952,0.5871
+high,"[0.7, 1.0)",259,0.4933,0.8069

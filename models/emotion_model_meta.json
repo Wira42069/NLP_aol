@@ -1,0 +1,44 @@
+{
+  "labels": [
+    "anger",
+    "fear",
+    "happy",
+    "love",
+    "sadness"
+  ],
+  "config": {
+    "preset": "raw",
+    "features": "word_char",
+    "model": "logreg",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "train_fraction": 1.0
+  },
+  "config_label": "raw | word_char | logreg(C=1, cw=balanced)",
+  "probability_layer": "temperature scaling, T=0.681 (fitted on 5-fold out-of-fold logits of the training data; predictions unchanged)",
+  "calibration": {
+    "temperature": 0.6812,
+    "fitted_on": "5-fold out-of-fold logits of the 90 % training data (test set not used)",
+    "train_oof_nll_before": 0.8852,
+    "train_oof_nll_after": 0.8441,
+    "test_accuracy": 0.661,
+    "test_mean_confidence_before": 0.597,
+    "test_mean_confidence_after": 0.6953,
+    "ece_before": 0.064,
+    "ece_after": 0.0638
+  },
+  "trained_on": "train+val, 4721 reviews",
+  "cv_macro_f1_mean": 0.6342,
+  "cv_macro_f1_std": 0.0109,
+  "test": {
+    "macro_f1": 0.6318,
+    "macro_f1_ci95": "[0.590, 0.672]",
+    "accuracy": 0.661,
+    "macro_f1_noisy": 0.6051,
+    "ece": 0.0638,
+    "ms_per_review_cpu": 0.258,
+    "model_size_mb": 1.4
+  },
+  "seed": 42,
+  "created": "2026-12-10"
+}

@@ -1,0 +1,1653 @@
+id,clause,aspect,all,source,evidence
+6,mantap paten joss,No aspect detected,[],-,
+16,Produknya baik dan kualitasny good banget,Product Quality,['Product Quality'],fuzzy,kualitasny~kualitasnya
+16,produk sampai ke konsumen dalam kondisi baik,No aspect detected,[],-,
+16,sesuai sih sama harga juga so overall very good lah,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, sesuai"
+20,belanja kedua kalinya,No aspect detected,[],-,
+20,selalu puas,No aspect detected,[],-,
+20,pengiriman lumayan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+20,overall bagus banget,Product Quality,['Product Quality'],lexicon,bagus
+21,Kualitas barang bagus,Product Quality,['Product Quality'],lexicon,kualitas
+21,harga relatif murah,Pricing,['Pricing'],lexicon,"harga, murah"
+21,kiriman super cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon+fuzzy,"kiriman, kiriman~kirim"
+21,response penjual baik,Seller Service,['Seller Service'],lexicon+fuzzy,"penjual, response, response~respons"
+21,recommended seller,Seller Service,['Seller Service'],lexicon,seller
+21,bintang 5,No aspect detected,[],-,
+21,terima kasih yah,No aspect detected,[],-,
+21,semoga SUKSES usaha-nya aamiin,No aspect detected,[],-,
+28,mantap proses pengerjaan dan pengiriman juga barang sesuai dengan deskripsi,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"pengiriman, sesuai"
+36,Pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+36,seller responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"responsif~respons, seller"
+38,seller luar biasa,Seller Service,['Seller Service'],lexicon,seller
+38,packing baik,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+38,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+38,penting nya barang sesuai deskripsi dan berfungsi,Product Quality,['Product Quality'],lexicon,"berfungsi, sesuai"
+38,terima kasih,No aspect detected,[],-,
+55,tidak berfugsi,Product Quality,['Product Quality'],fuzzy,berfugsi~berfungsi
+57,infra red nya jelek suka mental ke mana2,Product Quality,['Product Quality'],lexicon,jelek
+58,Batre tidak sesuai ukuran dan tidak ada nano receiver,Product Quality,['Product Quality'],lexicon,"sesuai, ukuran"
+60,barang error 1,Product Quality,['Product Quality'],lexicon,error
+78,Kualitas chargeran jelek bangettt,Product Quality,['Product Quality'],lexicon,kualitas
+78,baru tiga Hari pakai sudah rusakk,Product Quality,['Product Quality'],fuzzy,rusakk~rusak
+90,Chat tidak di balas,Seller Service,['Seller Service'],lexicon,"balas, chat"
+90,Kuota yang di janjikan 50gb nya tidak masuk,No aspect detected,[],-,
+90,hancur la Parah parah,No aspect detected,[],-,
+97,l2 r2 trigger nya ampas macam ***,No aspect detected,[],-,
+98,jelek,Product Quality,['Product Quality'],lexicon,jelek
+111,keyboard tdk nyala sama sekali,No aspect detected,[],-,
+111,padahal baterai baru dicoba beberapa kali tdk bisa,Product Quality,['Product Quality'],lexicon,baterai
+111,memang lebih murah dari toko lain,Pricing,"['Pricing', 'Seller Service']",lexicon,"murah, toko"
+111,barang tdk bisa sama saja bohong,No aspect detected,[],-,
+123,Proses pesanan dan pengiriman barang cukup cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+123,produk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+123,seller responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"responsif~respons, seller"
+123,sukses dan tetap jaga protokol kesehatan ya seller,Seller Service,['Seller Service'],lexicon,seller
+123,Terima kasih,No aspect detected,[],-,
+147,packing rapih,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+147,fast response,Seller Service,['Seller Service'],lexicon+fuzzy,"response, response~respons"
+147,dan rgbnya juga bagus,Product Quality,['Product Quality'],lexicon,bagus
+147,sangat di rekomendasikan 10/10,No aspect detected,[],-,
+151,Love it,No aspect detected,[],-,
+151,product bagus,Product Quality,['Product Quality'],lexicon,bagus
+151,Worth it,Pricing,['Pricing'],lexicon,worth
+151,Thank you,No aspect detected,[],-,
+157,BAHAN DARI PLASTIK DAN TIDAK KUAT JUGA BUAT MENOPANG LAPTOP,Product Quality,['Product Quality'],lexicon,bahan
+157,INI SIH KUATNYA BUAT TABLET GAISSS,No aspect detected,[],-,
+157,LEBIH BAIK JANGAN BELI YANG INI,No aspect detected,[],-,
+161,packaging gk aman bgt,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+161,bubble wrap tipis alhasil kemasan barang agak penyok pas dateng,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"bubble, kemasan, penyok, tipis, wrap"
+161,thank god barangnya aman,No aspect detected,[],-,
+161,ini official store seharusnya lebih baik lagi,No aspect detected,[],-,
+161,fix min next duh,No aspect detected,[],-,
+166,Produk ini,No aspect detected,[],-,
+166,chip di dalamnya didaur ulang dan dipasang kembali setelah menggiling kata-kata aslinya,No aspect detected,[],-,
+166,Pembeli harap perhatikan Teman-teman,No aspect detected,[],-,
+166,tolong beri perhatian khusus,No aspect detected,[],-,
+179,barang ternyata palsu,Product Quality,['Product Quality'],lexicon,palsu
+190,Sangat kecewa sekali,No aspect detected,[],-,
+190,Produk kakinya goyang tidak rata oglek2,No aspect detected,[],-,
+190,Hati2 jika membeli warna putih,Product Quality,['Product Quality'],lexicon,warna
+190,karena tidak sesuai difoto produk,Product Quality,['Product Quality'],lexicon,sesuai
+190,Barang yg sampai warna coklat,Product Quality,['Product Quality'],lexicon,warna
+190,tapi penjual ngotot meja yg diterima saya itu warna putih sesuai foto dan tidak mau menerima komplain,Seller Service,"['Product Quality', 'Seller Service']",lexicon+fuzzy,"komplain, komplain~komplain, penjual, sesuai, warna"
+190,Saya lihat review beberapa pembeli lainnya juga mengalami hal yg sama seperti saya,No aspect detected,[],-,
+190,dikirimkan warna berbeda dari yang dipesan,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirimkan, warna"
+190,Walaupun saya sudah bertanya dulu di msg memastikan sebelum membeli dan menulis pesan sewaktu order,No aspect detected,[],-,
+190,percuma saja,No aspect detected,[],-,
+195,barang sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+195,bagus dan cepat sampai,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"bagus, cepat"
+237,kecewa,No aspect detected,[],-,
+237,kok brg rusak dikirim,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, rusak"
+237,di chat lama responnya sampai batas waktu otomatis habis,Seller Service,['Seller Service'],lexicon+fuzzy,"chat, responnya, responnya~respons"
+237,padahal sdh langganan lama ditoko ini,No aspect detected,[],-,
+244,pesen apa dikasih apa,No aspect detected,[],-,
+244,kecewa bgt,No aspect detected,[],-,
+259,Retak,Product Quality,['Product Quality'],lexicon,retak
+259,padahal sudah pakai asuransi,No aspect detected,[],-,
+259,sangat kecewaaa,No aspect detected,[],-,
+267,kualitas main amat buruk,Product Quality,['Product Quality'],lexicon,kualitas
+272,barang tidak berfungsi/tidak bisa jalan,Product Quality,['Product Quality'],lexicon,berfungsi
+291,bocor payahlah ga di periksa dulu,Packaging,['Packaging'],lexicon,bocor
+304,Jualan kok ngotottt,No aspect detected,[],-,
+304,nggak laku toko nya bang,Seller Service,['Seller Service'],lexicon,toko
+324,Suka banget ama slamenya,No aspect detected,[],-,
+324,bonusnya byk,No aspect detected,[],-,
+324,Pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+324,semoga makin sukses seller,Seller Service,['Seller Service'],lexicon,seller
+333,mantap banget recomend,No aspect detected,[],-,
+333,barang yg diterima sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+334,okeeee siiipps,No aspect detected,[],-,
+334,kereeennn abis utk tempatbhotwhealsnya gan,No aspect detected,[],-,
+340,barangnya kerennnn banget,No aspect detected,[],-,
+340,sayangnya bungkusnya hanya plastik biasa,Packaging,['Packaging'],lexicon,bungkusnya
+340,shg terkesan kurang premium overall kuereennnn terimakasih,No aspect detected,[],-,
+342,Kualitas oke sesuai harga,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, kualitas, sesuai"
+342,tapi keren parah,No aspect detected,[],-,
+358,Untuk jar bahannya bagus,Product Quality,['Product Quality'],lexicon,bahannya
+358,bahan2 yg lain lumayan,Product Quality,['Product Quality'],fuzzy,bahan2~bahan
+358,Namun untuk tutup jar pita tlg diperhatikan lubangnya terlalu besar,No aspect detected,[],-,
+358,gampang ditarik smp lepas,No aspect detected,[],-,
+358,tp terbalik dgn tutupnya stick yg kekecilan lobangnya,No aspect detected,[],-,
+358,stick plastik g bisa masuk,No aspect detected,[],-,
+358,akhirnya hrs diganti tutup stick jd tutup pita,No aspect detected,[],-,
+358,tp y pe er ngerjainnya krn udh keiket kecil2 gt kan,No aspect detected,[],-,
+358,maaf agak panjang reviewnya,No aspect detected,[],-,
+358,untuk yang lain bagus,Product Quality,['Product Quality'],lexicon,bagus
+361,Sy order 5pcs dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+361,cuma 4,No aspect detected,[],-,
+361,Krn weekend senin sy Baru Cek system sdh close,No aspect detected,[],-,
+361,ini penjual penipu Krn ditanya tdk mau jawab,Seller Service,['Seller Service'],lexicon,"ditanya, penjual"
+361,padahal dia online,No aspect detected,[],-,
+370,mobil bukan asli hot wheels,No aspect detected,[],-,
+370,sy kira aslinya,No aspect detected,[],-,
+372,barangku kapan datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+372,gua uda lama nunggu,No aspect detected,[],-,
+372,males gua beli lagi,No aspect detected,[],-,
+379,barang tidak terkirim ke pembeli dan minta di kirim ulang,Shipping/Delivery,['Shipping/Delivery'],lexicon,"kirim, terkirim"
+379,tetapi toko menolak,Seller Service,['Seller Service'],lexicon,toko
+385,Terimakasih,No aspect detected,[],-,
+385,barang sdh diterima dan sudah dicoba rasanya enak,Product Quality,['Product Quality'],lexicon,"enak, rasanya"
+388,harga murah kualitas produk sangat baik,Pricing,"['Product Quality', 'Pricing']",lexicon,"harga, kualitas, murah"
+390,mantap barang ori,Product Quality,['Product Quality'],lexicon,ori
+390,packing oke,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+390,harga promo muraj,Pricing,['Pricing'],lexicon,"harga, promo"
+390,sering sering aja promo ya,Pricing,['Pricing'],lexicon,promo
+398,Kualitas kurmanya top,Product Quality,['Product Quality'],lexicon,kualitas
+398,Dagingnya tebal dan lembut,Product Quality,['Product Quality'],lexicon,"lembut, tebal"
+398,Packing bagus,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+398,setelah tutup box dibuka kurma masih dibungkus plastik,Packaging,['Packaging'],lexicon,"box, dibungkus"
+398,Mau order lagi,No aspect detected,[],-,
+443,Ga akan bl lg dsni Thx,No aspect detected,[],-,
+443,Saya kecewa,No aspect detected,[],-,
+454,baru diminum sedikit,No aspect detected,[],-,
+454,besoknya udah basi :(,No aspect detected,[],-,
+458,sepertinya bukan gepuk fresh,No aspect detected,[],-,
+458,rasanya gak enak dan 3 hari kemudian dah berjamur,Product Quality,['Product Quality'],lexicon,"enak, rasanya"
+458,sayang bgt,No aspect detected,[],-,
+458,padahal beli banyak dibuang semua deh,No aspect detected,[],-,
+470,Roti keras gak enak,Product Quality,['Product Quality'],lexicon,enak
+477,beli 2 ga ada yg enak,Product Quality,['Product Quality'],lexicon,enak
+477,jauh banget sama kota hoedjan,No aspect detected,[],-,
+481,keras gak ada rasa,Product Quality,['Product Quality'],lexicon,rasa
+489,lama banget sampenya,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampenya
+489,pas nyampe jamuran gini haduuh,Shipping/Delivery,['Shipping/Delivery'],lexicon,nyampe
+489,parah deh,No aspect detected,[],-,
+492,emang rasanya kaya basi apa gimana,Product Quality,['Product Quality'],lexicon,rasanya
+492,kok gini amat kaya bau tong sampah,No aspect detected,[],-,
+495,Rasanya ngadi2 sumpah,Product Quality,['Product Quality'],lexicon,rasanya
+495,kayak pake saos sambel,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+495,kyk gapake gochujang & gochugaru,No aspect detected,[],-,
+495,Yang biasa makan kimchi asli korea pasti gaakan suka,No aspect detected,[],-,
+495,Pengiriman super lelet pesen hr rabu br dtg hari minggu gils,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+496,KURANG MELAYANI,No aspect detected,[],-,
+507,Respon dan pengiriman cepat,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"pengiriman, respon, respon~respons"
+507,Packing rapi,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+507,recommended seller,Seller Service,['Seller Service'],lexicon,seller
+529,enak banget,Product Quality,['Product Quality'],lexicon,enak
+529,bikin ketagihan,No aspect detected,[],-,
+542,barang tidak diterima,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+542,tidak ada yang bertanggung jawab,No aspect detected,[],-,
+542,pertama kali belanja di sini langsung dikecewain,No aspect detected,[],-,
+547,bukan dendeng daging sapi asli,No aspect detected,[],-,
+547,semacam campuran,No aspect detected,[],-,
+549,masih mentah,No aspect detected,[],-,
+559,Beli 2 kotak isi total 20 buah pie terdapat 5 buah pie yang sudah jamuran,No aspect detected,[],-,
+559,Padahal paket langsung dibuka sesaat setelah diantar kurir dan expire date juga masih 1 bulan lebih,Shipping/Delivery,['Shipping/Delivery'],lexicon,"kurir, paket"
+559,Coba cek ulasan,No aspect detected,[],-,
+559,banyak pembeli juga mengalami kendala pie berjamur,No aspect detected,[],-,
+559,Jelek sekali kontrol kualitas pie susu ini,Product Quality,['Product Quality'],lexicon,"jelek, kualitas"
+559,Kasian reputasi toko ini ikutan rusak gara-gara produk yang tidak dijaga reputasinya oleh pemilik produk,Seller Service,"['Product Quality', 'Seller Service']",lexicon,"rusak, toko"
+559,Maaf ya kaka penjual,Seller Service,['Seller Service'],lexicon,penjual
+559,ini ulasan jujur,Seller Service,['Seller Service'],lexicon,jujur
+559,Mungkin bisa disampaikan kepada produsen produk agar memperbaiki kontrol kualitas produknya,Product Quality,['Product Quality'],lexicon,kualitas
+563,free canister ga dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+563,payah kecewah dah males beli disini,No aspect detected,[],-,
+569,Gak sesuai gambar disitu gulanya yg hijau kenapa dikirimnya yang kuning sih beda mereka harganya rasanya juga beda lbh enak yg hijau kenapa begini tokped jd pengguna baru malah nyesel,Product Quality,"['Shipping/Delivery', 'Product Quality', 'Pricing']",lexicon,"dikirimnya, enak, harganya, rasanya, sesuai"
+595,Penjual responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"penjual, responsif~respons"
+595,gercep ada spidol ga nyata langsung dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+595,Thank u so muchh,No aspect detected,[],-,
+619,kecewa dan sangat kecewa,No aspect detected,[],-,
+619,pertama belanja sdh salah belanja ke dua berharap ada perubahan,No aspect detected,[],-,
+619,tp ttp salah,No aspect detected,[],-,
+629,Kecewa beli di sini,No aspect detected,[],-,
+629,order gunting,No aspect detected,[],-,
+629,tp tidak di kirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+629,kata ya kalau order untuk ke 2 kali ya bakal dikirim nyala nya zonkkkkkkk,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+641,sangat buruk dan kecewa pakingan gak rapih,Packaging,['Packaging'],lexicon+fuzzy,pakingan~packing
+641,cuma pake bubble warp aja jadi pas paket sampe udah sobek,Shipping/Delivery,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"bubble, paket, pake~paket, sampe"
+649,Respon jelek,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+655,Minta yg pink,No aspect detected,[],-,
+655,dikirim yg biru,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+655,terus Dapet yang penyok :( kecewa banget ih,Packaging,['Packaging'],lexicon,penyok
+667,barangnya tidak ada di kemasan,Packaging,['Packaging'],lexicon,kemasan
+676,Minta warna putih dikasih hijau,Product Quality,['Product Quality'],lexicon,warna
+676,Seller banyak alasan babibu,Seller Service,['Seller Service'],lexicon,seller
+695,Real pict,No aspect detected,[],-,
+695,real spek,No aspect detected,[],-,
+695,packing rapih dan sangat aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+695,walaupun kertas printer thermal,No aspect detected,[],-,
+695,tp dikasih label fragile,No aspect detected,[],-,
+695,sellernya recomended sekali mantaaabbbss,Seller Service,['Seller Service'],lexicon,sellernya
+697,Merek pena favoritt murah,Pricing,['Pricing'],lexicon,murah
+697,tintanya nyata,No aspect detected,[],-,
+697,ga pernah macet,No aspect detected,[],-,
+697,selalu smooth klo buat nulis,No aspect detected,[],-,
+698,Waaah seneng bgt beli peralatan tulis di Joyko lengkaaap,No aspect detected,[],-,
+698,barangnya bagus semua,Product Quality,['Product Quality'],lexicon,bagus
+698,harga terjangkau,Pricing,['Pricing'],lexicon,"harga, terjangkau"
+698,sellernya fast respon,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons, sellernya"
+698,anak2 happy,No aspect detected,[],-,
+698,top deh pokoknya,No aspect detected,[],-,
+699,mantappppppppppppppppppppppppppppppppp,No aspect detected,[],-,
+721,terbaik lah pokoknya,No aspect detected,[],-,
+721,packing lakban doang rapih banget keren,Packaging,['Packaging'],lexicon+fuzzy,"lakban, packing, packing~packaging"
+721,lakbannya juga rekat banget,Packaging,['Packaging'],lexicon,lakbannya
+728,rekomendasi bangett toko ini kiriman cepat,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"kiriman, kiriman~kirim, toko"
+728,insya Alloh langganan,No aspect detected,[],-,
+735,barang tidak sampai,No aspect detected,[],-,
+735,tdk ada solusi,No aspect detected,[],-,
+736,Patah2 dan barang nekas di buka dari packaging nya,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+762,HIGHLY NOT RECOMENDED SELLER,Seller Service,['Seller Service'],lexicon,seller
+762,pesan apa yang dikirim apa,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+762,tidak ada itikad baik tanggung jawab dr seller,Seller Service,['Seller Service'],lexicon,"seller, tanggung"
+762,mohon teman2 yang lain agar lebih berhati2 ya,No aspect detected,[],-,
+763,Waktu sampai nya lakban Tokopedia di saya sangat lama,Packaging,['Packaging'],lexicon,lakban
+763,ketika saya tanyakan malah di suruh komplain,Seller Service,['Seller Service'],lexicon+fuzzy,"komplain, komplain~komplain"
+763,pelayanan nya buruk,Seller Service,['Seller Service'],lexicon,pelayanan
+763,admin yang bagian chatting nya sangat buruk dalam melayani Customer,Seller Service,['Seller Service'],lexicon,admin
+768,Kendaraan menjadi kinclong kembali Mantap,No aspect detected,[],-,
+802,mantap,No aspect detected,[],-,
+802,sesuai pesanan,Product Quality,['Product Quality'],lexicon,sesuai
+802,pengantaran cepatProduk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+803,Produk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+803,Kualitas produk bagus,Product Quality,['Product Quality'],lexicon,kualitas
+803,karetnya tebal,Product Quality,['Product Quality'],lexicon,tebal
+803,buatannya rapi & halus,Packaging,['Packaging'],lexicon+fuzzy,"rapi, rapi~rapih"
+803,thanks seller for flash sale,Seller Service,['Seller Service'],lexicon,seller
+814,mudah copot,No aspect detected,[],-,
+814,tidak lengket di kaca mobil atau spion,No aspect detected,[],-,
+815,barang datang aja gak sesuai ukuran,Product Quality,['Product Quality'],lexicon,"sesuai, ukuran"
+823,saya sangat kecewa belanja di toko ini,Seller Service,['Seller Service'],lexicon,toko
+823,respon penjual cuek,Seller Service,['Seller Service'],lexicon+fuzzy,"penjual, respon, respon~respons"
+823,tanggapan lama,Seller Service,['Seller Service'],lexicon+fuzzy,"tanggapan, tanggapan~tanggap"
+823,begitu datang barang tumpah basah,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+823,satu minggu baru datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+823,tidak tau di kirim nya lama atau di pengiriman nya lama,Shipping/Delivery,['Shipping/Delivery'],lexicon,"kirim, pengiriman"
+831,packing nya bocor,Packaging,['Packaging'],lexicon+fuzzy,"bocor, packing, packing~packaging"
+831,oli kemana mana kecewa,No aspect detected,[],-,
+840,sangat kecewa,No aspect detected,[],-,
+840,barang rejectan di jual,No aspect detected,[],-,
+840,pelayanan sangat buruk,Seller Service,['Seller Service'],lexicon,pelayanan
+840,kya ga butuh uang,No aspect detected,[],-,
+840,respon buruk parah,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+840,kalo barang ga ada bisa konfirmasi dlu,No aspect detected,[],-,
+840,gak asal kirim yg dibeli apa yg dikirim apa,Shipping/Delivery,['Shipping/Delivery'],lexicon,"dikirim, kirim"
+841,gak sesuai dgn pesanan dan pengiriman pengganyian produl tanpa konfirmasi,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"pengiriman, sesuai"
+854,Kondisi barang rusak,Product Quality,['Product Quality'],lexicon,rusak
+854,karena packingnya asal-asalan,Packaging,['Packaging'],lexicon+fuzzy,"packingnya, packingnya~packaging"
+860,bohong,No aspect detected,[],-,
+860,Sama sekali tidak manjur,No aspect detected,[],-,
+887,Produk original,Product Quality,['Product Quality'],lexicon,original
+887,Bikin helm saya makin keren,No aspect detected,[],-,
+887,Jadi tambah rapih,Packaging,['Packaging'],lexicon+fuzzy,"rapih, rapih~rapi"
+892,Mudah Dibersihkan,No aspect detected,[],-,
+892,Sedotannya Kuat,No aspect detected,[],-,
+892,Kabel Listrik Panjang,No aspect detected,[],-,
+892,Harganya Murah,Pricing,['Pricing'],lexicon,"harganya, murah"
+892,produk berkualitas,No aspect detected,[],-,
+892,tks baseus,No aspect detected,[],-,
+915,good Ban jadi hitam kembali Mantap,No aspect detected,[],-,
+918,Ban jadi hitam kembali Mantap,No aspect detected,[],-,
+922,barang gak dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+922,gak usah ngadain flash sale kalau gak ada stok,No aspect detected,[],-,
+945,Baranh tidak dikirim Penipuan,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+964,barang sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+964,packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+964,pengiriman dan pengemasan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,"cepat, pengiriman"
+964,blm dicoba,No aspect detected,[],-,
+964,semoga cocok,No aspect detected,[],-,
+973,cepet bgt sampai,No aspect detected,[],-,
+973,packing termat sangat aman dan TDK bocor,Packaging,['Packaging'],lexicon+fuzzy,"bocor, packing, packing~packaging"
+973,bubble wrap tebellll sekali,Packaging,['Packaging'],lexicon,"bubble, wrap"
+973,blm dicoba semoga bermanfaat dengan baik,No aspect detected,[],-,
+975,Packing sangat baik,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+975,Buble warp sangat tebal,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"buble~bubble, tebal"
+975,Pengemasan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+975,pengiriman kurir standar,Shipping/Delivery,['Shipping/Delivery'],lexicon,"kurir, pengiriman"
+975,Produk masih segel,Packaging,['Packaging'],lexicon,segel
+975,Exp msh lama,No aspect detected,[],-,
+975,Terima kasih,No aspect detected,[],-,
+981,Pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+981,barang aman,No aspect detected,[],-,
+981,tidak bocor,Packaging,['Packaging'],lexicon,bocor
+981,seller fast respons,Seller Service,['Seller Service'],lexicon+fuzzy,"respons, respons~response, seller"
+1001,semprotannya tidak berfungsi,Product Quality,['Product Quality'],lexicon,berfungsi
+1001,sangat mengecewakan,No aspect detected,[],-,
+1006,Pelayanannya yang sangat mengecewakan,Seller Service,['Seller Service'],lexicon,pelayanannya
+1006,padahal gojek instant,No aspect detected,[],-,
+1006,tp besoknya baru dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+1006,di chat balasnya lama bangett,Seller Service,['Seller Service'],lexicon,"balasnya, chat"
+1006,no rekomen kl yg buru2,No aspect detected,[],-,
+1012,Cupang tidak sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+1019,kecewa gw belanja di sini gak amanah seller nya gw pesen 3 yg di kirim,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"amanah, kirim, seller"
+1019,cuma 2 gak seberapa sih harga nya,Pricing,['Pricing'],lexicon,harga
+1019,tapi gak jujur yg jual nya,Seller Service,['Seller Service'],lexicon,jujur
+1019,moga berkah aja dah lu dagang dari hasil gak jujur,Seller Service,['Seller Service'],lexicon+fuzzy,jujur
+1022,maaf saya kasih bintang 1 karena penilaian saya tergantung efektifitas produk yg saya beli,No aspect detected,[],-,
+1022,ini gada efek sama sekali udh smpe hbis saya pakainya,Shipping/Delivery,['Shipping/Delivery'],fuzzy,smpe~sampe
+1023,tidak berfungsi sama sekali,Product Quality,['Product Quality'],lexicon,berfungsi
+1023,produk nya,No aspect detected,[],-,
+1023,kutu tetap masih ada&tidak mati,Product Quality,['Product Quality'],lexicon,mati
+1023,kecewa saya tdk sesuai speak nya,Product Quality,['Product Quality'],lexicon,sesuai
+1034,Tetap kecewa,No aspect detected,[],-,
+1034,barang yang sampai ke kostumer sudah bocor,Packaging,['Packaging'],lexicon,bocor
+1034,walau alasannya rusak di ekpedisinya ckck,Product Quality,"['Product Quality', 'Shipping/Delivery']",lexicon+fuzzy,"ekpedisinya~ekspedisi, rusak"
+1038,orng nnya responnya jutek bgt,Seller Service,['Seller Service'],lexicon+fuzzy,"responnya, responnya~respons"
+1038,biasa aja kali,No aspect detected,[],-,
+1038,saya cm bertanya ga ngajak debat,No aspect detected,[],-,
+1038,sombong bgt penjual kyak bgini,Seller Service,['Seller Service'],lexicon,penjual
+1040,chat ga di baca pdhl online,Seller Service,['Seller Service'],lexicon,chat
+1040,salah pengiriman,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1040,tp ga ada tanggung jawab sama sekali,Seller Service,['Seller Service'],lexicon,tanggung
+1040,kaka mau ak doain bangkrut ga tokonya,Seller Service,['Seller Service'],lexicon,tokonya
+1040,lain kali jangan kek gitu lah GA BERKAH NANTI REJEKINYA,No aspect detected,[],-,
+1054,Bangke sampe Rumah mati semua,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"mati, sampe"
+1054,Jangan beli disini,No aspect detected,[],-,
+1063,di chat minta pengiriman instan,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"chat, pengiriman"
+1063,jawabanya menyanggupi,No aspect detected,[],-,
+1063,tp setelah di bayar,No aspect detected,[],-,
+1063,ngga di kirim2,Shipping/Delivery,['Shipping/Delivery'],fuzzy,kirim2~kirim
+1063,kalo overload knp nyanggupin,No aspect detected,[],-,
+1063,kacau nih bikin kapok,No aspect detected,[],-,
+1077,Pelayanan cpt,Seller Service,['Seller Service'],lexicon,pelayanan
+1077,packing rapi,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1077,pokokny toko ini the best deh,Seller Service,['Seller Service'],lexicon,toko
+1078,joooosssss gandooosss,No aspect detected,[],-,
+1078,pengiriman rapih & cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon+fuzzy,pengiriman
+1080,mantap proses dan pengiriman sangat cepat pokonya puas,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1080,dah gitu aja,No aspect detected,[],-,
+1110,bagus sekali kualitas sisirnya,Product Quality,['Product Quality'],lexicon,"bagus, kualitas"
+1110,tombolnya mudah dipencet sehingga bulu gampang lepas,No aspect detected,[],-,
+1110,kucing saya juga suka banget tiap disisir sampe merem melek,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+1124,Sangat kecewa harga mahal,Pricing,['Pricing'],lexicon,"harga, mahal"
+1124,keong nya sangat kecil,No aspect detected,[],-,
+1124,tolong jangan sampai tertipu dengan gambar,No aspect detected,[],-,
+1140,kucingnya muntah muntah,No aspect detected,[],-,
+1198,zooonk,No aspect detected,[],-,
+1198,produk ini tdk ada dlm paket yg sy order,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+1198,kecewa sm toko ini,Seller Service,['Seller Service'],lexicon,toko
+1215,service mengecewakan,Seller Service,['Seller Service'],lexicon,service
+1215,sekali kecewa pasti saya kasi bintang 1 terus,No aspect detected,[],-,
+1243,Hadiah Tempat Minum Lipatnya Mana,No aspect detected,[],-,
+1243,Qoq Tidak Ada,No aspect detected,[],-,
+1243,Memang Ada Tulisan: Selama Persediaan Masih Ada,No aspect detected,[],-,
+1243,Tapi Kalau Hadiahnya sudah tidak ada Jangan ditampilkan lagi,No aspect detected,[],-,
+1243,itu namanya Pembohongan,No aspect detected,[],-,
+1243,Sudah Harganya tidak sesuai,Pricing,"['Product Quality', 'Pricing']",lexicon,"harganya, sesuai"
+1243,Hadiahnya tidak ada lagi,No aspect detected,[],-,
+1245,lucu,No aspect detected,[],-,
+1245,katanya di proses ke toko cabang,Seller Service,['Seller Service'],lexicon,toko
+1245,tapi malah ujung nya di kirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+1245,padahal saya,No aspect detected,[],-,
+1245,cuma mau ganti alamat penerima,No aspect detected,[],-,
+1245,repot sekali toko ini hanya untuk cancel pembelian saja di bikin ribet,Seller Service,['Seller Service'],lexicon,toko
+1254,BELI PEPSODENT PAKET 4 PCS,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+1254,TAPI YG DIKIRIM 2,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+1254,DI COMPLAIN MALAH MINTA VIDEO UNBOXING,No aspect detected,[],-,
+1254,GUE TAU ISINYA KURANG KARNA GUE BUKA PAKETNYA,Shipping/Delivery,['Shipping/Delivery'],lexicon,paketnya
+1254,WEY KALO GUE TAU ISI PAKETNYA KURANG UDAH GUE BUAT VIDEO DARI AWAL,Shipping/Delivery,['Shipping/Delivery'],lexicon,paketnya
+1273,recommended seller,Seller Service,['Seller Service'],lexicon,seller
+1273,barang udah sampai,No aspect detected,[],-,
+1273,packing rapih,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1273,barang sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+1273,thanks ya,No aspect detected,[],-,
+1290,Pesan kemarin sore,No aspect detected,[],-,
+1290,hari ini uda sampai,No aspect detected,[],-,
+1290,packing super aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1290,dobel bubble wraps+dus mantapppp,Packaging,['Packaging'],lexicon+fuzzy,"bubble, dus, wraps~wrap"
+1290,Nanti saya edit ulasannya,No aspect detected,[],-,
+1290,kalau sudah coba,No aspect detected,[],-,
+1290,terima kasih,No aspect detected,[],-,
+1306,beli twinpack yg di kirim cm 1,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+1306,mohon tanggung jawab nya ka,Seller Service,['Seller Service'],lexicon,tanggung
+1306,karena saya bayar dengan harga twinpack,Pricing,['Pricing'],lexicon,harga
+1318,Sy pesan 1 shampoo dan 2 body wash,No aspect detected,[],-,
+1318,Yg sy terima hanya 2 body wash,No aspect detected,[],-,
+1318,Shampoo tdk sy terima,No aspect detected,[],-,
+1318,Salah sy tdk membuat video unboxing (karena percaya sj dgn seller official),Seller Service,['Seller Service'],lexicon,seller
+1318,Win win solution sy berikan bintang 1,No aspect detected,[],-,
+1318,Terima ksh,No aspect detected,[],-,
+1321,Cukup sy yg di rugikan,No aspect detected,[],-,
+1321,krn brg yg dtg sy tdk vidio in,No aspect detected,[],-,
+1321,orderan sy ada 3 Yg dtg,No aspect detected,[],-,
+1321,cuma 2,No aspect detected,[],-,
+1321,tp gift dpt 3 Brg uda mahal,Pricing,['Pricing'],lexicon,mahal
+1321,di komplen pun gak bs,Seller Service,['Seller Service'],fuzzy,komplen~komplain
+1324,barang datang tidak lengkap,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+1324,yidak akan pernah belanja lagi di toko remi loreal,Seller Service,['Seller Service'],lexicon,toko
+1332,terima kasih barang sudah di terima,No aspect detected,[],-,
+1332,tapi lain kali tolong di packing yang baik,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1332,soalnya yang saya terima hanya 1/2 aja,No aspect detected,[],-,
+1333,baunya pasaran,No aspect detected,[],-,
+1333,prtama kali pakai semua orang sekitar gue sakit kepala,No aspect detected,[],-,
+1333,jangan trlalu expektasi tinggi,No aspect detected,[],-,
+1333,rugi kalian harga segitu,Pricing,['Pricing'],lexicon,harga
+1335,kemasan hancurrr pecah berantakan,Packaging,"['Product Quality', 'Packaging']",lexicon,"kemasan, pecah"
+1335,ga jadi kepakai,No aspect detected,[],-,
+1335,ssmoga kedepannya lebih safety lagi packingnya,Packaging,['Packaging'],lexicon+fuzzy,"packingnya, packingnya~packaging"
+1338,Sdh claim percuma tidak ada prnggantian dan tgg jwb,No aspect detected,[],-,
+1338,pihak dettol blg kesalahan pengirim,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pengirim~pengiriman
+1338,dan byr insurance pun percuma tdk di ganti jg cape deh,No aspect detected,[],-,
+1347,bagus,Product Quality,['Product Quality'],lexicon,bagus
+1347,packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1354,produk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+1354,seller ramah & barang langsung dikirim,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"dikirim, ramah, seller"
+1364,Kualitas mantap,Product Quality,['Product Quality'],lexicon,kualitas
+1364,pengiriman sangat cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1364,Luar biasa,No aspect detected,[],-,
+1372,produk bagus,Product Quality,['Product Quality'],lexicon,bagus
+1372,paking aman rapi,Packaging,['Packaging'],lexicon+fuzzy,paking~packing
+1372,respon kirim cepat,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"kirim, respon, respon~respons"
+1375,barang sesuai Terima kasih,Product Quality,['Product Quality'],lexicon,sesuai
+1391,paketnya datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,paketnya
+1391,cuman bungkusnya doang,Packaging,['Packaging'],lexicon,bungkusnya
+1391,barangnya sudah nda ada,No aspect detected,[],-,
+1397,barang yang di gambar itu sudah saya bereskan ulang,No aspect detected,[],-,
+1397,lem balon nya gak ada,No aspect detected,[],-,
+1397,sudah dikomplain ke pihak tokopedia,No aspect detected,[],-,
+1397,biaya nya sudah kembali ke saya,Pricing,['Pricing'],lexicon,biaya
+1397,tapi tetep ada rasa kecewa karna penjual lagi� tidak menginformasikan ketersediaan barang dan saya lagi perlu banget,Product Quality,"['Product Quality', 'Seller Service']",lexicon,"penjual, rasa"
+1397,maaf dikasih rate segitu,No aspect detected,[],-,
+1425,Barang tidak dikirimkan,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirimkan
+1428,kardus bekas dijual,Packaging,['Packaging'],lexicon,kardus
+1428,itupun masih rusak susu nya,Product Quality,['Product Quality'],lexicon,rusak
+1431,ga amanah,Seller Service,['Seller Service'],lexicon,amanah
+1455,bagus banget,Product Quality,['Product Quality'],lexicon,bagus
+1455,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1455,seller ramah tooop,Seller Service,['Seller Service'],lexicon,"ramah, seller"
+1467,mantabbbb,No aspect detected,[],-,
+1467,barang bagus dan berkuslitass,Product Quality,['Product Quality'],lexicon,bagus
+1467,topp dahhh,No aspect detected,[],-,
+1482,Top Bgt,No aspect detected,[],-,
+1501,Admin toko ini tdk punya sopan santun,Seller Service,['Seller Service'],lexicon,"admin, toko"
+1501,bukannya cari solusi msalah,No aspect detected,[],-,
+1501,ini malah emosional dan hina pembeli,No aspect detected,[],-,
+1501,gk pnya etika dan gk sekolah x,No aspect detected,[],-,
+1515,lilinnya kecil tdk,No aspect detected,[],-,
+1515,sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+1515,pdhl sy perlu angka 1 yg sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+1515,buat nemenin angka yg lainnya,No aspect detected,[],-,
+1556,mantap sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+1556,cepat sampai,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+1556,kualitas cakep juga,Product Quality,['Product Quality'],lexicon,kualitas
+1557,Adminnya ramah bgt asli,Seller Service,['Seller Service'],lexicon,"adminnya, ramah"
+1557,nanya apa aja dijawabnya gercep bgt,No aspect detected,[],-,
+1570,sudah dipasang & bagus deh,Product Quality,['Product Quality'],lexicon,bagus
+1576,besi pengganjal ga ada,No aspect detected,[],-,
+1576,jd ga bisa mengunci,No aspect detected,[],-,
+1585,ternyata lem pipa,No aspect detected,[],-,
+1585,tidak begitu rekat ngelem sepatu,No aspect detected,[],-,
+1585,sangat kecewa,No aspect detected,[],-,
+1594,sangat tipis,Product Quality,['Product Quality'],lexicon,tipis
+1594,kecewa sekali,No aspect detected,[],-,
+1601,Memang filter showerhead ini tidak disebutkan mereknya,No aspect detected,[],-,
+1601,Jd tidak bs dikatakan palsu,Product Quality,['Product Quality'],lexicon,palsu
+1601,Tp saya agak kecewa,No aspect detected,[],-,
+1601,Silahkan dicoba sendiri aja,No aspect detected,[],-,
+1601,Mungkin saya salah,No aspect detected,[],-,
+1602,Kecewa bgt,No aspect detected,[],-,
+1602,sudah packing nya kurang aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1602,expedisi juga asal-asalan,Shipping/Delivery,['Shipping/Delivery'],fuzzy,expedisi~ekspedisi
+1602,Produknya cacat,Product Quality,['Product Quality'],lexicon,cacat
+1602,ada bekas baut nya udah dibuka,No aspect detected,[],-,
+1602,padahal brg baru,No aspect detected,[],-,
+1602,Trus di body nya ada bekas lecet dan tombol power nya patah pula lagi,No aspect detected,[],-,
+1621,low quality,Product Quality,['Product Quality'],lexicon,quality
+1621,harga nggak berbohong,Pricing,['Pricing'],lexicon,harga
+1626,ga bagus,Product Quality,['Product Quality'],lexicon,bagus
+1626,ga ada kuat2nya lem apaan,No aspect detected,[],-,
+1628,sangat terlalu mahal,Pricing,['Pricing'],lexicon,mahal
+1628,kualitas lem sama seperti aibon,Product Quality,['Product Quality'],lexicon,kualitas
+1643,sepatu nya BUKAN KULIT,No aspect detected,[],-,
+1660,no comment deh,No aspect detected,[],-,
+1660,udh berkali kali beli cat ini,No aspect detected,[],-,
+1660,TOP BGT,No aspect detected,[],-,
+1678,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1678,packingan double,Packaging,['Packaging'],lexicon+fuzzy,"packingan, packingan~packing"
+1678,barang mantab,No aspect detected,[],-,
+1678,lgsg di coba n maknyus,No aspect detected,[],-,
+1678,top dah,No aspect detected,[],-,
+1679,mantap Gan,No aspect detected,[],-,
+1679,Produk Original,Product Quality,['Product Quality'],lexicon,original
+1679,Barang Sesuai Deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+1679,Produk berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+1689,Barang nya sampai dengan selamat,No aspect detected,[],-,
+1689,sudah di coba dan lumayan bagus sesuai harga,Product Quality,"['Product Quality', 'Pricing']",lexicon,"bagus, harga, sesuai"
+1689,next akan beli lagi alat yang lainnya,No aspect detected,[],-,
+1689,Packaging aman dan bagus,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+1696,makin butek,No aspect detected,[],-,
+1696,jangan beli guys,No aspect detected,[],-,
+1731,produk murah,Pricing,['Pricing'],lexicon,murah
+1731,sampai dengan selamat,No aspect detected,[],-,
+1731,dan wrapnya tebel,Packaging,['Packaging'],lexicon,wrapnya
+1731,biar bintang yg bicara,No aspect detected,[],-,
+1734,mantab barang susuai pesanan tepat waktu,Product Quality,['Product Quality'],fuzzy,susuai~sesuai
+1738,Mantaapp,No aspect detected,[],-,
+1738,ringan rasanyaa,No aspect detected,[],-,
+1738,mantul produk dalam negeri,No aspect detected,[],-,
+1741,mantap,No aspect detected,[],-,
+1741,sukses terus tokonya,Seller Service,['Seller Service'],lexicon,tokonya
+1743,Barang bagus sesuai deskripsi,Product Quality,['Product Quality'],lexicon,"bagus, sesuai"
+1756,mantap,No aspect detected,[],-,
+1756,pengiriman sangat cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+1756,produk aman,No aspect detected,[],-,
+1759,Mantul dan recomanded,No aspect detected,[],-,
+1765,Barang jadi lebih aman dan pembeli tenang,No aspect detected,[],-,
+1781,Kecewa,No aspect detected,[],-,
+1781,produk banyak yg kurang,No aspect detected,[],-,
+1787,sambungannya tidak rapih,Packaging,['Packaging'],lexicon+fuzzy,"rapih, rapih~rapi"
+1789,kecewa iklannya biru orange kirimnya biru sirver,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirimnya
+1789,penjual yg yg asal kirim aja,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"kirim, penjual"
+1789,di tanya enggak ditanggapi lagi,Product Quality,['Product Quality'],fuzzy,enggak~enak
+1795,beli bubble,Packaging,['Packaging'],lexicon,bubble
+1795,tp gak di kasih bubble biasax gak kecewa kali ini kecewa,Packaging,['Packaging'],lexicon,bubble
+1808,Bocor,Packaging,['Packaging'],lexicon,bocor
+1808,Tutup tidak tertutup dengan rapat,No aspect detected,[],-,
+1812,Paket gepeng gosend gak bener Pelayanan kurang bertanggung jawab done,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon,"gosend, paket, pelayanan"
+1814,Salah kirim bos,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+1814,Dikirim yang menthol,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+1814,mana rasa mentholnya strong banget lg overpower di mulut,Product Quality,['Product Quality'],lexicon,rasa
+1814,ngilangin rasa tembakaunya,Product Quality,['Product Quality'],lexicon,rasa
+1835,payahhh,No aspect detected,[],-,
+1835,packing asal cm plastik dustnya manaaa,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1841,payah,No aspect detected,[],-,
+1841,gk di ikut sertakan pdhl sudah byr,No aspect detected,[],-,
+1841,ma'af saya kirim hanya 1 bintang,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+1854,Packing rapi dan memuaskan mantabh,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+1856,Suka sama box nya ciamik dehhhhhhhhhhhhhhhhhhhhh,Packaging,['Packaging'],lexicon,box
+1860,Hasil memuaskan,No aspect detected,[],-,
+1860,bahan sesuai deskripsi,Product Quality,['Product Quality'],lexicon,"bahan, sesuai"
+1860,dan pengerjaan cepat was wes wus,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+1867,mantab rekomended banget,No aspect detected,[],-,
+1870,Recomended seller,Seller Service,['Seller Service'],lexicon,seller
+1879,mantap pokoknya,No aspect detected,[],-,
+1890,warna gak sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+1890,bukan hijau muda,No aspect detected,[],-,
+1916,Kualitas bukan foto asli,Product Quality,['Product Quality'],lexicon,kualitas
+1916,tapi hanya cetakan foto digital dgn kretas kualitas rendah,Product Quality,['Product Quality'],lexicon,kualitas
+1916,Kami tidak bisa menggunakan ini untuk exhibition kami karena kualitasnya terlalu rendah,Product Quality,['Product Quality'],lexicon,kualitasnya
+1925,Terima kasih barang sampai dan sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+1929,Nyaman,Product Quality,['Product Quality'],lexicon,nyaman
+1929,ga licin mantebbb,No aspect detected,[],-,
+1942,Bagus dan ini order saya yang kedua,Product Quality,['Product Quality'],lexicon,bagus
+1950,barang telah sampai dengan packaging yg bagus,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+1954,mantap,No aspect detected,[],-,
+1954,cepat sampai,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+1957,barang sangat jelek tipis kaku,Product Quality,['Product Quality'],lexicon,"jelek, tipis"
+1957,tidak elastis,No aspect detected,[],-,
+1957,tidak sesuai dengan harganya,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harganya, sesuai"
+1957,saya sangat kecewa berat,No aspect detected,[],-,
+1957,jangan sampai beli ini disini lagi,No aspect detected,[],-,
+1960,mengecewakan,No aspect detected,[],-,
+1960,barang tdk sesuai dgn yg ditawarkan,Product Quality,['Product Quality'],lexicon,sesuai
+1960,ada cacat (berlubang) dan buatan kasar,Product Quality,['Product Quality'],lexicon,"cacat, kasar"
+1961,gak bisa nyala,No aspect detected,[],-,
+1973,barang yg dikirim tidak ada dilist barang yg surah ditulis,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+1973,tapi dianggap ada,No aspect detected,[],-,
+1973,padahal yg bikinnlist penjual sendiri,Seller Service,['Seller Service'],lexicon,penjual
+1973,dia yg menginkarin sendiri,No aspect detected,[],-,
+1974,kecewa sama seller dan toko nya,Seller Service,['Seller Service'],lexicon,"seller, toko"
+1974,beli produk flash sale,No aspect detected,[],-,
+1974,tp malah stok kosong,No aspect detected,[],-,
+1974,udah gitu kirim nya lama banget,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+1974,seller nya jaka sembung lagi,Seller Service,['Seller Service'],lexicon,seller
+2001,TOKO TIDAK AMANAH,Seller Service,['Seller Service'],lexicon,"amanah, toko"
+2001,Diminta untuk dikirim kekurangannya yaitu karet,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+2001,baut dll untuk penahan stick-nya,No aspect detected,[],-,
+2001,namun kena GHOSTING,No aspect detected,[],-,
+2001,Tidak ada kabar dan itikad baik hingga saat ini,No aspect detected,[],-,
+2001,Terima kasih,No aspect detected,[],-,
+2003,KURIR JNE ******** ******,Shipping/Delivery,['Shipping/Delivery'],lexicon,"jne, kurir"
+2005,Kurang memuaskan,No aspect detected,[],-,
+2005,pesan 2 matrass dengan motif yg sama,No aspect detected,[],-,
+2005,tapi yang datang satunya tidak sesuai dengan deskripsi dan foto,Product Quality,['Product Quality'],lexicon,sesuai
+2005,Tidak ada motipnya,No aspect detected,[],-,
+2005,Dan seller tidak memberi solusi sampai saat ini,Seller Service,['Seller Service'],lexicon,seller
+2017,ini mah bukan pvc,No aspect detected,[],-,
+2017,bahanny tipis banget pu jg tipis,Product Quality,['Product Quality'],lexicon+fuzzy,"bahanny~bahan, tipis"
+2017,tapi ga setipis ini,No aspect detected,[],-,
+2017,bikin rugi w aja dicutting melenceng mulu,Product Quality,['Product Quality'],fuzzy,mulu~mulus
+2017,mending mesin w xiomi ini graphtec yg puluhan juta bener  kage beres nih toko sampah,Seller Service,['Seller Service'],lexicon,toko
+2029,Pesan 3 buah XXXL ukuran lingkar dada 52 cm,Product Quality,['Product Quality'],lexicon,ukuran
+2029,yg datang 43,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+2029,44 dan 45 cm,No aspect detected,[],-,
+2029,Jauh bos ukurannya,Product Quality,['Product Quality'],lexicon,ukurannya
+2029,cuma kepake buat lap motor aja ini mah,No aspect detected,[],-,
+2034,Kualitas bahan tinggi,Product Quality,['Product Quality'],lexicon,"bahan, kualitas"
+2034,Packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+2034,Dijamin Termurah,No aspect detected,[],-,
+2034,Produk nyaman & mudah dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+2037,Kualitas barangnya bagus banget,Product Quality,['Product Quality'],lexicon,kualitas
+2037,gampang dipasang,No aspect detected,[],-,
+2037,dan berfungsi dg baik,Product Quality,['Product Quality'],lexicon,berfungsi
+2037,Packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+2037,Very recommended,No aspect detected,[],-,
+2061,Kualitas bahan mantap,Product Quality,['Product Quality'],lexicon,"bahan, kualitas"
+2061,Berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+2061,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2061,respon cepat,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+2061,Paking Rapi,Packaging,['Packaging'],lexicon+fuzzy,paking~packing
+2061,Dijamin Termurah,No aspect detected,[],-,
+2063,Dijamin Termurah,No aspect detected,[],-,
+2063,tapi BUKA MURAHAN,Pricing,['Pricing'],lexicon+fuzzy,"murahan, murahan~murah"
+2063,Kualitas bahan mantap,Product Quality,['Product Quality'],lexicon,"bahan, kualitas"
+2063,Berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+2069,Produk yang diterima lengkap,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+2069,Pas di kepala,No aspect detected,[],-,
+2069,Lampunya terang,No aspect detected,[],-,
+2069,Mantap pokoknya rekomendasi,No aspect detected,[],-,
+2079,XXL nya kekecilan,No aspect detected,[],-,
+2083,Fitting tidak sesuai dgn celana pendek umumnya,Product Quality,['Product Quality'],lexicon,sesuai
+2084,tidak sesuai dengan gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2099,barang datang dengan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,"cepat, datang"
+2099,tapi salah barang,No aspect detected,[],-,
+2099,yang datang malah ab wheel aa,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+2109,lucu thankyou,No aspect detected,[],-,
+2127,fast respons original mulus,Seller Service,"['Product Quality', 'Seller Service']",lexicon+fuzzy,"mulus, original, respons, respons~response"
+2127,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2127,seller ramah dan tidak sombong,Seller Service,['Seller Service'],lexicon,"ramah, seller"
+2127,harga tolong dimurahin lagi,Pricing,['Pricing'],lexicon,harga
+2138,makasih ya,No aspect detected,[],-,
+2138,barang sesuai pesanan lgsung cek certieye nya,Product Quality,['Product Quality'],lexicon,sesuai
+2138,packingnya mashaAllah rapi bener Dan safety,Packaging,['Packaging'],lexicon+fuzzy,"packingnya, packingnya~packaging"
+2138,semoga sukses selalu,No aspect detected,[],-,
+2139,dijamin asli barangnya,No aspect detected,[],-,
+2139,cuma packingnya pengirimannya sederhana sekali,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packingnya, packingnya~packaging, pengirimannya"
+2139,sampai ada lembar soal anak sd,No aspect detected,[],-,
+2146,mantap,No aspect detected,[],-,
+2146,selalu ok sesuai produk deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+2149,pengiriman cepat dan aman,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2149,ini sudah mulai repeat order buat nabung,No aspect detected,[],-,
+2150,Kiyowo,No aspect detected,[],-,
+2150,Suka banget sm koleksi BT21 nya,No aspect detected,[],-,
+2150,Thanks UBS,No aspect detected,[],-,
+2150,pengiriman cepet dan packing aman,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, pengiriman"
+2153,uucchh gemezzz syukaaa,No aspect detected,[],-,
+2159,harganya murce bgt,Pricing,['Pricing'],lexicon,harganya
+2159,drpd jajan yg enggak enggak mending jajan emas untuk ditabung,Product Quality,['Product Quality'],fuzzy,enggak~enak
+2159,seller gercep,Seller Service,['Seller Service'],lexicon,seller
+2159,dekat dr rumah jd kayanya bakalan langganan ini,No aspect detected,[],-,
+2159,terima kasih,No aspect detected,[],-,
+2162,Kualitas barang sangat bagus,Product Quality,['Product Quality'],lexicon,kualitas
+2162,produksi terbaru,No aspect detected,[],-,
+2162,kemasan sederhana,Packaging,['Packaging'],lexicon,kemasan
+2162,seller cepat menanggapi,Seller Service,['Seller Service'],lexicon,seller
+2163,Ini pembelian yang ke berapa ya aku lupa yang jelas Insya Allah iki bakule Jujur dan Amanah recommend,Seller Service,['Seller Service'],lexicon,"amanah, jujur"
+2167,mantab barangnya sesuai dengan pesanan dan cepat sampai,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"cepat, sesuai"
+2190,akses sukses digunakan,No aspect detected,[],-,
+2190,sangat mudah buat yang punya hp nfc bisa kirim SS dan kartu langsung dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,"dikirim, kirim"
+2200,model dan warnanya manis,Product Quality,['Product Quality'],lexicon,warnanya
+2200,kwalitas bahannya bagus,Product Quality,['Product Quality'],lexicon+fuzzy,"bahannya, kwalitas~kualitas"
+2214,makasihhhhhhhhhhhhhhhhhhhhhhhhhh,No aspect detected,[],-,
+2218,Sudah diterima dan sesuai Baguussssss,Product Quality,['Product Quality'],lexicon,sesuai
+2224,mantaaff,No aspect detected,[],-,
+2228,Mantabh surantab,No aspect detected,[],-,
+2228,customer service nya very very reliable,Seller Service,['Seller Service'],lexicon,service
+2228,kartu nya dahsyat signal tetep seteroooong dibawa ke pelosok korea,No aspect detected,[],-,
+2228,makasih yah kak,No aspect detected,[],-,
+2252,good seller,Seller Service,['Seller Service'],lexicon,seller
+2252,ramah dan proses cepat,Seller Service,['Seller Service'],lexicon,ramah
+2256,Produk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+2256,Good communication,No aspect detected,[],-,
+2256,Fast response,Seller Service,['Seller Service'],lexicon+fuzzy,"response, response~respons"
+2260,Murah simpel,Pricing,['Pricing'],lexicon,murah
+2260,sampai sana tinggal tukar,No aspect detected,[],-,
+2265,Highly Recommend Seller,Seller Service,['Seller Service'],lexicon,seller
+2265,sangat ramah dan komunikatif dalam memberikan konsultasi serta sabar dalam menjelaskan detail pertanyaan,Seller Service,['Seller Service'],lexicon,ramah
+2265,Proses ordering hingga terbit Vouchernya sangat cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+2265,Good Job,No aspect detected,[],-,
+2268,mantap,No aspect detected,[],-,
+2268,kinerjannya cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+2268,sangat responsif recommended,Seller Service,['Seller Service'],fuzzy,responsif~respons
+2279,super bintang 5 buat store ini,No aspect detected,[],-,
+2279,bahkan libur barang dikirim sangat recommended,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon+fuzzy,"bahkan~bahan, dikirim"
+2314,buku sedikit cacat di bagian kertas,Product Quality,['Product Quality'],lexicon,cacat
+2314,tapi overall mantap,No aspect detected,[],-,
+2339,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2339,packing rapi dan aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+2339,barang nya sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2339,maaf gak sempat di foto,No aspect detected,[],-,
+2353,barang bagus sesuai dekripsi tapi,Product Quality,['Product Quality'],lexicon,"bagus, sesuai"
+2353,sayang packingnya kurang rapi dan ada beberapa yang rusak yasinnya,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"packingnya, packingnya~packaging, rusak"
+2354,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2354,packing rapih,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+2354,buku masih tersegel dengan aman,No aspect detected,[],-,
+2354,terimakasih banyak,No aspect detected,[],-,
+2355,Kemasannya sangat bagus,Packaging,['Packaging'],lexicon,kemasannya
+2375,komik asli,No aspect detected,[],-,
+2375,pengemasan tebal diisi bubble wrap,Packaging,"['Product Quality', 'Packaging']",lexicon,"bubble, tebal, wrap"
+2375,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2378,Sempat terkendala dgn pengiriman,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2378,tapi dibayar dgn barang yang bagus dan packing nya rapih,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"bagus, packing, packing~packaging"
+2380,bagus dan cepat,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"bagus, cepat"
+2388,bagus bgt bukunya suka makasih,Product Quality,['Product Quality'],lexicon,bagus
+2458,Cuakeeeep,No aspect detected,[],-,
+2458,maaf gapake poto,No aspect detected,[],-,
+2458,barangnya oke,No aspect detected,[],-,
+2458,bahannya baguuusss,Product Quality,['Product Quality'],lexicon,bahannya
+2476,Barang sdh diterima sesuai deskripsi dan pengiriman cepat thx,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"pengiriman, sesuai"
+2479,barang sdh diterima dalam kondisi baik,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+2479,semoga bs berfungsi spt yg diharapkan,Product Quality,['Product Quality'],lexicon,berfungsi
+2479,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2479,tks seller,Seller Service,['Seller Service'],lexicon,seller
+2484,bagus bgt,Product Quality,['Product Quality'],lexicon,bagus
+2484,sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2484,pngiriman jg cpt,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pngiriman~pengiriman
+2494,Bagus kabelnya cepet buat ngecas jozz,Product Quality,['Product Quality'],lexicon,bagus
+2498,Seller ramahhhhh banget,Seller Service,['Seller Service'],lexicon,seller
+2498,fast respons menjawab pertanyaan buyer,Seller Service,['Seller Service'],lexicon+fuzzy,"respons, respons~response"
+2498,jadi buyer paham benar produk yg akan dibeli,No aspect detected,[],-,
+2498,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2498,yg terpenting produknya bagus bgt,Product Quality,['Product Quality'],lexicon,bagus
+2498,berfungsi normal,Product Quality,['Product Quality'],lexicon,berfungsi
+2498,bisa atur semua warna termasuk rgb saat bermain dan putih saat bekerja,Product Quality,['Product Quality'],lexicon,warna
+2498,warna putih menyala terang,Product Quality,['Product Quality'],lexicon,warna
+2498,gampang connect ke wifi dan diatur di handphone,No aspect detected,[],-,
+2498,aplikasi mudah digunakan,No aspect detected,[],-,
+2498,memang ga salah pilih Bardi,No aspect detected,[],-,
+2498,yeayyyyy skrg kamar ada lampu rgb nya,No aspect detected,[],-,
+2498,suka bgt sama ambience nya,No aspect detected,[],-,
+2502,barang sudah diterima dan berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+2502,terima kasih,No aspect detected,[],-,
+2509,Barang bagus,Product Quality,['Product Quality'],lexicon,bagus
+2509,pengiriman juga cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2509,Cuma minus di packaging nya kurang rapi (cuma pakai plastik,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+2509,Tapi rekomen sih buat harga segini,Pricing,['Pricing'],lexicon,harga
+2513,bagus original,Product Quality,['Product Quality'],lexicon,"bagus, original"
+2513,suara lumayan,Product Quality,['Product Quality'],lexicon,suara
+2513,semua touch control nya berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+2513,batre lumayan awet,Product Quality,['Product Quality'],lexicon,awet
+2514,Barangnya original,Product Quality,['Product Quality'],lexicon,original
+2514,Mutu terjamin SNI,No aspect detected,[],-,
+2514,Gampang dipakai,No aspect detected,[],-,
+2514,Hemat listrik,Pricing,['Pricing'],lexicon,hemat
+2514,Modelnya keren,No aspect detected,[],-,
+2514,Hemat listrik,Pricing,['Pricing'],lexicon,hemat
+2525,kurang bass,No aspect detected,[],-,
+2525,tapi Harganya terjangkau,Pricing,['Pricing'],lexicon,"harganya, terjangkau"
+2525,Proses pesanan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+2547,Drawlernya ga bisa kebuka manual ataupun yg otomatis,No aspect detected,[],-,
+2551,ad retak di bagian kasingnya yg ad logo bluetooth nya,Product Quality,['Product Quality'],lexicon,retak
+2551,untuk unit MP3 kit blom di tes mudah2han nyala,No aspect detected,[],-,
+2551,setelah di tes ternyata gak ad suaranya,Product Quality,['Product Quality'],lexicon,suaranya
+2551,padahal kalo pake modul MP3 lain nyala,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+2551,jadi keluar biaya 2x niat hemat malah buntung,Pricing,['Pricing'],lexicon,"biaya, hemat"
+2579,Jelek,Product Quality,['Product Quality'],lexicon,jelek
+2579,Silikon pelindungnya setelah ditekuk gampang pecah jadi sobek gitu,Product Quality,['Product Quality'],lexicon,pecah
+2579,Kualitas lamounya juga tidak sebaik yg saya bayangkan,Product Quality,['Product Quality'],lexicon,kualitas
+2579,Jauh dibawah kualitasnya philips,Product Quality,['Product Quality'],lexicon,kualitasnya
+2600,minta pink sama merah d kirim merah semua,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+2600,untung anaknya mau,No aspect detected,[],-,
+2600,seller arogan,Seller Service,['Seller Service'],lexicon,seller
+2600,jualnya memaksa,No aspect detected,[],-,
+2600,saya mau warna yg sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+2600,kapok deh gak lagi lagi,No aspect detected,[],-,
+2602,semua mengecewakan,No aspect detected,[],-,
+2619,barangnya ga rapih,Packaging,['Packaging'],lexicon+fuzzy,"rapih, rapih~rapi"
+2619,terutama jahitannya dan masih ada benang yg ga beraturan,Product Quality,['Product Quality'],lexicon,jahitannya
+2631,kartu tidak terdeteksi jadi jam gk cocok,No aspect detected,[],-,
+2631,sudah coba2 cari di yutube tutorial tetap gk bisa,No aspect detected,[],-,
+2631,akhirnya nyesel deh beli :(,No aspect detected,[],-,
+2634,Ternyata tidak sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+2634,Tidak dpat dipakai,No aspect detected,[],-,
+2636,barang lama dkirimnya,Shipping/Delivery,['Shipping/Delivery'],fuzzy,dkirimnya~dikirim
+2636,beli 2,No aspect detected,[],-,
+2636,tp 1nya rusak,Product Quality,['Product Quality'],lexicon,rusak
+2640,Sayang banget dicuci pake mesin cuci langsung hancur,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+2658,kecewa 0_1 th,No aspect detected,[],-,
+2658,anakku umur 5 bln GK muat,No aspect detected,[],-,
+2658,kain GK halus,No aspect detected,[],-,
+2658,GK melar,No aspect detected,[],-,
+2658,tipis kecewa pokoknya,Product Quality,['Product Quality'],lexicon,tipis
+2673,warna pinknya tdk sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+2676,Kurang sesuai dengan deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+2676,yg katanya muat untuk 7-13 tahun,No aspect detected,[],-,
+2676,anak 10 tahun aja kekecilan,No aspect detected,[],-,
+2676,panjangnya juga bukan 78,No aspect detected,[],-,
+2676,hanya 75,No aspect detected,[],-,
+2677,barangnya gak sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2677,biasa aja,No aspect detected,[],-,
+2677,pantes hrg murah,Pricing,['Pricing'],lexicon,murah
+2684,kecewa pesen 4 barang yg dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+2684,cuma 1 ga amanah banget semoga berkah aja deh,Seller Service,['Seller Service'],lexicon,amanah
+2696,Penjual tidak membaca catatan yang diberikan pembeli,Seller Service,['Seller Service'],lexicon,penjual
+2699,barang gak sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+2699,order warna hitam polos yg dtg malah motif,Product Quality,['Product Quality'],lexicon,warna
+2707,warna dusty difoto sm aslinya beda,Product Quality,['Product Quality'],lexicon,warna
+2707,sama ada bagian atasan depan kotor seperti tinta bolpen,No aspect detected,[],-,
+2708,Emang harus hati2 belanja online ya,No aspect detected,[],-,
+2708,kayanya pas Beli ga ada tuh foto mukena �kombinasi�,No aspect detected,[],-,
+2708,tiba2 dikirim beda sama foto awal,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+2708,untung tes Beli 1 sebelum beli puluhan untuk dikasih keorang,No aspect detected,[],-,
+2708,Cukup sekali aja Beli disini,No aspect detected,[],-,
+2708,Semoga bisa nemu toko yg amanah,Seller Service,['Seller Service'],lexicon,"amanah, toko"
+2709,Megecewakan,No aspect detected,[],-,
+2709,sy hendak tukar warna,Product Quality,['Product Quality'],lexicon,warna
+2709,mbak nya iya� aja eeh dikirimnya ttp warna yg salah,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirimnya, warna"
+2709,padahal kalau tidak bisa ditukar kan bisa sy batalkan,No aspect detected,[],-,
+2710,order emerald,No aspect detected,[],-,
+2710,dikirim tosca tanpa konfirmasi,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+2719,baru terima paket siang ini,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+2719,beli mukena disini,No aspect detected,[],-,
+2719,di iklan gak bilang klo tanpa tas,No aspect detected,[],-,
+2719,saat komplain kenapa mukena kusut,Seller Service,['Seller Service'],lexicon+fuzzy,"komplain, komplain~komplain"
+2719,malah respon klo sdh dicuci dan disetrika apa masih kusut,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+2719,becanda nya bikin kesel nih penjual nya,Seller Service,['Seller Service'],lexicon,penjual
+2730,tdk sesuai warna pesanan,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+2766,pengiriman lama,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2766,barang sesuai harga,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, sesuai"
+2766,tlg QC nya lebih Di perbaiki Ada bolong2 bks jarum Di jahitannya,Product Quality,['Product Quality'],lexicon,jahitannya
+2766,Ada garis putih Di kerudung abu yg lbh keliatan,No aspect detected,[],-,
+2768,Bahannya kurang bagus,Product Quality,['Product Quality'],lexicon,bahannya
+2768,biasa aja,No aspect detected,[],-,
+2774,Produk tidak sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2774,harusnya gambar depan diganti karena jilbab ini tanpa plat,No aspect detected,[],-,
+2774,Dan hrusnya di deskripsi dituliskan kalau gambar didepan berbeda dgn produk supaya pembeli jg paham kalau produk yg dikirim dgn gambar depan berbeda,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+2774,Harga lumayan mahal klo tanpa plat besinya,Pricing,['Pricing'],lexicon,"harga, mahal"
+2774,Bijaklah dlm berdagang apalagi utk merk yg sudah mulai besar dan dikenal masyarakat luas,No aspect detected,[],-,
+2778,Kata penjual biru muda,Seller Service,['Seller Service'],lexicon,penjual
+2778,ternyata biru tua,No aspect detected,[],-,
+2778,Tidak ada kemasan kotak,Packaging,['Packaging'],lexicon,kemasan
+2778,hanya plastik biasa,No aspect detected,[],-,
+2778,Kain jilbab juga susah dibentuk sehingga tidak rapi,Packaging,['Packaging'],lexicon+fuzzy,"rapi, rapi~rapih"
+2778,Tidak sesuai ekspektasi saya,Product Quality,['Product Quality'],lexicon,sesuai
+2781,Warna tidak sesuai permintaan,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+2781,padahal sudah di beri note,No aspect detected,[],-,
+2781,tetap saja dikirim warna random,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, warna"
+2789,Barang sesuai ekpektasi terimakasih,Product Quality,['Product Quality'],lexicon,sesuai
+2796,Puas banget murah,Pricing,['Pricing'],lexicon,murah
+2796,tapi ga murahan,Pricing,['Pricing'],lexicon+fuzzy,"murahan, murahan~murah"
+2796,Gradasi warnanya elegan,Product Quality,['Product Quality'],lexicon,warnanya
+2796,Melebihi ekspektasi saya,No aspect detected,[],-,
+2797,pas untuk ukuran kaki 46 juga,Product Quality,['Product Quality'],lexicon,ukuran
+2797,bahan sesuai dengan harga,Product Quality,"['Product Quality', 'Pricing']",lexicon,"bahan, harga, sesuai"
+2797,dan cukup tebal,Product Quality,['Product Quality'],lexicon,tebal
+2809,Bahan halus,Product Quality,['Product Quality'],lexicon,bahan
+2809,ketebalan seperti batik pada umumnya,No aspect detected,[],-,
+2809,motif keren,No aspect detected,[],-,
+2809,Akan lebih baik lagi kalo respon chatnya lebih responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"chatnya, respon, responsif~respons, respon~respons"
+2822,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+2822,Bahannya kuat,Product Quality,['Product Quality'],lexicon,bahannya
+2822,Muat banyak barang,No aspect detected,[],-,
+2822,Potongannya rapi,Packaging,['Packaging'],lexicon+fuzzy,"rapi, rapi~rapih"
+2822,Jahitannya rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitannya
+2822,Ukuran sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, ukuran"
+2822,Resletingnya lancar,No aspect detected,[],-,
+2822,Bahannya ringan,Product Quality,['Product Quality'],lexicon,bahannya
+2822,Modelnya keren,No aspect detected,[],-,
+2824,alhamdulillah memuaskan,No aspect detected,[],-,
+2824,walau sempet kehabisan stok,No aspect detected,[],-,
+2824,tapi gamasalah diganti sama model lain juga bagus,Product Quality,['Product Quality'],lexicon,bagus
+2824,kualitasnya mantap,Product Quality,['Product Quality'],lexicon,kualitasnya
+2824,pelayanan juga ramah,Seller Service,['Seller Service'],lexicon,"pelayanan, ramah"
+2824,mungkin respon nya aja perlu di tingkatkan lagi,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+2832,gak nyesel beli di sini sudah harga terjangkau,Pricing,['Pricing'],lexicon,"harga, terjangkau"
+2832,kualitas bagus,Product Quality,['Product Quality'],lexicon,kualitas
+2832,rekomendit banget deh pokok nya buat beli disini dan juga lengkap lagi,No aspect detected,[],-,
+2832,happy belanja di sini,No aspect detected,[],-,
+2846,harga oke dan bahannya halus + adem di pakai,Pricing,"['Product Quality', 'Pricing']",lexicon,"bahannya, harga"
+2846,recommended bgt buat yg lagi cari Piyama,No aspect detected,[],-,
+2849,Bahannya adem halus,Product Quality,['Product Quality'],lexicon,bahannya
+2849,ukuran besar,Product Quality,['Product Quality'],lexicon,ukuran
+2849,gambar sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+2849,Ngak sempat foto,No aspect detected,[],-,
+2863,Piyama kualitas,Product Quality,['Product Quality'],lexicon,kualitas
+2863,seller responsive,Seller Service,['Seller Service'],lexicon+fuzzy,"responsive~response, seller"
+2863,prosesnya cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+2863,pengiriman juga cepat sampainya di Manado,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2863,Semoga next order bisa sebagus ini yah,No aspect detected,[],-,
+2863,Terima kasih,No aspect detected,[],-,
+2866,Mantab,No aspect detected,[],-,
+2866,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2866,bahan tebal,Product Quality,['Product Quality'],lexicon,"bahan, tebal"
+2866,tapi tidak panas,No aspect detected,[],-,
+2866,jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+2866,harga murah,Pricing,['Pricing'],lexicon,"harga, murah"
+2871,oke banget barang lembut,Product Quality,['Product Quality'],lexicon,lembut
+2871,anti bakteri barang premium,Product Quality,['Product Quality'],fuzzy,bakteri~baterai
+2871,enak dipake deh,Product Quality,['Product Quality'],lexicon,enak
+2871,saya udah 2 beli sekali beli 6 murah,Pricing,['Pricing'],lexicon,murah
+2871,tapi gak murahan yakin,Pricing,['Pricing'],lexicon+fuzzy,"murahan, murahan~murah"
+2877,Recommended seller,Seller Service,['Seller Service'],lexicon,seller
+2877,produk sesuai dengan yang dijelaskan oleh seller,Product Quality,"['Product Quality', 'Seller Service']",lexicon,"seller, sesuai"
+2877,Pengiriman dan respon seller super duper cepat,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"pengiriman, respon, respon~respons, seller"
+2894,Produk bgs packing bgs pengiriman cpt,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, pengiriman"
+2900,Warnanya cantik,Product Quality,['Product Quality'],lexicon,warnanya
+2900,Bahannya adem Tebalnya pas,Product Quality,['Product Quality'],lexicon,"bahannya, tebalnya"
+2900,Jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+2900,Ini keren banget si harga terjangkau kualitasnya oke,Pricing,"['Product Quality', 'Pricing']",lexicon,"harga, kualitasnya, terjangkau"
+2900,pelayanannya okee,Seller Service,['Seller Service'],lexicon,pelayanannya
+2905,bagus strap nya,Product Quality,['Product Quality'],lexicon,bagus
+2905,seller jg krmnya cepat,Seller Service,['Seller Service'],lexicon,seller
+2934,pelayanan ramah,Seller Service,['Seller Service'],lexicon,"pelayanan, ramah"
+2934,fast respon,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+2934,cuma packing nya kok mohon maaf kerdus nya lecek lecek gitu ya,Packaging,['Packaging'],lexicon+fuzzy,"kerdus~kardus, packing, packing~packaging"
+2934,kurang rapih,Packaging,['Packaging'],lexicon+fuzzy,"rapih, rapih~rapi"
+2934,overall oke lah trims,No aspect detected,[],-,
+2941,beli 2 beda warna,Product Quality,['Product Quality'],lexicon,warna
+2941,tp sama sis nya dikirim warna yg sama,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, warna"
+2941,udah terlanjur dipack sama sis nya,No aspect detected,[],-,
+2941,diganti ovo lho ke saya,No aspect detected,[],-,
+2941,padahal sy terima 2 barang,No aspect detected,[],-,
+2941,tanggung jawab sekalii,Seller Service,['Seller Service'],lexicon,tanggung
+2941,celana sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+2951,barang sesuai gambar,Product Quality,['Product Quality'],lexicon,sesuai
+2951,paking rapih,Packaging,['Packaging'],lexicon+fuzzy,paking~packing
+2954,Trimaksih daster sudah sampai,No aspect detected,[],-,
+2954,Dapat grtisan dari toped jdi gak perlu komplain aneh2 nmnya grtisan Yg datang emang gak sesuai sih sma gambar,Seller Service,"['Product Quality', 'Seller Service']",lexicon+fuzzy,"komplain, komplain~komplain, sesuai"
+2954,bagus bahannya tebel trnyata gak nerawang,Product Quality,['Product Quality'],lexicon,"bagus, bahannya"
+2954,Ringan dipakai,No aspect detected,[],-,
+2954,Tidak menerawang,No aspect detected,[],-,
+2954,Ukuran sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, ukuran"
+2954,Warnanya bagus,Product Quality,['Product Quality'],lexicon,warnanya
+2954,Bahan menyerap keringat,Product Quality,['Product Quality'],lexicon,bahan
+2954,Jahitannya rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitannya
+2966,sesuai order,Product Quality,['Product Quality'],lexicon,sesuai
+2972,kaosnya enak di pakainya,Product Quality,['Product Quality'],lexicon,enak
+2974,cepet pengiriman nya,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+2974,bahannya lumayan tebel,Product Quality,['Product Quality'],lexicon,bahannya
+2974,mudah2an nyerap keringet,No aspect detected,[],-,
+2975,Kualitas bahan bagus,Product Quality,['Product Quality'],lexicon,"bahan, kualitas"
+2975,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+2975,Tidak menerawang,No aspect detected,[],-,
+2988,barang bagus,Product Quality,['Product Quality'],lexicon,bagus
+2996,barangnya cepat sampai terimakasih,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+3006,Barang cepat datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,"cepat, datang"
+3006,respon penjual bagus dan semoga bisa,Seller Service,['Seller Service'],lexicon+fuzzy,"penjual, respon, respon~respons"
+3008,paking rapih,Packaging,['Packaging'],lexicon+fuzzy,paking~packing
+3008,kondisi barang datang mantap,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+3008,kualitas sesuai harga joss,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, kualitas, sesuai"
+3024,Trima kasih szsdrum barang sdh sampai,No aspect detected,[],-,
+3024,Sukses terus szsdrum,No aspect detected,[],-,
+3035,MENGECEWAKAN belanja disini,No aspect detected,[],-,
+3035,barang tidak sampai,No aspect detected,[],-,
+3035,ganti2kurir gak jelas,No aspect detected,[],-,
+3035,PENJUAL GAK KOPERATIF,Seller Service,['Seller Service'],lexicon,penjual
+3038,GK NYALAH PARAH,No aspect detected,[],-,
+3042,Barang nya sdh di coba,No aspect detected,[],-,
+3042,tapi tdk bisa berpungsi dgn baik,Product Quality,['Product Quality'],fuzzy,berpungsi~berfungsi
+3042,nggak bisa conek dgn iphone sy,No aspect detected,[],-,
+3051,Barang tidak sesuai dengan yg di iklankan seperti nya bekas,Product Quality,['Product Quality'],lexicon,sesuai
+3072,sayang sekali mau tukar kerana ada yg tak fungsi,Product Quality,['Product Quality'],lexicon,fungsi
+3072,tapi mahal di ongkir,Pricing,"['Shipping/Delivery', 'Pricing']",lexicon,"mahal, ongkir"
+3080,tidak untuk rekomended suara ancur nois nya kacau nyesel kualitas ga bagus,Product Quality,['Product Quality'],lexicon,"kualitas, suara"
+3080,ga kepake,No aspect detected,[],-,
+3086,bisa hidup,No aspect detected,[],-,
+3086,tapi ga bisa ngecharge,No aspect detected,[],-,
+3086,di biarkan seharian batetai tidak terisi,Product Quality,['Product Quality'],fuzzy,batetai~baterai
+3086,berharap banyak sama alat ini,No aspect detected,[],-,
+3086,supaya stick nya anak anak bisa terpakai 2-2 nya,No aspect detected,[],-,
+3095,Tidak pas,No aspect detected,[],-,
+3095,Terlalu longgar membuat Nintendo Switch teroyak - oyak di dalam pouch,No aspect detected,[],-,
+3108,Kenapa tombol kananny gerak sendiri,No aspect detected,[],-,
+3108,Gk bisa balik ke kiri,Shipping/Delivery,['Shipping/Delivery'],fuzzy,kiri~kirim
+3108,Seperti lengket gitu,No aspect detected,[],-,
+3108,Mau ngirim videony tpi gk bisa,No aspect detected,[],-,
+3111,beli dua rencana nya buat jaga jaga kalo salah satu nya rusak,Product Quality,['Product Quality'],lexicon,rusak
+3111,eh bener aja dua dua nya gak mau nyolok stik ps dengan sempurna ke converter nya,No aspect detected,[],-,
+3111,mau retur produk udah kadung males,Seller Service,['Seller Service'],lexicon,retur
+3111,untuk penjual sebelum kirim barang tolong dong di QC lebih maksimal lagi,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"kirim, penjual"
+3114,Pelayanan seller Positive,Seller Service,['Seller Service'],lexicon,"pelayanan, seller"
+3114,sayang converternya ga bisa dipake alias error,Product Quality,['Product Quality'],lexicon,error
+3114,beli 2 error 2 2 nya,Product Quality,['Product Quality'],lexicon,error
+3123,Barang Sampah,No aspect detected,[],-,
+3123,Kecewa belanja disini,No aspect detected,[],-,
+3123,Modbo rusak kok dikirim,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, rusak"
+3159,colokan adaptor mengalami kerusakan,No aspect detected,[],-,
+3159,respon seller butuh berhari2,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons, seller"
+3159,diajak diskusi untuk cara memperbaiki sendiri tidak dibalas,Seller Service,['Seller Service'],lexicon,dibalas
+3159,akhirnya repair sendiri,No aspect detected,[],-,
+3169,Barang diterima dengan baik Tapi,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+3169,sayang baterenya uda soak,No aspect detected,[],-,
+3177,Paking oke bagus,Packaging,['Packaging'],lexicon+fuzzy,paking~packing
+3177,Mohon perbaikan,No aspect detected,[],-,
+3177,Stik bergetar terus tanpa henti,No aspect detected,[],-,
+3177,mesin agak sering hang mau ganti game,No aspect detected,[],-,
+3177,Mohon diperbaiki gan,No aspect detected,[],-,
+3177,Selisih ongkir juga Trims,Shipping/Delivery,['Shipping/Delivery'],lexicon,ongkir
+3193,pengalaman buruk belanja di toko official,Seller Service,['Seller Service'],lexicon,toko
+3193,barang di terima dalam keadaan tidak menyala dan tidak mau bertanggung jawab,No aspect detected,[],-,
+3193,replacement saya ajukan sendiri ke servis center,No aspect detected,[],-,
+3193,setelah barang pengganti datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+3193,plastik wrap dan segel berbeda dengan yg dikirim seller,Packaging,"['Shipping/Delivery', 'Packaging', 'Seller Service']",lexicon,"dikirim, segel, seller, wrap"
+3193,ntah repack barang yg bermasalah atau memang beda batch,No aspect detected,[],-,
+3193,tapi respon seller ini menurut saya sangat tidak profesional apalagi sekelas official store,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons, seller"
+3257,Pengiriman lama,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+3257,Minta Nota Pembelian tidak di kasi,No aspect detected,[],-,
+3259,ribet,No aspect detected,[],-,
+3259,pelayanan mengecewakan,Seller Service,['Seller Service'],lexicon,pelayanan
+3276,mati sebelah,Product Quality,['Product Quality'],lexicon,mati
+3276,kecewa pedahal udah kek percaya,No aspect detected,[],-,
+3285,Seller responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"responsif~respons, seller"
+3285,barang cukup baik dan sesuai harga,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, sesuai"
+3285,Bisa dilihat antar sambungannya kurang pas,No aspect detected,[],-,
+3285,saran saya beli warna gelap agar sela2 sambungan matras tidak tampak,Product Quality,['Product Quality'],lexicon,warna
+3285,overall saya cukup puas kok,No aspect detected,[],-,
+3285,thx seller,Seller Service,['Seller Service'],lexicon,seller
+3286,Menggunakan bahan alami,Product Quality,['Product Quality'],lexicon,bahan
+3286,Tidak memicu alergi,No aspect detected,[],-,
+3286,Tanpa bahan pengawet,Product Quality,['Product Quality'],lexicon,bahan
+3286,Aman untuk bayi,No aspect detected,[],-,
+3301,kualitas barang bagus,Product Quality,['Product Quality'],lexicon,kualitas
+3301,dengan harga yg worth the money,Pricing,['Pricing'],lexicon,"harga, worth"
+3301,bahan nya halus dan tidak gatal kata istri saya,Product Quality,['Product Quality'],lexicon,bahan
+3316,faster better cheaper,Seller Service,['Seller Service'],fuzzy,faster~fast
+3330,Produk Original,Product Quality,['Product Quality'],lexicon,original
+3330,harga murah,Pricing,['Pricing'],lexicon,"harga, murah"
+3330,packing bagus dan pengiriman cepat,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, pengiriman"
+3335,Nyaman banget dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+3335,Tetap bisa gerak maksimal,No aspect detected,[],-,
+3335,Kualitas bahan bagusBkn legging yg tipis Mantaaap,Product Quality,['Product Quality'],lexicon,"bahan, kualitas, tipis"
+3340,Suka bahannya modelnya,Product Quality,['Product Quality'],lexicon,bahannya
+3340,harganya pun terjangkau,Pricing,['Pricing'],lexicon,"harganya, terjangkau"
+3355,pengemasan okepenjual responnya bagusharga bersahabat pengantaran cepat puas belanja di sini,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"cepat, responnya, responnya~respons"
+3356,barang sesuai pesanan pengirimancepat,Product Quality,['Product Quality'],lexicon,sesuai
+3356,pengemasan okey makasih,No aspect detected,[],-,
+3378,Semua fitur berfungsi baik hanya,Product Quality,['Product Quality'],lexicon,berfungsi
+3378,sayangnya ada beberapa bagian tripod yg penyok dan ada bagian kaca ringlight yg retak,Packaging,"['Product Quality', 'Packaging']",lexicon,"penyok, retak"
+3378,mungkin pas pengiriman ya,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+3378,tapi overall,No aspect detected,[],-,
+3378,alat berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+3388,Toko Alat Ukur dan Repeater memang oke nih layanannya,Seller Service,['Seller Service'],lexicon,"layanannya, toko"
+3388,responsif dan cepat kirim dengan aman,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"cepat, kirim, responsif~respons"
+3388,Produk Drone FPV S89 lumayan untuk santai bermain camera di udara,No aspect detected,[],-,
+3388,perlu fine tuning aja untuk posisi stabil,No aspect detected,[],-,
+3388,karena bobot ringan,No aspect detected,[],-,
+3388,waspada kalo tiupan angin mulai berisik,No aspect detected,[],-,
+3388,Drone Tello gw sebelumnya lenyap kebawa angin kencang di perbukitan Sibea-bea bulan lalu,No aspect detected,[],-,
+3388,Enjoy playing this cheap drone,No aspect detected,[],-,
+3388,Thank you Boss,No aspect detected,[],-,
+3393,cepat sekali pengirimannya,Shipping/Delivery,['Shipping/Delivery'],lexicon,"cepat, pengirimannya"
+3393,sudah di coba produk sesuai deskripsi praktis dibawa kemana2 skrg sudh gk lagi layar hp yg kotor dan brminyak,Product Quality,['Product Quality'],lexicon,sesuai
+3398,Kualitas bagus,Product Quality,['Product Quality'],lexicon,kualitas
+3398,pengirman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon+fuzzy,pengirman~pengiriman
+3398,dan pelayanan cukup baik,Seller Service,['Seller Service'],lexicon,pelayanan
+3398,Terima kasih,No aspect detected,[],-,
+3402,gimbal yang sangat cocok utk Iphone dan HP flagship yang sudah memiliki stabilisasi bagus,Product Quality,['Product Quality'],lexicon,bagus
+3402,sehingga gimbal ini hanya penambah support supaya lbh stabil,No aspect detected,[],-,
+3402,samsung note 10+ berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+3402,dengan catatan tdk boleh menggunakan casing,No aspect detected,[],-,
+3402,jika mau menggunakan casing,No aspect detected,[],-,
+3402,maka bantalan pad nya harus dilepas,No aspect detected,[],-,
+3402,bs dilihat pada foto,No aspect detected,[],-,
+3402,fungsi zoom berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,"berfungsi, fungsi"
+3402,fungsi mode video ke kamera juga berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,"berfungsi, fungsi"
+3402,ganti kamera depan dg belakang juga berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,berfungsi
+3402,cuma jika menggunakan HP murah (seperti xiaomi note 9),Pricing,['Pricing'],lexicon,murah
+3402,gambarnya lebih goyang ketimbang pake HP flagship,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+3402,stabilisasi ketika tongkat tongsis dipanjangkan tidak direkomendasikan kalau digunakan sambil berjalan,No aspect detected,[],-,
+3402,hasilnya tidak terlalu stabil,No aspect detected,[],-,
+3402,bahkan jika tongsisnya dimajukan 1CM saja hasilnya sudah ga bgt stabil,Product Quality,['Product Quality'],fuzzy,bahkan~bahan
+3406,Paket sudah sampai dan sesuai dengan pesanan,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"paket, sesuai"
+3406,remote shutter nya berfungsi dengan baik dan tidak ribet kalok mau dipakai,Product Quality,['Product Quality'],lexicon,berfungsi
+3406,praktis dibawa kemana�,No aspect detected,[],-,
+3414,Senang sekali,No aspect detected,[],-,
+3414,karena sekarang untuk produk ini packingnya tidak dilakban lakban lagi,Packaging,['Packaging'],lexicon+fuzzy,"lakban, packingnya, packingnya~packaging"
+3414,Sudah dimasukkan plastik per 5 pack,No aspect detected,[],-,
+3420,Brg berfungsi dg baik,Product Quality,['Product Quality'],lexicon,berfungsi
+3420,walau terkendala diawal cara pengoprasian,No aspect detected,[],-,
+3420,tp stlah 1 jam mncba akhirnya bisa,No aspect detected,[],-,
+3420,smoga awet,Product Quality,['Product Quality'],lexicon,awet
+3440,sedikit seret kalo dipadukan dengan produk original,Product Quality,['Product Quality'],lexicon,original
+3440,pake sedikit kekuatan bisa masuk,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+3440,overall puas sekali dengan produk,No aspect detected,[],-,
+3440,bahan dan finishing bagus haturnuhun,Product Quality,['Product Quality'],lexicon,"bagus, bahan"
+3458,Flash yg simple pengaturannya,No aspect detected,[],-,
+3458,harga terjangkau buat pemula oke lah,Pricing,['Pricing'],lexicon,"harga, terjangkau"
+3458,Sayang saya sudah pro hehehe,No aspect detected,[],-,
+3468,tripodnya mantap,No aspect detected,[],-,
+3468,dipakai sesuai kebutuhan ygbsederhana untuk taro hp dan kamera buat suting dan foto sederhana mumpuni banget,Product Quality,['Product Quality'],lexicon,sesuai
+3468,budget fits the function keren,Pricing,['Pricing'],lexicon,budget
+3488,Warnanya lucu,Product Quality,['Product Quality'],lexicon,warnanya
+3488,Lembut di kulit,Product Quality,['Product Quality'],lexicon,lembut
+3488,Proses pesanan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+3502,warnanya cantik,Product Quality,['Product Quality'],lexicon,warnanya
+3502,baunya tidak menyengat,No aspect detected,[],-,
+3502,harga terjangkau,Pricing,['Pricing'],lexicon,"harga, terjangkau"
+3502,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+3502,packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+3511,Proses pesanan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+3511,Packaging aman,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+3511,Packaging rapi,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+3511,Hasilnya matte,No aspect detected,[],-,
+3511,Aplikator mudah dipakai,No aspect detected,[],-,
+3511,Thank you,No aspect detected,[],-,
+3511,beli lg ah warna lain,Product Quality,['Product Quality'],lexicon,warna
+3521,murah meriah jd lgsg beli 3,Pricing,['Pricing'],lexicon,murah
+3521,ccok nih buat yg bibir nya kering Kya aku,No aspect detected,[],-,
+3521,lumayan buat pelembab bibir ga perlu mahal,Pricing,['Pricing'],lexicon,mahal
+3528,sedih ga dapet gratisannya padhl yg lainnya pd dapet,No aspect detected,[],-,
+3536,kw kirim brg bekas dan rusak serta tdk menerima komplain kapok bgt ga bkl lnja lg dsni,Product Quality,"['Shipping/Delivery', 'Product Quality', 'Seller Service']",lexicon+fuzzy,"kirim, komplain, komplain~komplain, kw, rusak"
+3538,jujur kecewa karena yg di kirim bukam Choco Brown,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"jujur, kirim"
+3538,tapi yg di kirim malah Sunny Gold,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+3542,seller tidak bertanggung jawab,Seller Service,['Seller Service'],lexicon,seller
+3543,kalo mau kirim baca note nya dong,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+3543,masa tiga2 nya dikirim warna sama,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, warna"
+3543,trus fungsinya catatan buat apa,Product Quality,['Product Quality'],lexicon,fungsinya
+3551,di deskripsi produk 10gr,No aspect detected,[],-,
+3551,tp real yg diterima 8gr,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+3568,pengemasan lambat banget,Shipping/Delivery,['Shipping/Delivery'],lexicon,lambat
+3568,pengiriman lamaaaaaa,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+3583,aromanya bikin pusing dan mual,No aspect detected,[],-,
+3592,kecewaaaaaaa,No aspect detected,[],-,
+3592,botol pecah,Product Quality,['Product Quality'],lexicon,pecah
+3592,ngenes bangeett,No aspect detected,[],-,
+3606,Barang yg dikirim ga ada remote nya,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+3606,ga lg belanja disini,No aspect detected,[],-,
+3606,toko kurang teliti�,Seller Service,['Seller Service'],lexicon,toko
+3617,Salep nya di bikin dulu jadi lama baru sampe,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+3617,Beli tgl,No aspect detected,[],-,
+3617,22 eh Tgl,No aspect detected,[],-,
+3617,28 baru sampe,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+3617,Untung salep doang,No aspect detected,[],-,
+3617,Kalo obat mah keburu mati yg sakit,Product Quality,['Product Quality'],lexicon,mati
+3617,Mending beli di toko obat dah,Seller Service,['Seller Service'],lexicon,toko
+3619,Respon lama,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+3619,Tidak koperatif,No aspect detected,[],-,
+3623,Bungkusannya ga kuat Pecah,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"bungkusannya~bungkus, pecah"
+3628,Tipis banget dan talinya beneran sekendor itu,Product Quality,['Product Quality'],lexicon,tipis
+3628,tapi tali ga masalah si yang penting ketebalannua,No aspect detected,[],-,
+3628,Ini sama aja tebelnya kaya masker yg wrna biru/ijo itu,Product Quality,['Product Quality'],fuzzy,wrna~warna
+3628,Awalnya baca komen ga percaya soalnya evo lumayan mereknya,No aspect detected,[],-,
+3628,Ternyata beneran tipis bngt,Product Quality,['Product Quality'],lexicon,tipis
+3652,Kali ini saya kecewa dengan program promonya yang kurang jelas bagi saya sehingga saya terjebak,Pricing,['Pricing'],lexicon,promonya
+3652,Solusi atas keluhan juga mengecewakan,No aspect detected,[],-,
+3658,sngt mengecewakn,No aspect detected,[],-,
+3658,berhrap dpt hadiahnya ternyata tdk ada,No aspect detected,[],-,
+3658,sblm belanja sy chat ke pusat,Seller Service,['Seller Service'],lexicon,chat
+3658,ternyata dikirimnya dri kantor cabang,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirimnya
+3658,sy tahu nya bhw sy belanja nya di off,No aspect detected,[],-,
+3658,store bukan dri cabang,No aspect detected,[],-,
+3658,pengirimn dri kntr cabang tdk ada promo hadiah,Shipping/Delivery,"['Pricing', 'Shipping/Delivery']",lexicon+fuzzy,"pengirimn~pengiriman, promo"
+3658,jdi yg mau beli produk susu,No aspect detected,[],-,
+3658,jk di etalase ada hadiahnya tanykn sejelas2nya dikirim nya drmn,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+3658,kt sebgai konsumen harus jg kritis,No aspect detected,[],-,
+3658,biarlah hnya sy yg kecewa,No aspect detected,[],-,
+3658,jgn ikut yg lainnya yg sdh langgann minum susu ini,No aspect detected,[],-,
+3658,tetap sehat,No aspect detected,[],-,
+3691,warnanya lucu kecil,Product Quality,['Product Quality'],lexicon,warnanya
+3691,dan ringan,No aspect detected,[],-,
+3691,tp jd keliatan ga kokoh kayak mudah rusak,Product Quality,['Product Quality'],lexicon,rusak
+3691,barang datangnya kayak ga baru,Shipping/Delivery,['Shipping/Delivery'],lexicon,datangnya
+3691,banyak yg lecet di body embernya,No aspect detected,[],-,
+3691,tangkainya mesti di wrapping biar ga gesek ke body ember,No aspect detected,[],-,
+3735,Dapet yang error,Product Quality,['Product Quality'],lexicon,error
+3735,nilai ppm kebaca dalam ribuan,No aspect detected,[],-,
+3735,kualitasnya jeles banget gak dicek dulu sebelum dikirim,Product Quality,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, kualitasnya"
+3735,kecewa dan gak akan beli lagi disini,No aspect detected,[],-,
+3739,Berat,No aspect detected,[],-,
+3739,ngga tajam,No aspect detected,[],-,
+3739,buat potong daun aja ngga bisa,No aspect detected,[],-,
+3743,Pesen yg besar sama yg kecil warna putih,Product Quality,['Product Quality'],lexicon,warna
+3743,Yg kecil warnanya kusem cenderung warna kuning kaya plastik murah,Product Quality,"['Product Quality', 'Pricing']",lexicon,"murah, warna, warnanya"
+3743,Beda ga kaya saya pertamakali pesen di sini,No aspect detected,[],-,
+3743,Terus tipis banget,Product Quality,['Product Quality'],lexicon,tipis
+3769,ada yg baru 1x dipake penyangga plastiknya sudah keluar dari keranjangnya (sobek jaringnya),No aspect detected,[],-,
+3769,sedangkan yang lain pun engga sampai 1 minggu sudah keluar penyangganya,No aspect detected,[],-,
+3769,kualitasnya tolong di tingkatkan,Product Quality,['Product Quality'],lexicon,kualitasnya
+3774,ada yg patah gantungannya,No aspect detected,[],-,
+3793,Kualitas kurang bagus,Product Quality,['Product Quality'],lexicon,kualitas
+3793,kertasnya tipis,Product Quality,['Product Quality'],lexicon,tipis
+3793,bukan buku original,Product Quality,['Product Quality'],lexicon,original
+3798,pengirimannya lama banget,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengirimannya
+3801,Buku palsu,Product Quality,['Product Quality'],lexicon,palsu
+3806,Sampul gue yang dikasih ga bagus,Product Quality,['Product Quality'],lexicon,bagus
+3806,ada bagian peyot,No aspect detected,[],-,
+3806,Padahal gue beli buku baru,No aspect detected,[],-,
+3810,Prosesnya dan sampainya lama,No aspect detected,[],-,
+3810,Eh datang2 bukunya penyok,Packaging,['Packaging'],lexicon+fuzzy,penyok
+3816,Buku ini belum saya terima,No aspect detected,[],-,
+3823,ada halaman yg hilang,No aspect detected,[],-,
+3826,Tidak ada pengaman sama sekali,No aspect detected,[],-,
+3826,bubblewrap juga gaada,No aspect detected,[],-,
+3828,ujung hardcover pada penyok,Packaging,['Packaging'],lexicon,penyok
+3877,cepet banget rusaknya baru sebulan pake gak bisa nyala _,Product Quality,"['Product Quality', 'Shipping/Delivery']",lexicon+fuzzy,"pake~paket, rusaknya"
+3883,harus lebih kompak lagi antara owner & admin,Seller Service,['Seller Service'],lexicon,admin
+3883,perhatikan stock barang,No aspect detected,[],-,
+3883,jangan kecewakan konsumen,No aspect detected,[],-,
+3883,Terima kasih,No aspect detected,[],-,
+3885,anti lengketnya ok,No aspect detected,[],-,
+3885,hanya saja woknya sangat ringan kl masak yg sedikit pancinya bergeser2 hrs dipegang terus dan yg plg buat kecewa lapisan bawah wok langsung terkelupas pdhl wokny hanya bergeser sedikit krn sy sll masak sll sambil megang woknya,No aspect detected,[],-,
+3885,smg anti lengketnya jg awet,Product Quality,['Product Quality'],lexicon,awet
+3899,Bahan tipis sekali dan cepat habis,Product Quality,['Product Quality'],lexicon,"bahan, cepat, tipis"
+3901,engsel di penutupnya patah,No aspect detected,[],-,
+3901,terpaksa coba beli lem buat dibenerin karena ga bisa ketutup,No aspect detected,[],-,
+3901,mungkin dr pas pengirimannya,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengirimannya
+3901,saran aja pada saat ngirim mungkin sebaiknya tutupnya dipisahin sama bodynya,No aspect detected,[],-,
+3908,Pelayanan nya kurang baik barang juga salah kirim dari awal udah dibilang 0,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"kirim, pelayanan"
+3908,3 malah dikirim 1 2,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+3914,kurang puas,No aspect detected,[],-,
+3919,sama dengan spos cuci piring yg lain,No aspect detected,[],-,
+3919,cuma lebih mahal aja,Pricing,['Pricing'],lexicon,mahal
+3927,abis pencet beli,No aspect detected,[],-,
+3927,eh cek di **** ternyata lebih murah,Pricing,['Pricing'],lexicon,murah
+3927,produk dibawah ekspetasi,No aspect detected,[],-,
+3938,miring dan penyok,Packaging,['Packaging'],lexicon,penyok
+3942,bagian tombol ada kempot parah,No aspect detected,[],-,
+3942,pabrikan tidak jaga mutu,No aspect detected,[],-,
+3967,barang tidak sesuai dengan produk,Product Quality,['Product Quality'],lexicon,sesuai
+3967,yang dipesan Gm Bear set pisau,No aspect detected,[],-,
+3967,tapi yg datang terkirim merk Buck-I,Shipping/Delivery,['Shipping/Delivery'],lexicon,terkirim
+3973,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+3973,barangnya kurang oke,No aspect detected,[],-,
+3973,tutupnya ga menutup rapat di satu sisi,No aspect detected,[],-,
+3974,kurang ya jamnya,No aspect detected,[],-,
+3974,harusny dijelasin display jam gk selalu hidup harus di idupin dulu,No aspect detected,[],-,
+3978,rice cooker baru beli,No aspect detected,[],-,
+3978,tp nasi bau dan berair,No aspect detected,[],-,
+3978,tp tidak bs di ganti barang baru dr toko ini tidak seperti toko2 lain yg kalo barang rusak itungan hari ada garansi toko bs di tukar dgn yg baru bukan diservice seperti yg di sarankan toko,Seller Service,"['Product Quality', 'Seller Service']",lexicon+fuzzy,"rusak, toko, toko2~toko"
+3978,saya sudah bawa ke service center dan hari ini nasinya tetap basah,Seller Service,['Seller Service'],lexicon,service
+3978,jujur saya kecewa krn saya memilih toko ini biar kl kenapa2 ngak ribet,Seller Service,['Seller Service'],lexicon,"jujur, toko"
+3978,ternyata saya salah,No aspect detected,[],-,
+3978,saya beli rice cooker mahal menurut saya agar bisa punya rice cooker bagus,Pricing,"['Product Quality', 'Pricing']",lexicon,"bagus, mahal"
+3978,tp nyatanya seperti ini saya sangat kecewa,No aspect detected,[],-,
+3981,Harga di struk yang dimasukkan di kotaknya beda dengan harga yang ditampilkan di tokopedia,Pricing,['Pricing'],lexicon,harga
+3981,Kok bisa harganya lebih mahal ya,Pricing,['Pricing'],lexicon,"harganya, mahal"
+3981,Di struk beda jauh harganya,Pricing,['Pricing'],lexicon,harganya
+3997,Penggunaan di HP Samsung: Kualitas suara baik,Product Quality,['Product Quality'],lexicon,"kualitas, suara"
+3997,Kualitas mic standar menuju buruk (suara harus keras baru bisa terdengar oleh lawan bicara),Product Quality,['Product Quality'],lexicon,"kualitas, suara"
+3997,Pengguanan di MacBook: Ketika terhubung kualitas suara baik,Product Quality,['Product Quality'],lexicon,"kualitas, suara"
+3997,namun selalu terputus (tidak stabil koneksinya),No aspect detected,[],-,
+3997,sehingga tidak bisa digunakan,No aspect detected,[],-,
+3997,Buat temen-temen yang perlu connect ke laptop gitu mending cari TWS lain deh,No aspect detected,[],-,
+3997,Soalnya koneksinya ke laptop enggak stabil Sekian,Product Quality,['Product Quality'],fuzzy,enggak~enak
+4000,pesan 2 yang satu setengahnya mati,Product Quality,['Product Quality'],lexicon,mati
+4040,barang sangat bagus,Product Quality,['Product Quality'],lexicon,bagus
+4040,no lecet,No aspect detected,[],-,
+4040,no rusak,Product Quality,['Product Quality'],lexicon,rusak
+4040,super sekaliii terimakasih,No aspect detected,[],-,
+4040,sukses selalu,No aspect detected,[],-,
+4040,jaga kesehatan,No aspect detected,[],-,
+4052,berfungsi dngn baik,Product Quality,['Product Quality'],lexicon,berfungsi
+4052,playanan toko ini sangat bagus,Seller Service,['Seller Service'],lexicon+fuzzy,"playanan~pelayanan, toko"
+4052,saya saran kan belanja ditoko ini,No aspect detected,[],-,
+4052,gak bikin kecewa pelanggan,No aspect detected,[],-,
+4052,best of the best lah toko ini,Seller Service,['Seller Service'],lexicon,toko
+4058,barang sdh di terima dgn selamat dan barang nya muantaaap sekali,No aspect detected,[],-,
+4058,maju dan terus berkembang buat toko nya,Seller Service,['Seller Service'],lexicon,toko
+4059,Makasi gan barang dah sampai aman dan langsung dipakai,No aspect detected,[],-,
+4059,barangnya bagus,Product Quality,['Product Quality'],lexicon,bagus
+4059,slalu memuaskan terus belanja disini,No aspect detected,[],-,
+4063,Recommend banget beli disini,No aspect detected,[],-,
+4063,Respon cepet banget ga ada itungan menit,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+4063,dikasih best price harga ok,Pricing,['Pricing'],lexicon,"harga, price"
+4063,mau tanya apapun di respon,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+4063,sampe di kasih no WA,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+4063,dan sabar banget tungguin semua sampe Ok,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+4063,di call sampe 24 menit,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+4063,jarang2 ketemu yg begini,No aspect detected,[],-,
+4063,thanks banget ya,No aspect detected,[],-,
+4063,PUAS BANGET DAN RECOMMEND BANGET,No aspect detected,[],-,
+4066,Highly recomend,No aspect detected,[],-,
+4066,Mantap seller ini pengiriman super kilat,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon,"kilat, pengiriman, seller"
+4066,cuma 1x24jam sampai,No aspect detected,[],-,
+4066,ada yg kurang kirim saya wa cepat dibalas dan langsung dikirim kekurangannya ramah,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon,"dibalas, dikirim, kirim, ramah"
+4066,respon sangat baik,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+4068,Alhamdulillah paket sampai dgn cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+4068,suaranya jernih juga,Product Quality,['Product Quality'],lexicon,suaranya
+4068,ibu saya seneng bisa denger radio rodja lagi,No aspect detected,[],-,
+4068,Seller ramah dan responsif,Seller Service,['Seller Service'],lexicon+fuzzy,"ramah, responsif~respons, seller"
+4068,Semoga awet produknya,Product Quality,['Product Quality'],lexicon,awet
+4068,Semoga berkah untuk seller,Seller Service,['Seller Service'],lexicon,seller
+4102,Ukuran sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, ukuran"
+4102,Bahannya berkualitas,Product Quality,['Product Quality'],lexicon,bahannya
+4102,Nyaman dipakai si kecil,Product Quality,['Product Quality'],lexicon,nyaman
+4102,Modelnya keren,No aspect detected,[],-,
+4116,tas nya bagus banget,Product Quality,['Product Quality'],lexicon,bagus
+4116,bahannya juga tebel,Product Quality,['Product Quality'],lexicon,bahannya
+4116,pengiriman barang juga cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4131,Buat gonta ganti main sehari2 ga usah beli yg ratusan ribu,No aspect detected,[],-,
+4131,mending buat belanja dapur,No aspect detected,[],-,
+4131,proses & delivery cepet mantab,Shipping/Delivery,['Shipping/Delivery'],lexicon,delivery
+4132,mantep banget,No aspect detected,[],-,
+4132,bahan adem harga murah,Pricing,"['Product Quality', 'Pricing']",lexicon,"bahan, harga, murah"
+4132,langsung dipake anak saya,No aspect detected,[],-,
+4132,thanks seller,Seller Service,['Seller Service'],lexicon,seller
+4133,sesuai pesanan,Product Quality,['Product Quality'],lexicon,sesuai
+4133,motif garis dan polos,No aspect detected,[],-,
+4133,bahan sesuai hrg mksh,Product Quality,['Product Quality'],lexicon,"bahan, sesuai"
+4136,lumayan sesuai hrg,Product Quality,['Product Quality'],lexicon,sesuai
+4136,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4146,proses cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+4146,celana lumayan bagus,Product Quality,['Product Quality'],lexicon,bagus
+4146,makasih selleer,Seller Service,['Seller Service'],fuzzy,selleer~seller
+4152,dengan harga segitu lumayan bagus suka,Pricing,['Pricing'],lexicon,harga
+4160,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4160,produk nyaman buat dipakai dirumah,Product Quality,['Product Quality'],lexicon,nyaman
+4181,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4181,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+4181,agak menerawang dan tipis,Product Quality,['Product Quality'],lexicon,tipis
+4182,barangnya bagus sesuai pesanan,Product Quality,['Product Quality'],lexicon,"bagus, sesuai"
+4186,Bahannya tipis & agak kasar,Product Quality,['Product Quality'],lexicon,"bahannya, kasar, tipis"
+4186,Pengiriman cepet,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4200,bagus murah,Product Quality,"['Product Quality', 'Pricing']",lexicon,"bagus, murah"
+4201,warnanya beda dgn gambar,Product Quality,['Product Quality'],lexicon,warnanya
+4201,Tidak menerawang,No aspect detected,[],-,
+4201,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4201,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+4217,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4217,Jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+4222,Suka,No aspect detected,[],-,
+4222,jilbabnya bagus+nyaman dipake,Product Quality,['Product Quality'],lexicon,"bagus, nyaman"
+4225,barang sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+4225,pengiriman cepat makasih,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4233,Jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+4233,Modelnya cantik,No aspect detected,[],-,
+4233,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+4233,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4233,Tidak menerawang,No aspect detected,[],-,
+4234,suka banget,No aspect detected,[],-,
+4234,makasih kak,No aspect detected,[],-,
+4250,Tidak menerawang,No aspect detected,[],-,
+4250,Mudah dibentuk,No aspect detected,[],-,
+4250,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+4250,Jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+4250,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4250,Warnanya cantik,Product Quality,['Product Quality'],lexicon,warnanya
+4250,Modelnya cantik,No aspect detected,[],-,
+4254,Tidak menerawang,No aspect detected,[],-,
+4254,Nyaman dipakai,Product Quality,['Product Quality'],lexicon,nyaman
+4254,Bahannya adem,Product Quality,['Product Quality'],lexicon,bahannya
+4254,Jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+4270,kopernya penuh lecet-lecet dan terkelupas dimana-mana,No aspect detected,[],-,
+4275,Bagian dalam berantakan semua benang nya,No aspect detected,[],-,
+4275,seandainya bisa lebih bagus,Product Quality,['Product Quality'],lexicon,bagus
+4275,tambah mahal sedikit pasti banyak yg mau ini,Pricing,['Pricing'],lexicon,mahal
+4275,bagus luar nya,Product Quality,['Product Quality'],lexicon,bagus
+4321,bahannya dicuci luntur mengenai baju yg lain,Product Quality,['Product Quality'],lexicon,bahannya
+4328,ga sesuai permintaan,Product Quality,['Product Quality'],lexicon,sesuai
+4328,udh jelas2 dikasi keterangan orderannya dan di chat biar inget eeh,Seller Service,['Seller Service'],lexicon,chat
+4328,malah barang yg datang warna tdk sesuai dengan jumlah warna yg diinginkan,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+4328,pengen cepet ngirim aja ini lapaknya,No aspect detected,[],-,
+4328,klo ga punya stok jgn di approve,No aspect detected,[],-,
+4337,bolong dikitt,No aspect detected,[],-,
+4337,lama lama bisa lebar nih,No aspect detected,[],-,
+4337,orderan kali ini yaa agak kecewa,No aspect detected,[],-,
+4370,Barang -1,No aspect detected,[],-,
+4370,chat no resp,Seller Service,['Seller Service'],lexicon,chat
+4378,bahan terlalu tipis,Product Quality,['Product Quality'],lexicon,"bahan, tipis"
+4378,jahitan kurang kuat,Product Quality,['Product Quality'],lexicon,jahitan
+4378,bs cpt sobek,No aspect detected,[],-,
+4379,ini jg sy tdk rekomend krn body sy tinggi jd klu dpke pendek sy gak nyaman & klu berkeringat itu basah banget spt disiram air ini mungkin krn bahanya yg sutra jpg,Product Quality,['Product Quality'],lexicon+fuzzy,"bahanya~bahan, nyaman"
+4379,oy tangannya jg pendek bingit,No aspect detected,[],-,
+4379,maaf y,No aspect detected,[],-,
+4390,Bahannya beda dari orderan yg warna coklat dan baru di pakai sekali langsung robek,Product Quality,['Product Quality'],lexicon,"bahannya, warna"
+4401,Boleh murah,Pricing,['Pricing'],lexicon,murah
+4401,tp jangan murahan,Pricing,['Pricing'],lexicon+fuzzy,"murahan, murahan~murah"
+4401,Produk masih banyak reject nya,No aspect detected,[],-,
+4401,Jahitan berantakan,Product Quality,['Product Quality'],lexicon,jahitan
+4401,sol banyak longgar dan tidak rapih,Packaging,['Packaging'],lexicon+fuzzy,"rapih, rapih~rapi"
+4401,Pengiriman pun di reschedule di pending se suka hati penjual tanpa memberikan alasan sebab yg jelas,Shipping/Delivery,"['Shipping/Delivery', 'Seller Service']",lexicon,"pengiriman, penjual"
+4401,Packaging tidak rapih,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+4401,Anehnya foto tidak bisa di upload,No aspect detected,[],-,
+4414,produknya mudah rusak Dan kalo kena kuku Dan yg tajam2 runcing langsung robek Dan benangnya terurai,Product Quality,['Product Quality'],lexicon,rusak
+4414,mau komplain udah terlanjur dibuka Dan dipakai semua barang nya,Seller Service,['Seller Service'],lexicon+fuzzy,"komplain, komplain~komplain"
+4414,Saya merasa dirugikan apalagi Saya biasa beli yg bermerek,No aspect detected,[],-,
+4414,walaupun Mahal puas,Pricing,['Pricing'],lexicon,mahal
+4414,ini Saya coba beli produk ini malah bikin habis uang,No aspect detected,[],-,
+4414,Saya harus beli lagi CD SKRG,No aspect detected,[],-,
+4419,dompetnya kecil bahannya tipis,Product Quality,['Product Quality'],lexicon,"bahannya, tipis"
+4445,yg direquest sama dikirim warnanya beda,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, warnanya"
+4456,bahannya jelek,Product Quality,['Product Quality'],lexicon,bahannya
+4456,pokoknya kecewaaaa aja,No aspect detected,[],-,
+4462,tidak bisa hidup,No aspect detected,[],-,
+4466,setelah dipakai selama beberapa hari suara menjadi tidak jelas apakah produk ini ori,Product Quality,['Product Quality'],lexicon,"ori, suara"
+4466,saya liat di sarung seruling itu bukan made in indonesia,No aspect detected,[],-,
+4466,tetapi di serulingnya itu made in indonesia apa itu yamaha kw,Product Quality,['Product Quality'],lexicon,kw
+4472,Tipis banget bahan parasutnya,Product Quality,['Product Quality'],lexicon,"bahan, tipis"
+4472,Dan tidak ada keterangan penjelasan tebal atau tipisnya,Product Quality,['Product Quality'],lexicon,"tebal, tipisnya"
+4472,Mungkin seller perlu perjelas,Seller Service,['Seller Service'],lexicon,seller
+4473,barang lama sampai,No aspect detected,[],-,
+4473,tidak sesuai dengan timeline,Product Quality,['Product Quality'],lexicon,sesuai
+4477,Saya sangat kecewa dengan attitude dan respon penjual,Seller Service,['Seller Service'],lexicon+fuzzy,"penjual, respon, respon~respons"
+4477,Di awal confirm standbook warna putih,Product Quality,['Product Quality'],lexicon,warna
+4477,tetapi saat kedatangan warna hitam,Product Quality,['Product Quality'],lexicon,warna
+4477,Saat di tanyakan slow response,Seller Service,['Seller Service'],lexicon+fuzzy,"response, response~respons"
+4477,sangat berbeda sekali saat sebelum pembelian yaitu bisa fast response,Seller Service,['Seller Service'],lexicon+fuzzy,"response, response~respons"
+4477,Dan tidak ada bahasa maaf sama sekali,No aspect detected,[],-,
+4477,Hati hati beli di toko ini,Seller Service,['Seller Service'],lexicon,toko
+4477,sakit hati dengan attitude dan tidak beretika,No aspect detected,[],-,
+4477,SAMA SEKALI GA REKOMENDASI,No aspect detected,[],-,
+4491,Memang sih murah barangnya,Pricing,['Pricing'],lexicon,murah
+4491,Tp boleh lah ya komplain,Seller Service,['Seller Service'],lexicon+fuzzy,"komplain, komplain~komplain"
+4491,Btw ini sy yg ga bisa make nya apa barangnya yg rusak ya,Product Quality,['Product Quality'],lexicon,rusak
+4491,Udh pake splitter jg ga fungsi,Shipping/Delivery,"['Product Quality', 'Shipping/Delivery']",lexicon+fuzzy,"fungsi, pake~paket"
+4504,suaranya tetep ae kecil,Product Quality,['Product Quality'],lexicon,suaranya
+4505,Lama pengirimannya,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengirimannya
+4521,barang sudah sampai,No aspect detected,[],-,
+4523,barangnya sampai dgn selamat,No aspect detected,[],-,
+4523,bonus 2 pic,No aspect detected,[],-,
+4523,pengirimannya aman,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengirimannya
+4523,capo plastik motif kayu,No aspect detected,[],-,
+4523,bantalannya karet,No aspect detected,[],-,
+4523,semoga awet,Product Quality,['Product Quality'],lexicon,awet
+4527,respon cepat,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons"
+4527,kiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon+fuzzy,"kiriman, kiriman~kirim"
+4527,barang sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+4527,recommended seller,Seller Service,['Seller Service'],lexicon,seller
+4543,Sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+4543,Packing Positive,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+4588,seller responsif dan membimbing step by step sampai bisa,Seller Service,['Seller Service'],lexicon+fuzzy,"responsif~respons, seller"
+4589,Gameny aman buat online offline,No aspect detected,[],-,
+4589,Anak saya suka banget mainnya,No aspect detected,[],-,
+4589,trims seller,Seller Service,['Seller Service'],lexicon,seller
+4597,bagus,Product Quality,['Product Quality'],lexicon,bagus
+4597,angin nya terasa kuat,No aspect detected,[],-,
+4597,tapi belum kebiasa ama getarannya doang yang agak kuat,No aspect detected,[],-,
+4606,Gueeeercep pol,No aspect detected,[],-,
+4606,nanya2 di jam 9,No aspect detected,[],-,
+4606,jam 10 transaksi,No aspect detected,[],-,
+4606,jam 12 barang udah sampe dari tangerang ke sudirman,Shipping/Delivery,['Shipping/Delivery'],lexicon,sampe
+4606,packing terbukti aman karena saat pengiriman terjadi hujan (instant courier),Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, pengiriman"
+4606,pas unboxing isi paket tetap kering,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+4606,sukses terus gan recsel,No aspect detected,[],-,
+4637,Puas lah,No aspect detected,[],-,
+4637,fast response,Seller Service,['Seller Service'],lexicon+fuzzy,"response, response~respons"
+4637,Cuman masih sering close sendiri,No aspect detected,[],-,
+4637,saking sibuk,No aspect detected,[],-,
+4637,belum sempat dicek,No aspect detected,[],-,
+4637,Recommended seller,Seller Service,['Seller Service'],lexicon,seller
+4637,gaming terbaik,No aspect detected,[],-,
+4637,Game nya seru,No aspect detected,[],-,
+4641,respon cepat pengiriman cepat,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"pengiriman, respon, respon~respons"
+4641,sampai dengan baik dan bisa dimainkan,No aspect detected,[],-,
+4665,IMEI terdaftar di Kemenperin Barangnya original,Product Quality,['Product Quality'],lexicon,original
+4665,Penjualnya ramahbanget Barangnya mulus Proses pesanan cepat Berfungsi dengan baik Packaging rapi Ada garansi iBox,Product Quality,"['Product Quality', 'Packaging', 'Seller Service']",lexicon+fuzzy,"berfungsi, mulus, packaging, packaging~packing, penjualnya"
+4672,Kemasan disegel,Packaging,['Packaging'],lexicon,kemasan
+4672,Spesifikasi sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+4672,Warna sesuai pesanan,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+4676,Recommended seller,Seller Service,['Seller Service'],lexicon,seller
+4676,fast respons,Seller Service,['Seller Service'],lexicon+fuzzy,"respons, respons~response"
+4676,kualitas barang cukup,Product Quality,['Product Quality'],lexicon,kualitas
+4676,sesu�i harga terimakasih,Pricing,['Pricing'],lexicon,harga
+4691,Baru coba satu Sip Mantul,No aspect detected,[],-,
+4691,Mudah mudahan yg satunya jg berfungsi sesuai deskripsi,Product Quality,['Product Quality'],lexicon,"berfungsi, sesuai"
+4691,Thanks Gan,No aspect detected,[],-,
+4693,barang sampai dan sesuai harapan,Product Quality,['Product Quality'],lexicon,sesuai
+4697,Original Amazon,Product Quality,['Product Quality'],lexicon,original
+4697,Proses pesanan cepat Packaging aman,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"cepat, packaging, packaging~packing"
+4697,Packaging rapi Respon penjualnya top Gampang dibawa-bawa Enak buat baca,Seller Service,"['Product Quality', 'Packaging', 'Seller Service']",lexicon+fuzzy,"enak, packaging, packaging~packing, penjualnya, respon, respon~respons"
+4724,Suara yang dihasilkan oke dan jelas,Product Quality,['Product Quality'],lexicon,suara
+4724,Tidak terdpat maslah Mkasih,No aspect detected,[],-,
+4731,Ada garansi resmi,Shipping/Delivery,['Shipping/Delivery'],fuzzy,resmi~resi
+4731,Kelengkapan sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+4731,Kemasan disegel,Packaging,['Packaging'],lexicon,kemasan
+4731,Spesifikasi sesuai,Product Quality,['Product Quality'],lexicon,sesuai
+4750,Barangnya original,Product Quality,['Product Quality'],lexicon,original
+4750,Desainnya modern,No aspect detected,[],-,
+4759,layanan pengiriman kurang memuaskan,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon,"layanan, pengiriman"
+4759,kardus dlm keadaan penyok,Packaging,['Packaging'],lexicon,"kardus, penyok"
+4759,untung bagian dalam tidak pecah,Product Quality,['Product Quality'],lexicon,pecah
+4759,secara saya order product cair,No aspect detected,[],-,
+4762,ampuuuunnn dibngkus pake plastik bening,Packaging,"['Packaging', 'Shipping/Delivery']",fuzzy,"dibngkus~dibungkus, pake~paket"
+4762,jdi malu krn diperumahan ada yg jual,No aspect detected,[],-,
+4762,tp mlh beli online,No aspect detected,[],-,
+4762,soalnya paket dtng ditaruh di kursi pos satpam (khusus buat semua paket seperumahan)mikir2 klo mau beli disini lgi,Shipping/Delivery,['Shipping/Delivery'],lexicon,paket
+4766,Klaim produknya tdk mengkerut,No aspect detected,[],-,
+4766,trnyata baru bbrp hari dipake,No aspect detected,[],-,
+4766,Korsetnya mengkerut bikin ga nyaman Sadd,Product Quality,['Product Quality'],lexicon,nyaman
+4778,PRODUK DIKIRIM TIDAK LENGKAP,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+4811,sangat mengecewakan,No aspect detected,[],-,
+4811,mengira dapat bonus ternyata zonk gara2 penawaran paksa ektra shipping,Shipping/Delivery,['Shipping/Delivery'],lexicon,shipping
+4811,hati2 guys sama jebakan free ongkir ini yg ternyata menghilangkan menghapu bonus,Shipping/Delivery,['Shipping/Delivery'],lexicon,ongkir
+4824,pihak toko lama dalam mengirim barang,Seller Service,['Seller Service'],lexicon,toko
+4824,warna barang tidak sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+4849,ganti mengunakan sirclo packing susu hancur semuapayah 4 kotak rusak semua,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, rusak"
+4861,Judul & deskripsi misleading,No aspect detected,[],-,
+4861,bikin org salah paham & udah keburu yg nyampe nggak sesuai pesanan,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"nyampe, sesuai"
+4861,Ini blm pasti dpt right light ya,No aspect detected,[],-,
+4861,hati2 kl beli,No aspect detected,[],-,
+4868,Barang di terima banyak yg bocor keluar dan banyak yg kosong,Packaging,['Packaging'],lexicon,bocor
+4868,barang tidak sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+4874,Aduk Ka,No aspect detected,[],-,
+4874,kenapa ya makin ke sini pengiriman barang nya makin jelek,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4874,barang banyak yg keriput kusut rusak,Product Quality,['Product Quality'],lexicon,rusak
+4874,tolong dong ke depannya di perbaiki,No aspect detected,[],-,
+4894,Produk yang saya terima kondisi motor sabliziernya kurang baik,No aspect detected,[],-,
+4894,al hasil video bukannya jadi mulus malah unstableized,Product Quality,['Product Quality'],lexicon,mulus
+4897,kabel jack nya sangat tidak bagus,Product Quality,['Product Quality'],lexicon,bagus
+4897,saya colok ke mic nya tidak terbaca,No aspect detected,[],-,
+4897,saya coba colok ke speaker harus di teken biar nyala suara,Product Quality,['Product Quality'],lexicon,suara
+4897,untuk mic nya bagus,Product Quality,['Product Quality'],lexicon,bagus
+4897,tapi saya harus pake jack yang lain,Shipping/Delivery,['Shipping/Delivery'],fuzzy,pake~paket
+4902,Udah bbrp kali beli disini (di app ijo & oren),No aspect detected,[],-,
+4902,puas dgn barangnya,No aspect detected,[],-,
+4902,Hanya saja di pembelian terakhir ini,No aspect detected,[],-,
+4902,kecewa sih,No aspect detected,[],-,
+4902,Saya beli Oyster Cement,No aspect detected,[],-,
+4902,dengan asumsi warnanya abu muda seperti Dove Grey Cement,Product Quality,['Product Quality'],lexicon,warnanya
+4902,hanya saja lebih mulus teksturnya (sprti di katalog),Product Quality,['Product Quality'],lexicon,mulus
+4902,Sudah saya cari referensi foto2 ulasan juga blm menemukan foto realnya,No aspect detected,[],-,
+4902,Jadi saya order saja,No aspect detected,[],-,
+4902,Ternyata pas datang,Shipping/Delivery,['Shipping/Delivery'],lexicon,datang
+4902,hasilnya jauh lebih kuning dari bayangan,No aspect detected,[],-,
+4902,Lalu saya bandingkan dengan Dove Grey Cement saya dari pembelian sebelumnya,No aspect detected,[],-,
+4902,tnyata beda banget (photo attached),No aspect detected,[],-,
+4902,Mgkn lain kali Seller kalo foto produknya,Seller Service,['Seller Service'],lexicon,seller
+4902,disetting dulu lighting/white balancenya supaya akurat & netral warnanya antar produk,Product Quality,['Product Quality'],lexicon,warnanya
+4902,Seller jg kurang komunikatif,Seller Service,['Seller Service'],lexicon,seller
+4902,sblmnya pernah minta foto produknya yg lebih jelas / zoom in,No aspect detected,[],-,
+4902,tidak diberikan,No aspect detected,[],-,
+4902,Bagi customer selanjutnya,No aspect detected,[],-,
+4902,pls note Oyster Cement sprti ini ya,No aspect detected,[],-,
+4902,Plus point: packing rapi & pengiriman cepat,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"packing, packing~packaging, pengiriman"
+4909,pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+4909,tp kurang teliti saat dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+4909,Macro Lensnya tidak ada saya,No aspect detected,[],-,
+4909,cuma dapet fish eye sama wide angle :(,No aspect detected,[],-,
+4909,padahal macro lens yg saya mau,No aspect detected,[],-,
+4909,Mohon dicek dulu seblm dikirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,dikirim
+4909,agak kecewa,No aspect detected,[],-,
+4927,Gampang lepas dan kurang nge-grip di new Fujifilm X-T3 saya,No aspect detected,[],-,
+4940,Respon seller bagus,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons, seller"
+4940,tapi produknya tidak,No aspect detected,[],-,
+4940,suaranya kecil masih kalah dengan mic hp internal,Product Quality,['Product Quality'],lexicon,suaranya
+4940,Harga sangat tidak sesuai dengan kualitas,Product Quality,"['Product Quality', 'Pricing']",lexicon,"harga, kualitas, sesuai"
+4949,kualitasnya mengecewakan,Product Quality,['Product Quality'],lexicon,kualitasnya
+4949,blm dipake sudah rusak bola joinnya,Product Quality,['Product Quality'],lexicon,rusak
+4954,barang yg sampai tidak sesuai pesanan,Product Quality,['Product Quality'],lexicon,sesuai
+4968,Kardusnya penyot packingnya kurang aman terus katanya dpat gratis 10pc masker padahl Gak ada,Packaging,['Packaging'],lexicon+fuzzy,"kardusnya, packingnya, packingnya~packaging, penyot~penyok"
+4971,Kualitas produk bgs sebenarnya tapi,Product Quality,['Product Quality'],lexicon,kualitas
+4971,sayangnya isi pensil alisnya patah2,No aspect detected,[],-,
+4971,ajukan komplain n seller mau tukarkan,Seller Service,['Seller Service'],lexicon+fuzzy,"komplain, komplain~komplain, seller"
+4971,tapi kan repot pembeli hrs krm balik lagi barangnya yg ga seberapa,No aspect detected,[],-,
+4971,Kalo dituker n dtg brg rusak lg kan apes,Product Quality,['Product Quality'],lexicon,rusak
+4971,bikin kerjaan namanya,No aspect detected,[],-,
+4971,Saran aja,No aspect detected,[],-,
+4971,klo bs gnti lsg ke pembeli tanpa hrs retur2 krn nama brand ini lumayan baik n marketnya bsr,Seller Service,['Seller Service'],fuzzy,retur2~retur
+4971,Kalo ga bs gnti stdknya kompensasi potongan hrga,Pricing,['Pricing'],fuzzy,hrga~harga
+4971,Klo pembeli hrs krm balik lagi pensil alis rusak yg hrganya 10rban lebih,Product Quality,"['Product Quality', 'Pricing']",lexicon+fuzzy,"hrganya~harga, rusak"
+4971,keknya mending ikhlaskan aja kebetulan dpet brg cacat,Product Quality,['Product Quality'],lexicon,cacat
+4977,Ada 1 shade yg salah kirim,Shipping/Delivery,['Shipping/Delivery'],lexicon,kirim
+4981,barang yg dikirim tdk sesuai,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"dikirim, sesuai"
+4981,harusnya cat kuku,No aspect detected,[],-,
+4981,yg datangnya eyesedo,Shipping/Delivery,['Shipping/Delivery'],lexicon,datangnya
+4982,kecewa banget pengiriman hanya dibungkus buble wrap doang sehinga ptodak ada yg pecah,Packaging,"['Shipping/Delivery', 'Product Quality', 'Packaging']",lexicon+fuzzy,"buble~bubble, dibungkus, pecah, pengiriman, wrap"
+4982,dan ada prodak yg bocor tetap dikirim ketika dikomplain disuruh kirim balik bayar ongkosnya rp 10 ribu,Shipping/Delivery,"['Shipping/Delivery', 'Packaging', 'Pricing']",lexicon,"bocor, dikirim, kirim, ongkosnya"
+4982,tapi dikembalikan hanya rp 6 ribu sj,No aspect detected,[],-,
+4982,quality kontrolnya jelek,Product Quality,['Product Quality'],lexicon,quality
+4982,pengemasan nya seadanya sj,No aspect detected,[],-,
+4995,warna tdk sesuai dg yg diinginkan,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+4998,sudah sampai,No aspect detected,[],-,
+4998,tapi tutupnya pecah,Product Quality,['Product Quality'],lexicon,pecah
+5017,barangnya bagus,Product Quality,['Product Quality'],lexicon,bagus
+5017,cuman agak berdebu aja,No aspect detected,[],-,
+5018,Barang sesuai harapan,Product Quality,['Product Quality'],lexicon,sesuai
+5018,muat banyak barang sehingga membuat meja rias lebih rapi,Packaging,['Packaging'],lexicon+fuzzy,"rapi, rapi~rapih"
+5021,barangny persis di gambar sesuai dg pesanan,Product Quality,['Product Quality'],lexicon,sesuai
+5035,Nyaman di kulit,Product Quality,['Product Quality'],lexicon,nyaman
+5035,Packaging simpel,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+5035,Proses pesanan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+5035,Packaging aman,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+5035,Packaging rapi,Packaging,['Packaging'],lexicon+fuzzy,"packaging, packaging~packing"
+5036,Proses pesanan cepat Packaging aman,Packaging,"['Shipping/Delivery', 'Packaging']",lexicon+fuzzy,"cepat, packaging, packaging~packing"
+5051,mantep pake segel asli,Shipping/Delivery,"['Packaging', 'Shipping/Delivery']",lexicon+fuzzy,"pake~paket, segel"
+5072,Barang diterima dengan baik,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+5072,Terimakasihh ya,No aspect detected,[],-,
+5072,semoga bermanfaat,No aspect detected,[],-,
+5075,puas ini mao pesen lagi ya kak,No aspect detected,[],-,
+5077,Pelayanan cepat,Seller Service,['Seller Service'],lexicon,pelayanan
+5077,barang sesuai dan service bagus,Product Quality,"['Product Quality', 'Seller Service']",lexicon,"service, sesuai"
+5087,barang sudah sampai dengan cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+5087,sesuai dengan deskripsi produk berfungsi dengan baik,Product Quality,['Product Quality'],lexicon,"berfungsi, sesuai"
+5087,packingnya rapih dan dibungkus dengan tebal recommended banget,Packaging,"['Product Quality', 'Packaging']",lexicon+fuzzy,"dibungkus, packingnya, packingnya~packaging, tebal"
+5091,Puasss banget packing aman,Packaging,['Packaging'],lexicon+fuzzy,"packing, packing~packaging"
+5091,barang diterima dengan selamat,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+5091,thank you,No aspect detected,[],-,
+5138,Slalu beli di official shop,No aspect detected,[],-,
+5138,ga pernah kecewa,No aspect detected,[],-,
+5138,makasi seller,Seller Service,['Seller Service'],lexicon,seller
+5143,Produk sesuai deskripsi,Product Quality,['Product Quality'],lexicon,sesuai
+5143,Packing rapi dan aman dengan dus dan bubble wrap,Packaging,['Packaging'],lexicon+fuzzy,"bubble, dus, packing, packing~packaging, wrap"
+5143,Pengiriman cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,pengiriman
+5143,Pagi pesan,No aspect detected,[],-,
+5143,sore sampai,No aspect detected,[],-,
+5176,payungnya bagus,Product Quality,['Product Quality'],lexicon,bagus
+5176,tapi warnanya seharusnya yg ungu,Product Quality,['Product Quality'],lexicon,warnanya
+5176,tapi yg dtg pink,No aspect detected,[],-,
+5176,btw terima kasih buat hadiah pembelian pertamanya,No aspect detected,[],-,
+5176,Kualitas Product Bagus Recomended,Product Quality,['Product Quality'],lexicon,kualitas
+5176,Material bagus,Product Quality,['Product Quality'],lexicon,bagus
+5180,Barang dateng dengan kondisi baik,Shipping/Delivery,['Shipping/Delivery'],fuzzy,dateng~datang
+5180,pengiriman sesuai estimasi,Shipping/Delivery,"['Shipping/Delivery', 'Product Quality']",lexicon,"estimasi, pengiriman, sesuai"
+5180,dan seller fast respon,Seller Service,['Seller Service'],lexicon+fuzzy,"respon, respon~respons, seller"
+5180,Terima kasih,No aspect detected,[],-,
+5182,alhamdulillah,No aspect detected,[],-,
+5182,produk ini sangat membantu,No aspect detected,[],-,
+5182,yang biasanya membersihkan wc pakai sikat berisik,No aspect detected,[],-,
+5182,kerak tertinggal pada sikat,No aspect detected,[],-,
+5182,kelihatan kotor,No aspect detected,[],-,
+5182,sekarang tergantikan dengan cooger sikat toilet ini,No aspect detected,[],-,
+5182,bahan karetnya membantu saya membersihkan wc disegala waktu,Product Quality,['Product Quality'],lexicon,bahan
+5182,tidak lagi membangunkan anak saya yang masih bayi karena berisik bunyi sikat saat membersihkan toilet / ember mandi,No aspect detected,[],-,
+5182,bahkan bisa membersihkan disela-sela bagian dalam dudukan wc (yang tidak bisa dijangkau sikat toilet konvensional),Product Quality,['Product Quality'],fuzzy,bahkan~bahan
+5182,sedikit tips untuk menempelkan ke dinding keramik kamar mandi,Product Quality,['Product Quality'],fuzzy,tips~tipis
+5182,setelah dibersihkan dengan lap kering/tisu kering,No aspect detected,[],-,
+5182,bisa ditambahkan hair dryer/korek api dibagian yang akan ditempel perekatnya,No aspect detected,[],-,
+5182,cara menempelkannya seperti memasang pelindung kaca layar hp,No aspect detected,[],-,
+5182,dikeluarkan bagian udara didalamnya dengan cara menempelkan bagian atas/bagian bawah (tergantung mana duluan),No aspect detected,[],-,
+5182,gosok2 pakai jari/kuku udara didalamnya sampai tidak ada udara didalam perekatnya,No aspect detected,[],-,
+5182,cooger emang sesuai sama slogannya,Product Quality,['Product Quality'],lexicon,sesuai
+5182,rekomended jelas,No aspect detected,[],-,
+5202,bahannya bagus,Product Quality,['Product Quality'],lexicon,bahannya
+5202,jahitan rapi,Product Quality,['Product Quality'],lexicon+fuzzy,jahitan
+5202,tebal tdk menerawang,Product Quality,['Product Quality'],lexicon,tebal
+5202,udah 3x beli di toko ini dan hasilnya memuaskan,Seller Service,['Seller Service'],lexicon,toko
+5202,respon penjual cepat dan kiriman jg cepat,Seller Service,"['Shipping/Delivery', 'Seller Service']",lexicon+fuzzy,"kiriman, kiriman~kirim, penjual, respon, respon~respons"
+5208,Alhamdulillah barang diterima dlm keadaan baik,Shipping/Delivery,['Shipping/Delivery'],lexicon,diterima
+5208,cuma lecet dikit tpi gak ngaruh,No aspect detected,[],-,
+5208,dianter pakai mobil juga Rekomended,No aspect detected,[],-,
+5208,warna sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+5208,HArga terjangkau,Pricing,['Pricing'],lexicon,"harga, terjangkau"
+5217,Harganya ok banget dengan keiritan solution tineco ini,Pricing,['Pricing'],lexicon,harganya
+5217,Lantai jd keset bersih dan wanginya ga lebay Mantap,Product Quality,['Product Quality'],lexicon,wanginya
+5221,Proses cepat,Shipping/Delivery,['Shipping/Delivery'],lexicon,cepat
+5221,paket dikemas dengan baik dan sampai dengan aman,Shipping/Delivery,"['Shipping/Delivery', 'Packaging']",lexicon,"dikemas, paket"
+5221,Desain dan warna cantik dan minimalis,Product Quality,['Product Quality'],lexicon,warna
+5221,tidak boros tempat dan cocok untuk di kamar tidur,No aspect detected,[],-,
+5222,Keren,No aspect detected,[],-,
+5222,Sampai Langsung Pasang,No aspect detected,[],-,
+5222,jepitannya kelebihan satu,No aspect detected,[],-,
+5222,Lemari Gampang dirakit,No aspect detected,[],-,
+5222,Warna sesuai,Product Quality,['Product Quality'],lexicon,"sesuai, warna"
+5222,Kualitas Ok Kokoh,Product Quality,['Product Quality'],lexicon,kualitas
+5222,mantap mantap,No aspect detected,[],-,
+5241,Harga bersaing,Pricing,['Pricing'],lexicon,harga
+5241,barang sesuai pesanan,Product Quality,['Product Quality'],lexicon,sesuai
+5241,Saya nambah extra packing kardus dan bubble wrap supaya barang aman dan benar sampai dengan selamat alhamdulillaah,Packaging,['Packaging'],lexicon+fuzzy,"bubble, kardus, packing, packing~packaging, wrap"
+5241,Saya sengaja beli dengan tujuan untuk mungut sampah puntung rokok dan saya tanyakan ke Seller apakah bisa,Seller Service,['Seller Service'],lexicon,seller
+5241,kemudian Seller menjawab bisa,Seller Service,['Seller Service'],lexicon,seller
+5241,Setelah sampai saya tes dan berhasil bisa untuk mungut sampah puntung rokok,No aspect detected,[],-,
+5241,Memakainya mudah,No aspect detected,[],-,
+5241,hanya saja lumayan juga ya ternyata beratnya kalo sudah lama megangnya pegel juga hehe Anyways,No aspect detected,[],-,
+5241,terima kasih ya Seller :),Seller Service,['Seller Service'],lexicon,seller

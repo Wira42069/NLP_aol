@@ -1,0 +1,31 @@
+key,model,typo_rate,macro_f1,macro_f1_std,typo_draws
+b0,B0 baseline: TF-IDF unigram + LogReg,0.0,0.572,0.0,1
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.0,0.6176,0.0,1
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.0,0.6318,0.0,1
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.0,0.5976,0.0,1
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.0,0.6671,0.0,1
+b0,B0 baseline: TF-IDF unigram + LogReg,0.1,0.5662,0.017,3
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.1,0.6045,0.0099,3
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.1,0.6141,0.0084,3
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.1,0.5835,0.0043,3
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.1,0.6398,0.0117,3
+b0,B0 baseline: TF-IDF unigram + LogReg,0.2,0.5327,0.02,3
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.2,0.599,0.0224,3
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.2,0.6062,0.0131,3
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.2,0.5726,0.0081,3
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.2,0.614,0.0089,3
+b0,B0 baseline: TF-IDF unigram + LogReg,0.3,0.5164,0.0097,3
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.3,0.6042,0.0113,3
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.3,0.6136,0.0099,3
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.3,0.5777,0.0193,3
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.3,0.6007,0.0157,3
+b0,B0 baseline: TF-IDF unigram + LogReg,0.4,0.5105,0.0183,3
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.4,0.5965,0.0016,3
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.4,0.5991,0.0058,3
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.4,0.5732,0.009,3
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.4,0.57,0.0113,3
+b0,B0 baseline: TF-IDF unigram + LogReg,0.5,0.4885,0.0072,3
+pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.5,0.5884,0.0068,3
+deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.5,0.5871,0.02,3
+previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.5,0.5673,0.0175,3
+indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.5,0.5279,0.0055,3

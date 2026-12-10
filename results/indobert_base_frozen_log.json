@@ -1,0 +1,11 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "reviews_encoded": 5685,
+  "embedding_dim": 768,
+  "pooling": "mean over non-padding tokens of the last hidden layer",
+  "max_len": 128,
+  "seconds_total": 503.1,
+  "ms_per_review": 88.5,
+  "torch_threads": 8,
+  "peak_memory_gb": 2.31
+}

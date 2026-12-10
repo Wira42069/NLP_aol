@@ -1,4 +1,7 @@
-"""Toggleable text preprocessing pipeline (Phase 1).
+"""Toggleable text preprocessing pipeline, used by the preprocessing ablation (experiment E1).
+
+The preset selected by cross-validation is recorded in ``results/experiments_selected.json`` and is
+baked into the deployed scikit-learn pipeline as its first step (see ``src/experiments.py``).
 
 Steps (each can be switched on/off through :class:`PreprocessConfig`):
     1. lowercase
@@ -95,12 +98,10 @@ def resolve_slang_dict(path: str | Path | None = None) -> tuple[dict[str, str], 
         return json.loads(SAVED_SLANG_JSON.read_text(encoding="utf-8")), "json:models/slang_dict.json"
     if EXTERNAL_SLANG_CSV.exists():
         return load_kamusalay(EXTERNAL_SLANG_CSV), "kamusalay:data/external/new_kamusalay.csv"
-    warnings.warn(
-        "new_kamusalay.csv not found in data/external/ - using the tiny built-in fallback slang list. "
-        "Download the real file for proper results (see README step 2).",
-        stacklevel=2,
-    )
-    return dict(FALLBACK_SLANG), "builtin-fallback"
+    # No external dictionary: use the small hand-written list below. This is the configuration
+    # used in experiment E1 (see src/experiments.py); it is deliberately tiny so the ablation tests
+    # whether *any* normalisation helps on top of character n-grams.
+    return dict(FALLBACK_SLANG), "builtin"
 
 
 # --------------------------------------------------------------------------- #
@@ -212,3 +213,53 @@ if __name__ == "__main__":  # tiny demo
     for name, cfg in PRESETS.items():
         print(f"{name:26s}->", Preprocessor(cfg, sd)(demo))
     print("slang source:", src)
+
+
+# --------------------------------------------------------------------------- #
+# scikit-learn wrapper (lets the chosen preset live inside the saved model pipeline)
+# --------------------------------------------------------------------------- #
+from sklearn.base import BaseEstimator, TransformerMixin  # noqa: E402
+
+
+class TextNormalizer(BaseEstimator, TransformerMixin):
+    """``Pipeline`` step that applies one of :data:`PRESETS` (stateless, so ``fit`` is a no-op).
+
+    ``slang`` picks the dictionary used by the slang presets: ``"builtin"`` (the 51-entry
+    :data:`FALLBACK_SLANG`, the setting all experiments in ``experiments.py`` used) or ``"kamusalay"``
+    (the ~15k-entry colloquial lexicon in ``data/external/new_kamusalay.csv``, with the built-in entries
+    taking priority). The class attribute keeps models pickled before this option existed loadable.
+    """
+
+    slang = "builtin"
+
+    def __init__(self, preset: str = "cleaned", slang: str = "builtin"):
+        self.preset = preset
+        self.slang = slang
+
+    def fit(self, X, y=None):  # noqa: N803 - sklearn naming
+        return self
+
+    def _pre(self) -> Preprocessor:
+        cfg = PRESETS[self.preset]
+        return Preprocessor(cfg, slang_dictionary(self.slang) if cfg.slang else None)
+
+    def transform(self, X):  # noqa: N803
+        return self._pre().transform(X)
+
+
+_SLANG_CACHE: dict[str, dict[str, str]] = {}
+
+
+def slang_dictionary(source: str = "builtin") -> dict[str, str]:
+    """``"builtin"`` -> FALLBACK_SLANG; ``"kamusalay"`` -> new_kamusalay.csv merged with FALLBACK_SLANG."""
+    if source == "builtin":
+        return dict(FALLBACK_SLANG)
+    if source != "kamusalay":
+        raise ValueError(f"unknown slang source {source!r}")
+    if source not in _SLANG_CACHE:
+        if not EXTERNAL_SLANG_CSV.exists():
+            raise FileNotFoundError(f"{EXTERNAL_SLANG_CSV} not found (download new_kamusalay.csv, see README)")
+        d = load_kamusalay(EXTERNAL_SLANG_CSV)
+        d.update(FALLBACK_SLANG)
+        _SLANG_CACHE[source] = d
+    return dict(_SLANG_CACHE[source])

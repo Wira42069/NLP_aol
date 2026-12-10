@@ -1,0 +1,35 @@
+{
+  "B0": "raw | tfidf_1 | logreg(C=1, cw=none)",
+  "E1_preset": "cleaned_slang",
+  "E2_features": "word_char",
+  "E3_model": "logreg",
+  "E4_C": 0.3,
+  "E4_class_weight": "balanced",
+  "pass1_label": "cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",
+  "coordinate_descent": [
+    {
+      "pass": 1,
+      "config": "cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",
+      "cv_macro_f1": 0.6179
+    },
+    {
+      "pass": 2,
+      "config": "raw | word_char | logreg(C=1, cw=balanced)",
+      "cv_macro_f1": 0.6342
+    },
+    {
+      "pass": 3,
+      "config": "raw | word_char | logreg(C=1, cw=balanced)",
+      "cv_macro_f1": 0.6342
+    }
+  ],
+  "final_config": {
+    "preset": "raw",
+    "features": "word_char",
+    "model": "logreg",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "train_fraction": 1.0
+  },
+  "final_label": "raw | word_char | logreg(C=1, cw=balanced)"
+}

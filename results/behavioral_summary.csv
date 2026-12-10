@@ -1,0 +1,11 @@
+capability,test_type,tests,passed,pass_rate
+code-switching,MFT,3,2,0.667
+contrast / mixed,MFT,3,1,0.333
+emotion vocabulary,MFT,15,12,0.8
+intensifier,INV,2,2,1.0
+lost emoji (??),INV,1,1,1.0
+negated negative,MFT,4,0,0.0
+negation,DIR,5,4,0.8
+sarcasm,MFT,3,2,0.667
+slang / abbreviation,INV,5,4,0.8
+typos,INV,3,1,0.333

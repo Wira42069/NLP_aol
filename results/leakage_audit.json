@@ -1,0 +1,19 @@
+{
+  "method": "MinHash LSH on punctuation-stripped lowercase token sets, threshold 0.85, confirmed by exact Jaccard",
+  "reviews": 5246,
+  "near_duplicate_pairs": 33,
+  "pairs_within_train_val": 30,
+  "pairs_within_test": 0,
+  "pairs_crossing_split": 3,
+  "pairs_with_different_labels": 7,
+  "median_tokens_in_pair": 2.0,
+  "test_reviews_with_a_train_val_near_duplicate": 3,
+  "leaked_test_reviews_model_accuracy": 1.0,
+  "deployed_test_macro_f1_all": 0.6318,
+  "deployed_test_macro_f1_without_leaked": 0.6306,
+  "deployed_test_macro_f1_without_leaked_ci95": [
+    0.5873,
+    0.6707
+  ],
+  "test_reviews_without_leaked": 522
+}

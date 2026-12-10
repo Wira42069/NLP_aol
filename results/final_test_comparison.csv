@@ -1,0 +1,8 @@
+model,macro_f1,macro_f1_ci95,accuracy,macro_precision,macro_recall,weighted_f1,ece,mean_confidence,macro_f1_noisy,robustness_drop,prediction_flips_noisy,key,train_seconds,ms_per_review_cpu,model_size_mb,train_size
+Majority class ('happy'),0.0987,"[0.090, 0.108]",0.3276,0.0655,0.2,0.1617,0.6724,1.0,0.0987,0.0,0.0,majority,,,,
+B0 baseline: TF-IDF unigram + LogReg,0.572,"[0.528, 0.619]",0.6229,0.5986,0.5637,0.6124,0.0618,0.5628,0.5511,0.0209,0.1276,b0,0.3,0.009,0.2,
+"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",0.6176,"[0.575, 0.657]",0.6419,0.616,0.6249,0.6468,0.0586,0.682,0.5991,0.0185,0.0895,pass1,12.6,0.295,1.2,
+"Selected: raw | word_char | logreg(C=1, cw=balanced)",0.6318,"[0.590, 0.672]",0.661,0.63,0.6349,0.664,0.0638,0.6953,0.6051,0.0267,0.0933,deployed,20.1,0.258,1.4,
+Previous system: word+char TF-IDF + calibrated OVR LightGBM,0.5976,"[0.552, 0.639]",0.6362,0.6146,0.5884,0.631,0.0428,0.5978,0.5804,0.0172,0.0686,previous,,0.463,16.3,
+"IndoBERT-base frozen + LogReg (C=0.003, cw=balanced)",0.5929,"[0.546, 0.633]",0.6229,0.5895,0.6023,0.6258,0.0385,0.6493,0.5631,0.0298,0.1981,indobert_base_frozen,503.1,88.5,498.1,
+"IndoBERT-base fine-tuned (best epoch 3, CPU)",0.6671,"[0.623, 0.706]",0.701,0.6785,0.6607,0.6987,0.0959,0.7848,0.6362,0.0309,0.1295,indobert_base_finetuned,3898.1,51.33,498.5,3776.0

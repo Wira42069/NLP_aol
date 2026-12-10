@@ -1,0 +1,107 @@
+experiment,condition,note,config,seconds_5fold,macro_f1_mean,macro_f1_std,accuracy_mean,accuracy_std,macro_precision_mean,macro_precision_std,macro_recall_mean,macro_recall_std,weighted_f1_mean,weighted_f1_std
+B0,TF-IDF unigram + LogReg (raw text),canonical baseline from the brief,"raw | tfidf_1 | logreg(C=1, cw=none)",5.1,0.5789,0.0088,0.6314,0.0047,0.6151,0.0077,0.5681,0.009,0.6204,0.0062
+E1,text = raw,,"raw | tfidf_12 | logreg(C=1, cw=none)",8.7,0.5594,0.0142,0.6219,0.0143,0.6052,0.0133,0.5501,0.0144,0.6062,0.0146
+E1,text = cleaned,,"cleaned | tfidf_12 | logreg(C=1, cw=none)",7.5,0.5691,0.014,0.6287,0.0139,0.613,0.0118,0.5592,0.0144,0.6145,0.0146
+E1,text = cleaned_slang,,"cleaned_slang | tfidf_12 | logreg(C=1, cw=none)",28.0,0.5796,0.0084,0.6369,0.0095,0.623,0.0039,0.5692,0.0097,0.6234,0.0095
+E1,text = cleaned_slang_stopwords,,"cleaned_slang_stopwords | tfidf_12 | logreg(C=1, cw=none)",23.4,0.5769,0.0108,0.634,0.0101,0.6195,0.0095,0.5667,0.0114,0.6211,0.0105
+E2,BoW counts (1-gram),,"cleaned_slang | bow_1 | logreg(C=1, cw=none)",19.5,0.5837,0.0188,0.6276,0.0152,0.5955,0.0172,0.5776,0.0196,0.6225,0.016
+E2,TF-IDF word 1-gram,,"cleaned_slang | tfidf_1 | logreg(C=1, cw=none)",15.0,0.5877,0.0082,0.6372,0.0058,0.6206,0.0122,0.5772,0.0076,0.6281,0.0055
+E2,TF-IDF word 1-2-gram,,"cleaned_slang | tfidf_12 | logreg(C=1, cw=none)",28.0,0.5796,0.0084,0.6369,0.0095,0.623,0.0039,0.5692,0.0097,0.6234,0.0095
+E2,TF-IDF char 3-5-gram,,"cleaned_slang | char_35 | logreg(C=1, cw=none)",65.0,0.5962,0.0107,0.6452,0.0052,0.6249,0.0138,0.5864,0.0092,0.6366,0.0068
+E2,TF-IDF word 1-2 + char 3-5,,"cleaned_slang | word_char | logreg(C=1, cw=none)",22.4,0.6067,0.0109,0.6511,0.0097,0.629,0.0095,0.5972,0.0115,0.6451,0.0104
+E3,Multinomial Naive Bayes,,"cleaned_slang | word_char | mnb(C=1, cw=none)",45.7,0.543,0.0183,0.6175,0.0143,0.6398,0.0253,0.535,0.0147,0.5922,0.0157
+E3,Complement Naive Bayes,,"cleaned_slang | word_char | cnb(C=1, cw=none)",46.4,0.5771,0.0173,0.6283,0.0166,0.6127,0.0219,0.5655,0.016,0.6158,0.0169
+E3,Logistic Regression,,"cleaned_slang | word_char | logreg(C=1, cw=none)",22.4,0.6067,0.0109,0.6511,0.0097,0.629,0.0095,0.5972,0.0115,0.6451,0.0104
+E3,Linear SVM,,"cleaned_slang | word_char | linsvm(C=1, cw=none)",43.7,0.5908,0.01,0.6325,0.0112,0.5995,0.0097,0.5858,0.0102,0.6294,0.0113
+E3,LightGBM (gradient boosting),,"cleaned_slang | word_char | lightgbm(C=1, cw=none)",968.9,0.5826,0.0149,0.6278,0.0117,0.5945,0.0154,0.577,0.014,0.624,0.012
+E4,"C=0.03, class_weight=none",,"cleaned_slang | word_char | logreg(C=0.03, cw=none)",18.9,0.3085,0.012,0.5054,0.0079,0.5708,0.1222,0.372,0.0081,0.3955,0.0111
+E4,"C=0.03, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=0.03, cw=balanced)",12.6,0.6038,0.0135,0.6268,0.0137,0.6046,0.013,0.6129,0.0143,0.6315,0.0134
+E4,"C=0.1, class_weight=none",,"cleaned_slang | word_char | logreg(C=0.1, cw=none)",14.3,0.5067,0.0123,0.6073,0.0092,0.6431,0.0235,0.5102,0.0091,0.567,0.0115
+E4,"C=0.1, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=0.1, cw=balanced)",12.1,0.6078,0.0126,0.6325,0.0132,0.6084,0.0113,0.6146,0.0141,0.638,0.0123
+E4,"C=0.3, class_weight=none",,"cleaned_slang | word_char | logreg(C=0.3, cw=none)",15.5,0.5866,0.0123,0.6454,0.0076,0.6424,0.0155,0.5757,0.0104,0.6306,0.0102
+E4,"C=0.3, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",31.5,0.6179,0.0147,0.6439,0.0154,0.6169,0.0146,0.6241,0.0154,0.6486,0.0144
+E4,"C=1, class_weight=none",,"cleaned_slang | word_char | logreg(C=1, cw=none)",22.4,0.6067,0.0109,0.6511,0.0097,0.629,0.0095,0.5972,0.0115,0.6451,0.0104
+E4,"C=1, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=1, cw=balanced)",20.1,0.613,0.0179,0.6412,0.0189,0.6126,0.0181,0.6162,0.0179,0.645,0.0183
+E4,"C=3, class_weight=none",,"cleaned_slang | word_char | logreg(C=3, cw=none)",24.9,0.601,0.0098,0.6448,0.0097,0.6166,0.0108,0.5936,0.0097,0.6403,0.0097
+E4,"C=3, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=3, cw=balanced)",31.9,0.6051,0.0188,0.6361,0.019,0.6061,0.0189,0.6055,0.0189,0.639,0.0184
+E4,"C=10, class_weight=none",,"cleaned_slang | word_char | logreg(C=10, cw=none)",31.0,0.5937,0.0128,0.6361,0.0122,0.6048,0.014,0.5878,0.0122,0.633,0.0116
+E4,"C=10, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=10, cw=balanced)",32.8,0.5975,0.017,0.6319,0.0172,0.5998,0.0172,0.5968,0.0175,0.6335,0.0174
+E4,"C=30, class_weight=none",,"cleaned_slang | word_char | logreg(C=30, cw=none)",39.5,0.5855,0.0131,0.627,0.0135,0.5942,0.0131,0.5806,0.0131,0.6244,0.0136
+E4,"C=30, class_weight=balanced",,"cleaned_slang | word_char | logreg(C=30, cw=balanced)",60.0,0.5877,0.0111,0.6236,0.0135,0.59,0.0118,0.5867,0.0111,0.6247,0.0131
+P2,text = raw,,"raw | word_char | logreg(C=0.3, cw=balanced)",56.7,0.6298,0.0118,0.6545,0.0114,0.6277,0.0116,0.637,0.013,0.6589,0.0107
+P2,text = cleaned,,"cleaned | word_char | logreg(C=0.3, cw=balanced)",53.7,0.6147,0.0159,0.6408,0.0152,0.6137,0.0157,0.6204,0.0171,0.6457,0.0146
+P2,text = cleaned_slang,,"cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",31.5,0.6179,0.0147,0.6439,0.0154,0.6169,0.0146,0.6241,0.0154,0.6486,0.0144
+P2,text = cleaned_slang_stopwords,,"cleaned_slang_stopwords | word_char | logreg(C=0.3, cw=balanced)",36.1,0.6193,0.011,0.6441,0.0144,0.6181,0.0103,0.626,0.0097,0.6487,0.0131
+P2,features = BoW counts (1-gram),,"raw | bow_1 | logreg(C=0.3, cw=balanced)",6.0,0.584,0.0194,0.6145,0.0154,0.5825,0.0183,0.5889,0.0224,0.618,0.0152
+P2,features = TF-IDF word 1-gram,,"raw | tfidf_1 | logreg(C=0.3, cw=balanced)",4.9,0.5922,0.0132,0.6162,0.013,0.5915,0.0118,0.6012,0.0138,0.6226,0.0122
+P2,features = TF-IDF word 1-2-gram,,"raw | tfidf_12 | logreg(C=0.3, cw=balanced)",6.8,0.5918,0.0138,0.6181,0.0122,0.5914,0.0128,0.5983,0.0154,0.6238,0.0116
+P2,features = TF-IDF char 3-5-gram,,"raw | char_35 | logreg(C=0.3, cw=balanced)",19.9,0.6188,0.0127,0.6427,0.0136,0.6169,0.0117,0.6274,0.0116,0.6467,0.0127
+P2,features = TF-IDF word 1-2 + char 3-5,,"raw | word_char | logreg(C=0.3, cw=balanced)",56.7,0.6298,0.0118,0.6545,0.0114,0.6277,0.0116,0.637,0.013,0.6589,0.0107
+P2,model = mnb,,"raw | word_char | mnb(C=0.3, cw=balanced)",13.4,0.5444,0.0209,0.6223,0.0138,0.6497,0.0318,0.5377,0.0154,0.5952,0.0166
+P2,model = cnb,,"raw | word_char | cnb(C=0.3, cw=balanced)",12.4,0.5847,0.0161,0.635,0.0167,0.6211,0.0167,0.5726,0.016,0.6226,0.0169
+P2,model = logreg,,"raw | word_char | logreg(C=0.3, cw=balanced)",56.7,0.6298,0.0118,0.6545,0.0114,0.6277,0.0116,0.637,0.013,0.6589,0.0107
+P2,model = linsvm,,"raw | word_char | linsvm(C=0.3, cw=balanced)",13.6,0.625,0.0107,0.6575,0.0106,0.6281,0.0097,0.6231,0.0113,0.6575,0.0107
+P2,"C=0.03, class_weight=none",,"raw | word_char | logreg(C=0.03, cw=none)",16.2,0.2738,0.0093,0.4866,0.0054,0.4876,0.0327,0.3485,0.0053,0.3638,0.0085
+P2,"C=0.03, class_weight=balanced",,"raw | word_char | logreg(C=0.03, cw=balanced)",13.9,0.6012,0.0159,0.6238,0.0171,0.6003,0.0157,0.6118,0.0149,0.6284,0.0167
+P2,"C=0.1, class_weight=none",,"raw | word_char | logreg(C=0.1, cw=none)",28.3,0.4872,0.0213,0.5952,0.0161,0.6388,0.0272,0.4936,0.0176,0.5496,0.0191
+P2,"C=0.1, class_weight=balanced",,"raw | word_char | logreg(C=0.1, cw=balanced)",27.1,0.6174,0.0174,0.6403,0.0172,0.6158,0.0171,0.6267,0.0177,0.6453,0.0162
+P2,"C=0.3, class_weight=none",,"raw | word_char | logreg(C=0.3, cw=none)",44.0,0.5897,0.0137,0.6475,0.0084,0.6472,0.0178,0.5778,0.0114,0.6324,0.0108
+P2,"C=0.3, class_weight=balanced",,"raw | word_char | logreg(C=0.3, cw=balanced)",56.7,0.6298,0.0118,0.6545,0.0114,0.6277,0.0116,0.637,0.013,0.6589,0.0107
+P2,"C=1, class_weight=none",,"raw | word_char | logreg(C=1, cw=none)",51.5,0.617,0.0088,0.6592,0.0097,0.6428,0.0072,0.6064,0.0101,0.6532,0.0099
+P2,"C=1, class_weight=balanced",,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+P2,"C=3, class_weight=none",,"raw | word_char | logreg(C=3, cw=none)",59.7,0.6105,0.01,0.6511,0.0109,0.6264,0.0079,0.6024,0.0111,0.6471,0.0115
+P2,"C=3, class_weight=balanced",,"raw | word_char | logreg(C=3, cw=balanced)",61.2,0.6246,0.0087,0.6547,0.0093,0.6257,0.008,0.6249,0.0096,0.6568,0.0096
+P2,"C=10, class_weight=none",,"raw | word_char | logreg(C=10, cw=none)",52.8,0.6067,0.0079,0.6469,0.0086,0.6191,0.0084,0.5998,0.0077,0.6438,0.009
+P2,"C=10, class_weight=balanced",,"raw | word_char | logreg(C=10, cw=balanced)",62.6,0.6146,0.0065,0.6469,0.0095,0.6172,0.0062,0.613,0.0069,0.6478,0.0091
+P2,"C=30, class_weight=none",,"raw | word_char | logreg(C=30, cw=none)",71.9,0.6094,0.0068,0.6477,0.0067,0.6198,0.0059,0.6034,0.0074,0.6453,0.007
+P2,"C=30, class_weight=balanced",,"raw | word_char | logreg(C=30, cw=balanced)",73.2,0.6126,0.0045,0.646,0.0072,0.6159,0.0031,0.6106,0.0059,0.6464,0.0073
+P3,text = raw,,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+P3,text = cleaned,,"cleaned | word_char | logreg(C=1, cw=balanced)",42.7,0.6207,0.0152,0.6482,0.015,0.62,0.0155,0.6245,0.0157,0.6519,0.0143
+P3,text = cleaned_slang,,"cleaned_slang | word_char | logreg(C=1, cw=balanced)",20.1,0.613,0.0179,0.6412,0.0189,0.6126,0.0181,0.6162,0.0179,0.645,0.0183
+P3,text = cleaned_slang_stopwords,,"cleaned_slang_stopwords | word_char | logreg(C=1, cw=balanced)",78.9,0.6169,0.0097,0.6454,0.0122,0.6155,0.0094,0.6213,0.0094,0.6491,0.0109
+P3,features = BoW counts (1-gram),,"raw | bow_1 | logreg(C=1, cw=balanced)",7.8,0.5802,0.0194,0.6126,0.0162,0.5797,0.0184,0.5829,0.0206,0.6146,0.0159
+P3,features = TF-IDF word 1-gram,,"raw | tfidf_1 | logreg(C=1, cw=balanced)",8.3,0.5942,0.0091,0.6202,0.0094,0.5928,0.0082,0.6005,0.0101,0.6255,0.0092
+P3,features = TF-IDF word 1-2-gram,,"raw | tfidf_12 | logreg(C=1, cw=balanced)",9.6,0.5914,0.015,0.6204,0.014,0.5907,0.0145,0.5952,0.0158,0.6248,0.0136
+P3,features = TF-IDF char 3-5-gram,,"raw | char_35 | logreg(C=1, cw=balanced)",31.6,0.6294,0.0047,0.6549,0.0071,0.6279,0.0049,0.6353,0.0032,0.6589,0.006
+P3,features = TF-IDF word 1-2 + char 3-5,,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+P3,model = mnb,,"raw | word_char | mnb(C=1, cw=balanced)",33.6,0.5444,0.0209,0.6223,0.0138,0.6497,0.0318,0.5377,0.0154,0.5952,0.0166
+P3,model = cnb,,"raw | word_char | cnb(C=1, cw=balanced)",29.5,0.5847,0.0161,0.635,0.0167,0.6211,0.0167,0.5726,0.016,0.6226,0.0169
+P3,model = logreg,,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+P3,model = linsvm,,"raw | word_char | linsvm(C=1, cw=balanced)",37.7,0.6076,0.0077,0.6427,0.008,0.611,0.0076,0.6052,0.0077,0.6421,0.0086
+P3,"C=0.03, class_weight=none",,"raw | word_char | logreg(C=0.03, cw=none)",16.2,0.2738,0.0093,0.4866,0.0054,0.4876,0.0327,0.3485,0.0053,0.3638,0.0085
+P3,"C=0.03, class_weight=balanced",,"raw | word_char | logreg(C=0.03, cw=balanced)",13.9,0.6012,0.0159,0.6238,0.0171,0.6003,0.0157,0.6118,0.0149,0.6284,0.0167
+P3,"C=0.1, class_weight=none",,"raw | word_char | logreg(C=0.1, cw=none)",28.3,0.4872,0.0213,0.5952,0.0161,0.6388,0.0272,0.4936,0.0176,0.5496,0.0191
+P3,"C=0.1, class_weight=balanced",,"raw | word_char | logreg(C=0.1, cw=balanced)",27.1,0.6174,0.0174,0.6403,0.0172,0.6158,0.0171,0.6267,0.0177,0.6453,0.0162
+P3,"C=0.3, class_weight=none",,"raw | word_char | logreg(C=0.3, cw=none)",44.0,0.5897,0.0137,0.6475,0.0084,0.6472,0.0178,0.5778,0.0114,0.6324,0.0108
+P3,"C=0.3, class_weight=balanced",,"raw | word_char | logreg(C=0.3, cw=balanced)",56.7,0.6298,0.0118,0.6545,0.0114,0.6277,0.0116,0.637,0.013,0.6589,0.0107
+P3,"C=1, class_weight=none",,"raw | word_char | logreg(C=1, cw=none)",51.5,0.617,0.0088,0.6592,0.0097,0.6428,0.0072,0.6064,0.0101,0.6532,0.0099
+P3,"C=1, class_weight=balanced",,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+P3,"C=3, class_weight=none",,"raw | word_char | logreg(C=3, cw=none)",59.7,0.6105,0.01,0.6511,0.0109,0.6264,0.0079,0.6024,0.0111,0.6471,0.0115
+P3,"C=3, class_weight=balanced",,"raw | word_char | logreg(C=3, cw=balanced)",61.2,0.6246,0.0087,0.6547,0.0093,0.6257,0.008,0.6249,0.0096,0.6568,0.0096
+P3,"C=10, class_weight=none",,"raw | word_char | logreg(C=10, cw=none)",52.8,0.6067,0.0079,0.6469,0.0086,0.6191,0.0084,0.5998,0.0077,0.6438,0.009
+P3,"C=10, class_weight=balanced",,"raw | word_char | logreg(C=10, cw=balanced)",62.6,0.6146,0.0065,0.6469,0.0095,0.6172,0.0062,0.613,0.0069,0.6478,0.0091
+P3,"C=30, class_weight=none",,"raw | word_char | logreg(C=30, cw=none)",71.9,0.6094,0.0068,0.6477,0.0067,0.6198,0.0059,0.6034,0.0074,0.6453,0.007
+P3,"C=30, class_weight=balanced",,"raw | word_char | logreg(C=30, cw=balanced)",73.2,0.6126,0.0045,0.646,0.0072,0.6159,0.0031,0.6106,0.0059,0.6464,0.0073
+E5,10% of training fold,,"raw | word_char | logreg(C=1, cw=balanced)",11.8,0.5102,0.0095,0.5514,0.009,0.5167,0.0078,0.5087,0.0113,0.553,0.0084
+E5,25% of training fold,,"raw | word_char | logreg(C=1, cw=balanced)",18.5,0.5675,0.0117,0.602,0.0063,0.5691,0.0113,0.5686,0.0148,0.6042,0.0079
+E5,50% of training fold,,"raw | word_char | logreg(C=1, cw=balanced)",30.1,0.6011,0.0157,0.6319,0.0168,0.6015,0.0156,0.6034,0.0158,0.6353,0.0166
+E5,75% of training fold,,"raw | word_char | logreg(C=1, cw=balanced)",54.9,0.6133,0.0061,0.6427,0.0066,0.6125,0.0062,0.6165,0.0069,0.6456,0.006
+E5,100% of training fold,,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114
+A,text = cleaned,ablation: final configuration with one component changed,"cleaned | word_char | logreg(C=1, cw=balanced)",42.7,0.6207,0.0152,0.6482,0.015,0.62,0.0155,0.6245,0.0157,0.6519,0.0143
+A,text = cleaned_slang,ablation: final configuration with one component changed,"cleaned_slang | word_char | logreg(C=1, cw=balanced)",20.1,0.613,0.0179,0.6412,0.0189,0.6126,0.0181,0.6162,0.0179,0.645,0.0183
+A,text = cleaned_slang_stopwords,ablation: final configuration with one component changed,"cleaned_slang_stopwords | word_char | logreg(C=1, cw=balanced)",78.9,0.6169,0.0097,0.6454,0.0122,0.6155,0.0094,0.6213,0.0094,0.6491,0.0109
+A,word 1-2-grams only (no char n-grams),ablation: final configuration with one component changed,"raw | tfidf_12 | logreg(C=1, cw=balanced)",9.6,0.5914,0.015,0.6204,0.014,0.5907,0.0145,0.5952,0.0158,0.6248,0.0136
+A,char 3-5-grams only (no word n-grams),ablation: final configuration with one component changed,"raw | char_35 | logreg(C=1, cw=balanced)",31.6,0.6294,0.0047,0.6549,0.0071,0.6279,0.0049,0.6353,0.0032,0.6589,0.006
+A,class weighting off,ablation: final configuration with one component changed,"raw | word_char | logreg(C=1, cw=none)",51.5,0.617,0.0088,0.6592,0.0097,0.6428,0.0072,0.6064,0.0101,0.6532,0.0099
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.001, cw=none)","contextual embeddings, encoder weights not updated",,9.4,0.5974,0.0172,0.6477,0.0117,0.6217,0.0146,0.589,0.0163,0.6396,0.0137
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.001, cw=balanced)","contextual embeddings, encoder weights not updated",,7.5,0.615,0.0049,0.6397,0.0046,0.6118,0.0054,0.6268,0.0054,0.644,0.0042
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.003, cw=none)","contextual embeddings, encoder weights not updated",,12.6,0.6078,0.0139,0.6522,0.0105,0.6235,0.0142,0.6006,0.0128,0.6474,0.011
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.003, cw=balanced)","contextual embeddings, encoder weights not updated",,10.3,0.6162,0.0074,0.6427,0.0076,0.6131,0.0078,0.6261,0.0086,0.6467,0.008
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.01, cw=none)","contextual embeddings, encoder weights not updated",,14.4,0.6065,0.0083,0.6488,0.0064,0.6167,0.0094,0.6012,0.0079,0.6454,0.0065
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.01, cw=balanced)","contextual embeddings, encoder weights not updated",,12.1,0.6109,0.0069,0.6395,0.0071,0.6077,0.0063,0.619,0.0075,0.6428,0.0068
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.03, cw=none)","contextual embeddings, encoder weights not updated",,23.6,0.6051,0.0147,0.6444,0.01,0.6111,0.0129,0.6018,0.0159,0.6421,0.0112
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.03, cw=balanced)","contextual embeddings, encoder weights not updated",,14.0,0.6004,0.0154,0.6306,0.0139,0.5978,0.0145,0.6069,0.0165,0.6334,0.0139
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.1, cw=none)","contextual embeddings, encoder weights not updated",,20.9,0.5893,0.016,0.6289,0.0127,0.5928,0.0147,0.5876,0.0171,0.6271,0.0136
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.1, cw=balanced)","contextual embeddings, encoder weights not updated",,29.4,0.5889,0.014,0.6219,0.0116,0.587,0.0134,0.5944,0.0158,0.6239,0.0119
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.3, cw=none)","contextual embeddings, encoder weights not updated",,27.4,0.5734,0.0137,0.6132,0.0097,0.575,0.0127,0.5737,0.015,0.6118,0.0111
+E6,"IndoBERT-base frozen mean-pool + LogReg (C=0.3, cw=balanced)","contextual embeddings, encoder weights not updated",,29.2,0.5726,0.0147,0.6073,0.0121,0.5708,0.0143,0.5777,0.0153,0.6088,0.0128

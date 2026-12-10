@@ -1,0 +1,275 @@
+{
+  "comparison": "deployed TF-IDF + LR vs fine-tuned IndoBERT, 525 test reviews, exact McNemar, alpha 0.05",
+  "observed": {
+    "n_test": 525,
+    "deployed_right_indobert_wrong": 51,
+    "indobert_right_deployed_wrong": 72,
+    "discordant_rate": 0.2343,
+    "accuracy_difference": 0.04,
+    "mcnemar_p": 0.0709
+  },
+  "power_at_observed_effect": {
+    "simulated": 0.435,
+    "connor_1987": 0.473
+  },
+  "n_test_for_80pct_power": 1200,
+  "minimum_detectable_accuracy_difference_80pct": 0.0609,
+  "curve": [
+    {
+      "n_test": 500,
+      "power_simulated": 0.419,
+      "power_connor": 0.455
+    },
+    {
+      "n_test": 550,
+      "power_simulated": 0.455,
+      "power_connor": 0.491
+    },
+    {
+      "n_test": 600,
+      "power_simulated": 0.489,
+      "power_connor": 0.526
+    },
+    {
+      "n_test": 650,
+      "power_simulated": 0.527,
+      "power_connor": 0.559
+    },
+    {
+      "n_test": 700,
+      "power_simulated": 0.559,
+      "power_connor": 0.59
+    },
+    {
+      "n_test": 750,
+      "power_simulated": 0.588,
+      "power_connor": 0.62
+    },
+    {
+      "n_test": 800,
+      "power_simulated": 0.624,
+      "power_connor": 0.648
+    },
+    {
+      "n_test": 850,
+      "power_simulated": 0.646,
+      "power_connor": 0.674
+    },
+    {
+      "n_test": 900,
+      "power_simulated": 0.675,
+      "power_connor": 0.699
+    },
+    {
+      "n_test": 950,
+      "power_simulated": 0.702,
+      "power_connor": 0.722
+    },
+    {
+      "n_test": 1000,
+      "power_simulated": 0.724,
+      "power_connor": 0.744
+    },
+    {
+      "n_test": 1050,
+      "power_simulated": 0.746,
+      "power_connor": 0.764
+    },
+    {
+      "n_test": 1100,
+      "power_simulated": 0.77,
+      "power_connor": 0.783
+    },
+    {
+      "n_test": 1150,
+      "power_simulated": 0.786,
+      "power_connor": 0.801
+    },
+    {
+      "n_test": 1200,
+      "power_simulated": 0.803,
+      "power_connor": 0.817
+    },
+    {
+      "n_test": 1250,
+      "power_simulated": 0.82,
+      "power_connor": 0.833
+    },
+    {
+      "n_test": 1300,
+      "power_simulated": 0.83,
+      "power_connor": 0.847
+    },
+    {
+      "n_test": 1350,
+      "power_simulated": 0.847,
+      "power_connor": 0.86
+    },
+    {
+      "n_test": 1400,
+      "power_simulated": 0.862,
+      "power_connor": 0.872
+    },
+    {
+      "n_test": 1450,
+      "power_simulated": 0.874,
+      "power_connor": 0.883
+    },
+    {
+      "n_test": 1500,
+      "power_simulated": 0.881,
+      "power_connor": 0.893
+    },
+    {
+      "n_test": 1550,
+      "power_simulated": 0.894,
+      "power_connor": 0.903
+    },
+    {
+      "n_test": 1600,
+      "power_simulated": 0.901,
+      "power_connor": 0.912
+    },
+    {
+      "n_test": 1650,
+      "power_simulated": 0.91,
+      "power_connor": 0.919
+    },
+    {
+      "n_test": 1700,
+      "power_simulated": 0.92,
+      "power_connor": 0.927
+    },
+    {
+      "n_test": 1750,
+      "power_simulated": 0.928,
+      "power_connor": 0.933
+    },
+    {
+      "n_test": 1800,
+      "power_simulated": 0.935,
+      "power_connor": 0.94
+    },
+    {
+      "n_test": 1850,
+      "power_simulated": 0.938,
+      "power_connor": 0.945
+    },
+    {
+      "n_test": 1900,
+      "power_simulated": 0.946,
+      "power_connor": 0.95
+    },
+    {
+      "n_test": 1950,
+      "power_simulated": 0.953,
+      "power_connor": 0.955
+    },
+    {
+      "n_test": 2000,
+      "power_simulated": 0.955,
+      "power_connor": 0.959
+    },
+    {
+      "n_test": 2050,
+      "power_simulated": 0.961,
+      "power_connor": 0.963
+    },
+    {
+      "n_test": 2100,
+      "power_simulated": 0.965,
+      "power_connor": 0.967
+    },
+    {
+      "n_test": 2150,
+      "power_simulated": 0.968,
+      "power_connor": 0.97
+    },
+    {
+      "n_test": 2200,
+      "power_simulated": 0.969,
+      "power_connor": 0.973
+    },
+    {
+      "n_test": 2250,
+      "power_simulated": 0.973,
+      "power_connor": 0.975
+    },
+    {
+      "n_test": 2300,
+      "power_simulated": 0.975,
+      "power_connor": 0.978
+    },
+    {
+      "n_test": 2350,
+      "power_simulated": 0.978,
+      "power_connor": 0.98
+    },
+    {
+      "n_test": 2400,
+      "power_simulated": 0.981,
+      "power_connor": 0.982
+    },
+    {
+      "n_test": 2450,
+      "power_simulated": 0.983,
+      "power_connor": 0.984
+    },
+    {
+      "n_test": 2500,
+      "power_simulated": 0.983,
+      "power_connor": 0.985
+    },
+    {
+      "n_test": 2550,
+      "power_simulated": 0.986,
+      "power_connor": 0.987
+    },
+    {
+      "n_test": 2600,
+      "power_simulated": 0.987,
+      "power_connor": 0.988
+    },
+    {
+      "n_test": 2650,
+      "power_simulated": 0.988,
+      "power_connor": 0.989
+    },
+    {
+      "n_test": 2700,
+      "power_simulated": 0.989,
+      "power_connor": 0.99
+    },
+    {
+      "n_test": 2750,
+      "power_simulated": 0.99,
+      "power_connor": 0.991
+    },
+    {
+      "n_test": 2800,
+      "power_simulated": 0.992,
+      "power_connor": 0.992
+    },
+    {
+      "n_test": 2850,
+      "power_simulated": 0.992,
+      "power_connor": 0.993
+    },
+    {
+      "n_test": 2900,
+      "power_simulated": 0.992,
+      "power_connor": 0.994
+    },
+    {
+      "n_test": 2950,
+      "power_simulated": 0.994,
+      "power_connor": 0.994
+    },
+    {
+      "n_test": 3000,
+      "power_simulated": 0.994,
+      "power_connor": 0.995
+    }
+  ],
+  "reading": "If the true accuracy gap were the observed one, a 525-review test set would reach p < 0.05 only about 44% of the time; about 1200 test reviews would be needed for 80 % power. The non-significant p = 0.071 is therefore inconclusive, not evidence that the two models are equal."
+}

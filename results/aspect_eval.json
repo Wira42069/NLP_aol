@@ -1,0 +1,73 @@
+{
+  "test_reviews": 525,
+  "clauses": 1652,
+  "clauses_per_review_mean": 3.15,
+  "reviews_with_multiple_aspects": 201,
+  "tagger": "lexicon + fuzzy (deployed)",
+  "clause_no_aspect": 0.414,
+  "review_coverage_any_aspect": 0.8838,
+  "aspect_distribution_clauses": {
+    "No aspect detected": 684,
+    "Product Quality": 417,
+    "Shipping/Delivery": 192,
+    "Seller Service": 180,
+    "Packaging": 111,
+    "Pricing": 68
+  },
+  "source_distribution_clauses": {
+    "lexicon": 762,
+    "-": 684,
+    "lexicon+fuzzy": 168,
+    "fuzzy": 38
+  },
+  "typo_robustness": {
+    "n_reviews_with_injected_typos": 439,
+    "lexicon": {
+      "aspect_recall_under_typos": 0.8496,
+      "mean_jaccard": 0.835,
+      "new_aspects_after_typos": 5,
+      "coverage_clean_reviews": 0.8667
+    },
+    "lexicon+fuzzy": {
+      "aspect_recall_under_typos": 0.9876,
+      "mean_jaccard": 0.9843,
+      "new_aspects_after_typos": 2,
+      "coverage_clean_reviews": 0.8838
+    },
+    "lexicon+fasttext": {
+      "aspect_recall_under_typos": 0.923,
+      "mean_jaccard": 0.8913,
+      "new_aspects_after_typos": 53,
+      "coverage_clean_reviews": 1.0
+    },
+    "lexicon+fuzzy+fasttext": {
+      "aspect_recall_under_typos": 0.9683,
+      "mean_jaccard": 0.9564,
+      "new_aspects_after_typos": 27,
+      "coverage_clean_reviews": 1.0
+    }
+  },
+  "disambiguation": {
+    "generic_adjectives": [
+      "bagus",
+      "cepat",
+      "fast",
+      "jelek",
+      "lambat",
+      "rapi",
+      "rapih",
+      "slow"
+    ],
+    "receipt_words": [
+      "datang",
+      "diterima"
+    ],
+    "adverbial_speed_words": [
+      "cepat",
+      "lambat"
+    ],
+    "attach_window": 3,
+    "clauses_changed": 42,
+    "clauses_total": 1652
+  }
+}

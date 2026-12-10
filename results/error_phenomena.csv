@@ -1,0 +1,10 @@
+phenomenon,n_reviews,share_of_test,error_rate_with,error_rate_without,relative_risk,fisher_p
+negation,227,0.4324,0.4581,0.2483,1.84,0.0
+long review (>40 words),26,0.0495,0.4615,0.3327,1.39,0.2033
+contrast (tapi/namun/padahal...),88,0.1676,0.3864,0.3295,1.17,0.3244
+slang / abbreviation,257,0.4895,0.3658,0.3134,1.17,0.2307
+intensifier (banget/sangat/parah),131,0.2495,0.3588,0.3325,1.08,0.5954
+lost emoji (??),75,0.1429,0.36,0.3356,1.07,0.6939
+very short (<=3 words),40,0.0762,0.3,0.3423,0.88,0.7285
+elongated word (bagusss),36,0.0686,0.25,0.3456,0.72,0.2777
+code-switching (English),16,0.0305,0.125,0.3458,0.36,0.1041

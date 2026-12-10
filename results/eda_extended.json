@@ -1,0 +1,153 @@
+{
+  "rating_x_emotion": {
+    "anger": {
+      "1": 575,
+      "2": 75,
+      "3": 45,
+      "4": 2,
+      "5": 2
+    },
+    "fear": {
+      "1": 590,
+      "2": 198,
+      "3": 129,
+      "4": 3,
+      "5": 0
+    },
+    "happy": {
+      "1": 0,
+      "2": 0,
+      "3": 54,
+      "4": 352,
+      "5": 1364
+    },
+    "love": {
+      "1": 0,
+      "2": 0,
+      "3": 3,
+      "4": 25,
+      "5": 781
+    },
+    "sadness": {
+      "1": 667,
+      "2": 288,
+      "3": 231,
+      "4": 13,
+      "5": 3
+    }
+  },
+  "one_star_emotion_share": {
+    "anger": 0.3139,
+    "fear": 0.3221,
+    "happy": 0.0,
+    "love": 0.0,
+    "sadness": 0.3641
+  },
+  "categories": {
+    "n_categories": 29,
+    "reviews_per_category_min_max": [
+      40,
+      200
+    ]
+  },
+  "sentiment_x_emotion": {
+    "anger": {
+      "Negative": 699,
+      "Positive": 0
+    },
+    "fear": {
+      "Negative": 920,
+      "Positive": 0
+    },
+    "happy": {
+      "Negative": 0,
+      "Positive": 1770
+    },
+    "love": {
+      "Negative": 0,
+      "Positive": 809
+    },
+    "sadness": {
+      "Negative": 1202,
+      "Positive": 0
+    }
+  },
+  "length_words_by_emotion": {
+    "anger": {
+      "mean": 18.4,
+      "50%": 13.0,
+      "max": 184.0
+    },
+    "fear": {
+      "mean": 22.0,
+      "50%": 15.5,
+      "max": 155.0
+    },
+    "happy": {
+      "mean": 12.6,
+      "50%": 10.0,
+      "max": 130.0
+    },
+    "love": {
+      "mean": 14.2,
+      "50%": 12.0,
+      "max": 151.0
+    },
+    "sadness": {
+      "mean": 17.2,
+      "50%": 13.0,
+      "max": 134.0
+    }
+  },
+  "vocabulary": {
+    "tokens": 84063,
+    "types": 8439,
+    "hapax_share_of_types": 0.5285
+  },
+  "quality": {
+    "reviews_with_lost_emoji_??": 729,
+    "share_with_lost_emoji_??": 0.139,
+    "reviews_<=3_words": 375,
+    "reviews_>100_words": 25,
+    "elongated_words_(3+_repeats)": 358,
+    "test_reviews_with_injected_typos": 439,
+    "emotion_vs_sentiment_label_conflicts": 0
+  },
+  "top5_distinctive_words": {
+    "anger": [
+      "jelek",
+      "dikirim",
+      "parah",
+      "malah",
+      "gw"
+    ],
+    "fear": [
+      "tidak",
+      "ga",
+      "saya",
+      "hati",
+      "yg"
+    ],
+    "happy": [
+      "cepat",
+      "bagus",
+      "sesuai",
+      "aman",
+      "baik"
+    ],
+    "love": [
+      "banget",
+      "recommended",
+      "mantap",
+      "seller",
+      "suka"
+    ],
+    "sadness": [
+      "kecewa",
+      "mengecewakan",
+      "tidak",
+      "kurang",
+      "tipis"
+    ]
+  }
+}

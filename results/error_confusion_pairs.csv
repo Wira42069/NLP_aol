@@ -1,0 +1,17 @@
+true,pred,errors,share_of_all_errors,same_polarity
+sadness,fear,30,0.1685,True
+happy,love,24,0.1348,True
+fear,sadness,23,0.1292,True
+love,happy,21,0.118,True
+fear,anger,19,0.1067,True
+anger,fear,15,0.0843,True
+sadness,anger,14,0.0787,True
+anger,sadness,13,0.073,True
+happy,fear,6,0.0337,False
+fear,happy,4,0.0225,False
+happy,anger,3,0.0169,False
+happy,sadness,2,0.0112,False
+anger,love,1,0.0056,False
+love,fear,1,0.0056,False
+love,sadness,1,0.0056,False
+sadness,happy,1,0.0056,False

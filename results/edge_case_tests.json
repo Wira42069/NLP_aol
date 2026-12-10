@@ -1,0 +1,437 @@
+{
+  "passed": 22,
+  "total": 22,
+  "cases": [
+    {
+      "group": "single review",
+      "case": "empty string",
+      "input_preview": "",
+      "input_chars": 0,
+      "expected": "no crash; the app shows 'Enter a review' and makes no prediction",
+      "emotion": "anger",
+      "confidence": 0.2607,
+      "band": "low",
+      "mixed": true,
+      "no_words": true,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 0,
+      "error": null,
+      "ms": 20.7,
+      "flagged_low_or_mixed": true,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "whitespace only",
+      "input_preview": "   \n\t ",
+      "input_chars": 6,
+      "expected": "no crash; treated like empty in the app",
+      "emotion": "anger",
+      "confidence": 0.2607,
+      "band": "low",
+      "mixed": true,
+      "no_words": true,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 0,
+      "error": null,
+      "ms": 2.1,
+      "flagged_low_or_mixed": true,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "emoji only",
+      "input_preview": "😍😍😍👍",
+      "input_chars": 4,
+      "expected": "no crash; flagged (no words), not shown as a confident label",
+      "emotion": "anger",
+      "confidence": 0.2607,
+      "band": "low",
+      "mixed": true,
+      "no_words": true,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 1,
+      "error": null,
+      "ms": 3.2,
+      "flagged_low_or_mixed": true,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "punctuation only",
+      "input_preview": "!!!???...",
+      "input_chars": 9,
+      "expected": "no crash; flagged (no words)",
+      "emotion": "anger",
+      "confidence": 0.6503,
+      "band": "medium",
+      "mixed": false,
+      "no_words": true,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 1,
+      "error": null,
+      "ms": 3.1,
+      "flagged_low_or_mixed": true,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "numbers only",
+      "input_preview": "12345 0812 3456 99",
+      "input_chars": 18,
+      "expected": "no crash; flagged (no words)",
+      "emotion": "sadness",
+      "confidence": 0.2752,
+      "band": "low",
+      "mixed": true,
+      "no_words": true,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 4,
+      "error": null,
+      "ms": 4.7,
+      "flagged_low_or_mixed": true,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "500-word review",
+      "input_preview": "Barangnya sampai dalam keadaan baik dan dibungkus rapi pakai bubble wrap. Pengir",
+      "input_chars": 3364,
+      "expected": "no crash; split into many clauses with several aspects",
+      "emotion": "happy",
+      "confidence": 0.6884,
+      "band": "medium",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 70,
+      "aspects": [
+        "Packaging",
+        "Pricing",
+        "Product Quality",
+        "Seller Service",
+        "Shipping/Delivery"
+      ],
+      "explanation_tokens": 500,
+      "error": null,
+      "ms": 59.2,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "single 5,000-character token",
+      "input_preview": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "input_chars": 5000,
+      "expected": "no crash",
+      "emotion": "love",
+      "confidence": 0.7212,
+      "band": "high",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 1,
+      "error": null,
+      "ms": 9.5,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "English negative",
+      "input_preview": "The product arrived broken and the seller never replied. Very disappointed.",
+      "input_chars": 75,
+      "expected": "no crash; out of domain (training data is Indonesian), so low confidence is acceptable",
+      "emotion": "love",
+      "confidence": 0.5553,
+      "band": "medium",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 2,
+      "aspects": [
+        "Seller Service"
+      ],
+      "explanation_tokens": 11,
+      "error": null,
+      "ms": 5.0,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "English positive",
+      "input_preview": "Great product, fast delivery, will buy again!",
+      "input_chars": 45,
+      "expected": "no crash; out of domain, so low confidence is acceptable",
+      "emotion": "love",
+      "confidence": 0.5123,
+      "band": "medium",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 3,
+      "aspects": [
+        "Shipping/Delivery"
+      ],
+      "explanation_tokens": 7,
+      "error": null,
+      "ms": 4.3,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "code-switched",
+      "input_preview": "Barangnya bagus banget, but the delivery was so slow",
+      "input_chars": 52,
+      "expected": "no crash; at least two clauses (product, shipping)",
+      "emotion": "love",
+      "confidence": 0.7804,
+      "band": "high",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 2,
+      "aspects": [
+        "Product Quality",
+        "Shipping/Delivery"
+      ],
+      "explanation_tokens": 9,
+      "error": null,
+      "ms": 4.4,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "URL + HTML entities",
+      "input_preview": "Cek https://tokopedia.com/abc &amp; <b>bagus</b> murah banget",
+      "input_chars": 61,
+      "expected": "no crash",
+      "emotion": "love",
+      "confidence": 0.6839,
+      "band": "medium",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 3,
+      "aspects": [
+        "Pricing",
+        "Product Quality"
+      ],
+      "explanation_tokens": 6,
+      "error": null,
+      "ms": 4.1,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "single review",
+      "case": "repeated letters",
+      "input_preview": "BAGUSSSSS BANGETTTT MANTAPPPP",
+      "input_chars": 29,
+      "expected": "no crash; positive emotion",
+      "emotion": "love",
+      "confidence": 0.9984,
+      "band": "high",
+      "mixed": false,
+      "no_words": false,
+      "n_clauses": 1,
+      "aspects": [],
+      "explanation_tokens": 3,
+      "error": null,
+      "ms": 2.5,
+      "flagged_low_or_mixed": false,
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "comma, UTF-8, 'Customer Review' column",
+      "expected": "read 2 rows; picks 'Customer Review'",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "Customer Review",
+        "rating"
+      ],
+      "text_column": "Customer Review",
+      "emotions": [
+        "happy",
+        "anger"
+      ],
+      "n_clauses": 3,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "semicolon, Latin-1, 'ulasan' column",
+      "expected": "read 2 rows; picks 'ulasan'",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "id",
+        "ulasan"
+      ],
+      "text_column": "ulasan",
+      "emotions": [
+        "happy",
+        "sadness"
+      ],
+      "n_clauses": 5,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "UTF-8 with BOM (Excel export)",
+      "expected": "BOM removed from the column name; picks 'review'",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "review"
+      ],
+      "text_column": "review",
+      "emotions": [
+        "love",
+        "sadness"
+      ],
+      "n_clauses": 2,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "no recognisable column name",
+      "expected": "picks the column with the longest text ('komentar_pembeli')",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "id",
+        "rating",
+        "komentar_pembeli"
+      ],
+      "text_column": "komentar_pembeli",
+      "emotions": [
+        "happy",
+        "fear"
+      ],
+      "n_clauses": 2,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "numbers only",
+      "expected": "no crash; rows without letters are flagged for a human look",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "id",
+        "rating"
+      ],
+      "text_column": "id",
+      "emotions": [
+        "anger",
+        "sadness"
+      ],
+      "n_clauses": 2,
+      "flagged_for_human_look": [
+        true,
+        true
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "one column, unquoted commas",
+      "expected": "2 rows; commas and semicolons inside a review do not split it",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "review"
+      ],
+      "text_column": "review",
+      "emotions": [
+        "happy",
+        "sadness"
+      ],
+      "n_clauses": 2,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "empty cells in the text column",
+      "expected": "no crash; empty rows are analysed as empty text",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "review"
+      ],
+      "text_column": "review",
+      "emotions": [
+        "happy",
+        "anger"
+      ],
+      "n_clauses": 2,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "quoted newline inside a review",
+      "expected": "the review with a line break stays one row",
+      "error": null,
+      "rows": 2,
+      "columns": [
+        "review"
+      ],
+      "text_column": "review",
+      "emotions": [
+        "happy",
+        "happy"
+      ],
+      "n_clauses": 3,
+      "flagged_for_human_look": [
+        false,
+        false
+      ],
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "header only",
+      "expected": "a clear error message (no rows)",
+      "error": "ValueError: the file has no rows",
+      "passed": true
+    },
+    {
+      "group": "CSV upload",
+      "case": "empty file",
+      "expected": "a clear error message (empty file)",
+      "error": "ValueError: the file is empty",
+      "passed": true
+    }
+  ]
+}

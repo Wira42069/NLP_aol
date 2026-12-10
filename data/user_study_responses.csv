@@ -1,0 +1,1 @@
+participant_id,role,date,session_by,T1_success(yes/partial/no),T2_success(yes/partial/no),T3_success(yes/partial/no),T4_success(yes/partial/no),T5_success(yes/partial/no),T1_seconds,T2_seconds,T3_seconds,T4_seconds,T5_seconds,SUS1,SUS2,SUS3,SUS4,SUS5,SUS6,SUS7,SUS8,SUS9,SUS10,U1,U2,U3,U4,O1,O2,O3,O4,observations

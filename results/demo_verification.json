@@ -1,0 +1,53 @@
+{
+  "reviews": 50,
+  "negative_share": 0.34,
+  "flagged_for_human_look": 10,
+  "emotion_counts": {
+    "anger": 5,
+    "fear": 2,
+    "happy": 17,
+    "love": 16,
+    "sadness": 10
+  },
+  "priorities": [
+    {
+      "aspect": "Shipping/Delivery",
+      "text": "**Shipping/Delivery** - 69% of the 13 reviews that mention it are negative (mostly *fear*: customers are worried or unsure (authenticity, whether it will arrive/work) - reassure and clarify).",
+      "evidence": [
+        "Kurirnya lama banget",
+        "Deg-degan nunggu paket karena ekspedisi tidak update resi dari kemarin",
+        "barangnya hilang di jalan dan kurir tidak bertanggung jawab"
+      ]
+    },
+    {
+      "aspect": "Seller Service",
+      "text": "**Seller Service** - 69% of the 13 reviews that mention it are negative (mostly *anger*: customers feel wronged (broken promise, rude/no response) - reply and fix fast).",
+      "evidence": [
+        "Penjual tidak mau tanggung jawab Kesal",
+        "proses retur mudah",
+        "chat seharian tidak dijawab Sebel"
+      ]
+    },
+    {
+      "aspect": "Packaging",
+      "text": "**Packaging** - 50% of the 8 reviews that mention it are negative (mostly *anger*: customers feel wronged (broken promise, rude/no response) - reply and fix fast).",
+      "evidence": [
+        "kardus penyok dan isinya bocor Parah",
+        "Packingnya asal-asalan",
+        "Bungkusnya kurang rapi"
+      ]
+    }
+  ],
+  "strengths": [
+    {
+      "aspect": "Pricing",
+      "text": "**Pricing** is your strongest point: 75% of the 12 reviews that mention it are happy or love.",
+      "evidence": [
+        "Harga promo lumayan",
+        "Harga murah",
+        "Ongkir murah dan pengiriman cepat"
+      ]
+    }
+  ],
+  "team_check": "TODO (team): read data/demo_reviews.csv and fill the team_* columns in results/demo_verification.csv; say whether the priorities match the reviews."
+}

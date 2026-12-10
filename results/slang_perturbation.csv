@@ -1,0 +1,11 @@
+test,substitutions,key,model,reviews_changed,macro_f1_original,macro_f1_slangified,prediction_flip_rate_on_changed
+dictionary slang,20,b0,B0 baseline: TF-IDF unigram + LogReg,373,0.572,0.5757,0.1475
+dictionary slang,20,pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",373,0.6176,0.6176,0.0
+dictionary slang,20,deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",373,0.6318,0.6292,0.1287
+dictionary slang,20,previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,373,0.5976,0.5914,0.1635
+dictionary slang,20,indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",373,0.6671,0.6696,0.0643
+unseen slang,19,b0,B0 baseline: TF-IDF unigram + LogReg,309,0.572,0.5621,0.1489
+unseen slang,19,pass1,"Greedy pass-1 choice: cleaned_slang | word_char | logreg(C=0.3, cw=balanced)",309,0.6176,0.6264,0.123
+unseen slang,19,deployed,"Selected: raw | word_char | logreg(C=1, cw=balanced)",309,0.6318,0.6432,0.1392
+unseen slang,19,previous,Previous system: word+char TF-IDF + calibrated OVR LightGBM,309,0.5976,0.5866,0.1197
+unseen slang,19,indobert_base_finetuned,"IndoBERT-base fine-tuned (best epoch 3, CPU)",309,0.6671,0.6611,0.068

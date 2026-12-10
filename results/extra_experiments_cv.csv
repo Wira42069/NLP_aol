@@ -1,0 +1,13 @@
+experiment,condition,note,config,seconds_5fold,macro_f1_mean,macro_f1_std,accuracy_mean,accuracy_std,macro_precision_mean,macro_precision_std,macro_recall_mean,macro_recall_std,weighted_f1_mean,weighted_f1_std,delta_vs_reference,paired_t_p,reference
+REF,"deployed: raw | word_char | LR(C=1, balanced)",,"raw | word_char | logreg(C=1, cw=balanced)",52.5,0.6342,0.0109,0.6607,0.0125,0.6332,0.0107,0.6383,0.0106,0.6641,0.0114,,,
+REF,E1 setting: raw | tfidf_12 | LR(C=1),,"raw | tfidf_12 | logreg(C=1, cw=none)",8.7,0.5594,0.0142,0.6219,0.0143,0.6052,0.0133,0.5501,0.0144,0.6062,0.0146,,,
+E1b,tfidf_12 | cleaned_slang | builtin 51-entry slang,,"cleaned_slang | tfidf_12 | logreg(C=1, cw=none)",28.0,0.5796,0.0084,0.6369,0.0095,0.623,0.0039,0.5692,0.0097,0.6234,0.0095,0.0202,0.0198,E1 setting (raw tfidf_12)
+E1b,tfidf_12 | cleaned_slang | kamusalay 15k slang,E1 setting with the large dictionary,,4.7,0.588,0.011,0.6458,0.0127,0.6279,0.011,0.5788,0.0128,0.6329,0.0131,0.0286,0.0016,E1 setting (raw tfidf_12)
+E1b,tfidf_12 | cleaned_slang_stopwords | builtin 51-entry slang,,"cleaned_slang_stopwords | tfidf_12 | logreg(C=1, cw=none)",23.4,0.5769,0.0108,0.634,0.0101,0.6195,0.0095,0.5667,0.0114,0.6211,0.0105,0.0175,0.0336,E1 setting (raw tfidf_12)
+E1b,tfidf_12 | cleaned_slang_stopwords | kamusalay 15k slang,E1 setting with the large dictionary,,3.1,0.5871,0.0067,0.642,0.007,0.6246,0.0061,0.5771,0.0084,0.6303,0.0071,0.0276,0.0135,E1 setting (raw tfidf_12)
+E1b,word_char | cleaned_slang | builtin 51-entry slang,,"cleaned_slang | word_char | logreg(C=1, cw=balanced)",20.1,0.613,0.0179,0.6412,0.0189,0.6126,0.0181,0.6162,0.0179,0.645,0.0183,-0.0212,0.0087,deployed
+E1b,word_char | cleaned_slang | kamusalay 15k slang,deployed features/model with the large dictionary,,15.4,0.6117,0.011,0.6414,0.0126,0.6106,0.0107,0.615,0.0108,0.6451,0.0113,-0.0226,0.0013,deployed
+E1b,word_char | kamusalay slang on word branch only (char on raw),char n-grams keep the raw text,,17.1,0.6387,0.0114,0.666,0.0128,0.6381,0.0117,0.6417,0.0117,0.6691,0.0122,0.0045,0.3534,deployed
+E8,"NEG_ scope 3, word branch only (replace)",,,18.5,0.6387,0.0128,0.6657,0.0126,0.6382,0.012,0.6426,0.0136,0.6687,0.012,0.0044,0.1369,deployed
+E8,"NEG_ scope 3, word branch only (append)",,,15.4,0.6345,0.0125,0.6615,0.0124,0.6335,0.0118,0.6383,0.0137,0.6647,0.0118,0.0003,0.9156,deployed
+E8,"NEG_ scope 3, both branches (replace)",,,13.6,0.6368,0.0124,0.6634,0.0121,0.6358,0.012,0.6403,0.0132,0.6665,0.0117,0.0026,0.3744,deployed

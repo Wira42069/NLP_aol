@@ -1,0 +1,526 @@
+id,text,true,pred,confidence,margin,second,prob_anger,prob_fear,prob_happy,prob_love,prob_sadness
+6,mantap paten joss,happy,love,0.9233,0.8565,happy,0.0037,0.0025,0.0668,0.9233,0.0038
+16,Produknya baik dan kualitasny good banget. produk sampai ke konsumen dalam kondisi baik. sesuai sih sama harga juga so overall very good lah ??,happy,happy,0.9068,0.825,love,0.0027,0.0049,0.9068,0.0818,0.0038
+20,"belanja kedua kalinya, selalu puas. pengiriman lumayan cepat. overall bagus banget",happy,happy,0.7626,0.5266,love,0.0004,0.0003,0.7626,0.236,0.0006
+21,"Kualitas barang bagus, harga relatif murah, kiriman super cepat, response penjual baik, recommended seller, bintang 5, terima kasih yah, semoga SUKSES usaha-nya, aamiin ??????.",happy,love,0.9058,0.8123,happy,0.0004,0.0003,0.0934,0.9058,0.0001
+28,mantap proses pengerjaan dan pengiriman juga barang sesuai dengan deskripsi,happy,happy,0.7347,0.4729,love,0.0004,0.0029,0.7347,0.2618,0.0003
+36,"Pengiriman cepat, seller responsif ??",happy,happy,0.862,0.7266,love,0.0004,0.0016,0.862,0.1354,0.0005
+38,"seller luar biasa.. packing baik, pengiriman cepat, penting nya barang sesuai deskripsi dan berfungsi. terima kasih..",happy,happy,0.9663,0.9334,love,0.0002,0.0005,0.9663,0.0328,0.0002
+55,tidak berfugsi,sadness,fear,0.6168,0.2642,sadness,0.0304,0.6168,0.0002,0.0,0.3526
+57,infra red nya jelek suka mental ke mana2,sadness,anger,0.7751,0.669,love,0.7751,0.043,0.0104,0.106,0.0655
+58,Batre tidak sesuai ukuran dan tidak ada nano receiver.,sadness,sadness,0.8551,0.7744,fear,0.0517,0.0807,0.0091,0.0034,0.8551
+60,barang error 1,sadness,sadness,0.3934,0.0126,anger,0.3808,0.0864,0.1113,0.0282,0.3934
+78,"Kualitas chargeran jelek bangettt, baru tiga Hari pakai sudah rusakk",anger,anger,0.6153,0.3872,sadness,0.6153,0.0987,0.0137,0.0441,0.2281
+90,"Chat tidak di balas, Kuota yang di janjikan 50gb nya tidak masuk, hancur la Parah parah",anger,anger,0.4921,0.1309,fear,0.4921,0.3612,0.0005,0.0002,0.1459
+97,l2 r2 trigger nya ampas macam ***,anger,anger,0.59,0.3912,sadness,0.59,0.073,0.0835,0.0547,0.1988
+98,jelek,anger,anger,0.996,0.9928,sadness,0.996,0.0008,0.0001,0.0,0.0032
+111,"keyboard tdk nyala sama sekali padahal baterai baru dicoba beberapa kali tdk bisa ,memang lebih murah dari toko lain ,barang tdk bisa sama saja bohong",anger,fear,0.699,0.4404,sadness,0.0386,0.699,0.0024,0.0013,0.2586
+123,"Proses pesanan dan pengiriman barang cukup cepat, produk sesuai deskripsi, seller responsif, sukses dan tetap jaga protokol kesehatan ya seller! Terima kasih.",love,happy,0.9367,0.8755,love,0.0003,0.0017,0.9367,0.0611,0.0002
+147,"packing rapih, fast response, dan rgbnya juga bagus ??sangat di rekomendasikan 10/10",love,love,0.603,0.229,happy,0.007,0.0107,0.3741,0.603,0.0052
+151,"Love it, product bagus. Worth it. Thank you????",love,love,0.6937,0.4059,happy,0.0069,0.0056,0.2878,0.6937,0.0059
+157,BAHAN DARI PLASTIK DAN TIDAK KUAT JUGA BUAT MENOPANG LAPTOP.INI SIH KUATNYA BUAT TABLET GAISSS. LEBIH BAIK JANGAN BELI YANG INI,fear,fear,0.8994,0.8655,happy,0.0102,0.8994,0.0339,0.0265,0.03
+161,"packaging gk aman bgt, bubble wrap tipis alhasil kemasan barang agak penyok pas dateng, thank god barangnya aman. ini official store seharusnya lebih baik lagi, fix min next duh.",fear,sadness,0.3886,0.1398,fear,0.0697,0.2488,0.2344,0.0584,0.3886
+166,"Produk ini, chip di dalamnya didaur ulang dan dipasang kembali setelah menggiling kata-kata aslinya. Pembeli harap perhatikan Teman-teman, tolong beri perhatian khusus",fear,fear,0.7752,0.6801,sadness,0.0491,0.7752,0.0351,0.0454,0.0951
+179,barang ternyata palsu,fear,anger,0.4289,0.1322,sadness,0.4289,0.2284,0.0389,0.007,0.2967
+190,"Sangat kecewa sekali. Produk kakinya goyang tidak rata oglek2. Hati2 jika membeli warna putih, karena tidak sesuai difoto produk. Barang yg sampai warna coklat, tapi penjual ngotot meja yg diterima saya itu warna putih sesuai foto dan tidak mau menerima komplain. Saya lihat review beberapa pembeli lainnya juga mengalami hal yg sama seperti saya, dikirimkan warna berbeda dari yang dipesan. Walaupun saya sudah bertanya dulu di msg memastikan sebelum membeli dan menulis pesan sewaktu order, percuma saja.",fear,sadness,0.5944,0.2678,fear,0.072,0.3266,0.0041,0.0028,0.5944
+195,"barang sesuai, bagus dan cepat sampai",happy,happy,0.9955,0.9911,love,0.0,0.0,0.9955,0.0044,0.0001
+237,kecewa. kok brg rusak dikirim. di chat lama responnya sampai batas waktu otomatis habis. padahal sdh langganan lama ditoko ini..,sadness,sadness,0.6076,0.3643,fear,0.1408,0.2433,0.004,0.0042,0.6076
+244,"pesen apa dikasih apa,,,,kecewa bgt",sadness,sadness,0.7256,0.4682,anger,0.2574,0.0051,0.0054,0.0065,0.7256
+259,Retak... padahal sudah pakai asuransi... sangat kecewaaa,sadness,sadness,0.9461,0.9143,anger,0.0318,0.0126,0.0033,0.0062,0.9461
+267,kualitas main amat buruk.,sadness,anger,0.907,0.8709,sadness,0.907,0.0169,0.0284,0.0116,0.0361
+272,barang tidak berfungsi/tidak bisa jalan.,sadness,sadness,0.5312,0.1805,fear,0.1154,0.3507,0.0024,0.0004,0.5312
+291,bocor payahlah ga di periksa dulu,anger,anger,0.5609,0.3469,sadness,0.5609,0.2031,0.0107,0.0114,0.214
+304,"Jualan kok ngotottt, nggak laku toko nya bang?",anger,fear,0.3792,0.053,anger,0.3262,0.3792,0.0627,0.0418,0.19
+324,"Suka banget ama slamenya, bonusnya byk. Pengiriman cepat, semoga makin sukses seller",love,love,0.8745,0.7548,happy,0.0036,0.0012,0.1197,0.8745,0.001
+333,"mantap banget, recomend. barang yg diterima sesuai gambar!.",love,love,0.9527,0.9207,happy,0.0027,0.0103,0.032,0.9527,0.0023
+334,okeeee..... siiipps..... kereeennn abis utk tempatbhotwhealsnya gan,love,love,0.4663,0.2159,fear,0.0799,0.2505,0.1386,0.4663,0.0647
+340,"barangnya kerennnn banget. sayangnya bungkusnya hanya plastik biasa. shg terkesan kurang premium. overall, kuereennnn. terimakasih",love,happy,0.3101,0.0981,love,0.1232,0.1586,0.3101,0.212,0.196
+342,"Kualitas oke sesuai harga, tapi keren parah ??????",love,love,0.5041,0.0457,happy,0.0164,0.0033,0.4584,0.5041,0.0177
+358,Untuk jar bahannya bagus. bahan2 yg lain lumayan. Namun untuk tutup jar pita tlg diperhatikan lubangnya terlalu besar. gampang ditarik smp lepas. tp terbalik dgn tutupnya stick yg kekecilan lobangnya. stick plastik g bisa masuk. akhirnya hrs diganti tutup stick jd tutup pita. tp y pe er ngerjainnya krn udh keiket kecil2 gt kan. maaf agak panjang reviewnya. untuk yang lain bagus.,fear,fear,0.4503,0.0481,sadness,0.0062,0.4503,0.1284,0.0129,0.4022
+361,"Sy order 5pcs dikirim cuma 4, Krn weekend senin sy Baru Cek system sdh close, ini penjual penipu Krn ditanya tdk mau jawab padahal dia online",fear,anger,0.8676,0.784,fear,0.8676,0.0836,0.001,0.0028,0.045
+370,"mobil bukan asli hot wheels, sy kira aslinya",fear,sadness,0.3544,0.0603,fear,0.2361,0.2942,0.0727,0.0426,0.3544
+372,barangku kapan datang ? gua uda lama nunggu . males gua beli lagi,fear,anger,0.7188,0.5222,fear,0.7188,0.1966,0.0082,0.0174,0.059
+379,barang tidak terkirim ke pembeli dan minta di kirim ulang tetapi toko menolak.,fear,fear,0.6919,0.5427,sadness,0.1486,0.6919,0.0052,0.0052,0.1492
+385,"Terimakasih,barang sdh diterima dan sudah dicoba rasanya enak.",happy,happy,0.8909,0.833,love,0.0204,0.0172,0.8909,0.0579,0.0137
+388,harga murah kualitas produk sangat baik,happy,happy,0.7805,0.5847,love,0.0063,0.0059,0.7805,0.1958,0.0116
+390,"mantap barang ori, packing oke, harga promo muraj, sering sering aja promo ya",happy,happy,0.8776,0.7863,love,0.0121,0.0105,0.8776,0.0913,0.0084
+398,"Kualitas kurmanya top. Dagingnya tebal dan lembut. Packing bagus, setelah tutup box dibuka kurma masih dibungkus plastik. Mau order lagi",happy,love,0.4509,0.0471,happy,0.0456,0.0403,0.4038,0.4509,0.0595
+443,Ga akan bl lg dsni. Thx. Saya kecewa.,sadness,sadness,0.9844,0.9747,anger,0.0097,0.0027,0.0018,0.0015,0.9844
+454,"baru diminum sedikit, besoknya udah basi :(",sadness,sadness,0.8177,0.7647,anger,0.053,0.0449,0.0478,0.0366,0.8177
+458,"sepertinya bukan gepuk fresh, rasanya gak enak dan 3 hari kemudian dah berjamur... sayang bgt padahal beli banyak dibuang semua deh",sadness,anger,0.6085,0.3202,fear,0.6085,0.2883,0.0141,0.0361,0.053
+470,Roti keras gak enak,anger,anger,0.5184,0.2389,fear,0.5184,0.2795,0.0531,0.0268,0.1222
+477,"beli 2 ga ada yg enak, jauh banget sama kota hoedjan",anger,fear,0.6141,0.4494,anger,0.1647,0.6141,0.0088,0.0846,0.1277
+481,keras gak ada rasa,anger,anger,0.8596,0.7669,fear,0.8596,0.0927,0.004,0.0027,0.0409
+489,lama banget sampenya..pas nyampe jamuran gini..haduuh..parah deh,anger,anger,0.5525,0.3079,fear,0.5525,0.2446,0.0399,0.0377,0.1253
+492,emang rasanya kaya basi apa gimana ?? kok gini amat kaya bau tong sampah,anger,anger,0.9948,0.9917,fear,0.9948,0.0031,0.0008,0.0004,0.0009
+495,"Rasanya ngadi2 sumpah, kayak pake saos sambel ?? kyk gapake gochujang & gochugaru. Yang biasa makan kimchi asli korea pasti gaakan suka. Pengiriman super lelet pesen hr rabu br dtg hari minggu gils.",anger,anger,0.6409,0.5259,sadness,0.6409,0.1074,0.0512,0.0856,0.115
+496,KURANG MELAYANI,anger,sadness,0.5445,0.1936,fear,0.0912,0.3509,0.0109,0.0025,0.5445
+507,"Respon dan pengiriman cepat. Packing rapi, recommended seller...",love,love,0.9462,0.8937,happy,0.0001,0.001,0.0525,0.9462,0.0002
+529,enak banget. bikin ketagihan,love,love,0.7532,0.6404,anger,0.1128,0.0043,0.0651,0.7532,0.0647
+542,"barang tidak diterima, tidak ada yang bertanggung jawab, pertama kali belanja di sini langsung dikecewain,,,",fear,sadness,0.4436,0.0205,fear,0.1184,0.4232,0.0072,0.0077,0.4436
+547,"bukan dendeng daging sapi asli, semacam campuran",fear,anger,0.384,0.1613,sadness,0.384,0.1634,0.1466,0.0833,0.2227
+549,masih mentah,fear,anger,0.2706,0.0062,sadness,0.2706,0.1659,0.138,0.1611,0.2644
+559,"Beli 2 kotak isi total 20 buah pie terdapat 5 buah pie yang sudah jamuran. Padahal paket langsung dibuka sesaat setelah diantar kurir dan expire date juga masih 1 bulan lebih. Coba cek ulasan, banyak pembeli juga mengalami kendala pie berjamur. Jelek sekali kontrol kualitas pie susu ini. Kasian reputasi toko ini ikutan rusak gara-gara produk yang tidak dijaga reputasinya oleh pemilik produk. Maaf ya kaka penjual, ini ulasan jujur. Mungkin bisa disampaikan kepada produsen produk agar memperbaiki kontrol kualitas produknya.",fear,fear,0.8451,0.7803,sadness,0.0609,0.8451,0.018,0.0111,0.0648
+563,free canister ga dikirim.. payah kecewah dah males beli disini,fear,anger,0.8771,0.7797,sadness,0.8771,0.0161,0.0015,0.008,0.0974
+569,Gak sesuai gambar disitu gulanya yg hijau kenapa dikirimnya yang kuning sih beda mereka harganya rasanya juga beda lbh enak yg hijau kenapa begini tokped jd pengguna baru malah nyesel,fear,fear,0.8389,0.707,anger,0.1319,0.8389,0.0036,0.0019,0.0237
+595,"Penjual responsif, gercep ada spidol ga nyata langsung dikirim. Thank u so muchh",happy,fear,0.3638,0.1275,love,0.1574,0.3638,0.1246,0.2362,0.118
+619,kecewa dan sangat kecewa. pertama belanja sdh salah belanja ke dua berharap ada perubahan tp ttp salah.,sadness,sadness,0.9274,0.8979,anger,0.0295,0.022,0.0051,0.016,0.9274
+629,Kecewa beli di sini...order gunting tp tidak di kirim.kata ya kalau order untuk ke 2 kali ya bakal dikirim nyala nya zonkkkkkkk,sadness,sadness,0.6774,0.4797,fear,0.0794,0.1977,0.0023,0.0431,0.6774
+641,sangat buruk dan kecewa pakingan gak rapih cuma pake bubble warp aja jadi pas paket sampe udah sobek.,sadness,sadness,0.9485,0.9127,anger,0.0357,0.0106,0.0045,0.0007,0.9485
+649,Respon jelek,sadness,anger,0.9694,0.9498,sadness,0.9694,0.0082,0.0019,0.001,0.0196
+655,"Minta yg pink, dikirim yg biru, terus Dapet yang penyok :( kecewa banget ih",sadness,sadness,0.9343,0.8708,anger,0.0634,0.0012,0.0003,0.0009,0.9343
+667,barangnya tidak ada di kemasan,anger,fear,0.5856,0.2255,sadness,0.0479,0.5856,0.0055,0.0008,0.3601
+676,Minta warna putih dikasih hijau.. Seller banyak alasan babibu..,anger,anger,0.8293,0.7643,fear,0.8293,0.065,0.0299,0.0303,0.0455
+695,"Real pict, real spek, packing rapih dan sangat aman walaupun kertas printer thermal tp dikasih label fragile, sellernya recomended sekali, mantaaabbbss ??",love,love,0.8729,0.788,happy,0.0146,0.0214,0.085,0.8729,0.0061
+697,"Merek pena favoritt, murah, tintanya nyata, ga pernah macet, selalu smooth klo buat nulis",love,fear,0.4022,0.2219,happy,0.1669,0.4022,0.1803,0.1506,0.1001
+698,"Waaah seneng bgt beli peralatan tulis di Joyko, lengkaaap, barangnya bagus semua, harga terjangkau, sellernya fast respon, anak2 happy, top deh pokoknya ???",love,love,0.9862,0.9744,happy,0.0012,0.0006,0.0117,0.9862,0.0004
+699,mantappppppppppppppppppppppppppppppppp,love,love,0.9581,0.9425,happy,0.0095,0.0071,0.0156,0.9581,0.0097
+721,terbaik lah pokoknya. packing lakban doang rapih banget. keren ?? lakbannya juga rekat banget,love,love,0.9536,0.913,happy,0.0037,0.0011,0.0405,0.9536,0.0011
+728,"rekomendasi bangett toko ini kiriman cepat, insya Alloh langganan",love,love,0.9938,0.9895,fear,0.0007,0.0043,0.001,0.9938,0.0002
+735,barang tidak sampai. tdk ada solusi,fear,sadness,0.4725,0.0292,fear,0.0802,0.4433,0.0035,0.0005,0.4725
+736,Patah2 dan barang nekas di buka dari packaging nya,fear,fear,0.5844,0.4316,sadness,0.0903,0.5844,0.1451,0.0273,0.1529
+762,HIGHLY NOT RECOMENDED SELLER! pesan apa yang dikirim apa. tidak ada itikad baik tanggung jawab dr seller. mohon teman2 yang lain agar lebih berhati2 ya.,fear,fear,0.9805,0.971,anger,0.0095,0.9805,0.0008,0.0022,0.007
+763,"Waktu sampai nya lakban Tokopedia di saya sangat lama,ketika saya tanyakan malah di suruh komplain,pelayanan nya buruk,admin yang bagian chatting nya sangat buruk dalam melayani Customer",fear,anger,0.7325,0.5847,fear,0.7325,0.1478,0.0039,0.002,0.1138
+768,Kendaraan menjadi kinclong kembali! Mantap!.,happy,love,0.7868,0.6865,happy,0.0455,0.0373,0.1003,0.7868,0.0301
+802,"mantap, sesuai pesanan, pengantaran cepatProduk sesuai deskripsi??.",happy,happy,0.8678,0.7375,love,0.0002,0.001,0.8678,0.1303,0.0007
+803,"Produk sesuai deskripsi??. Kualitas produk bagus, karetnya tebal, buatannya rapi & halus. thanks seller for flash sale.",happy,happy,0.9792,0.9593,love,0.0002,0.0004,0.9792,0.0199,0.0005
+814,"mudah copot, tidak lengket di kaca mobil atau spion",sadness,sadness,0.434,0.0037,fear,0.0845,0.4303,0.0451,0.0062,0.434
+815,barang datang aja gak sesuai ukuran,sadness,sadness,0.4752,0.1448,anger,0.3304,0.1382,0.0542,0.0018,0.4752
+823,saya sangat kecewa belanja di toko ini. respon penjual cuek. tanggapan lama. begitu datang barang tumpah basah. satu minggu baru datang. tidak tau di kirim nya lama atau di pengiriman nya lama.,sadness,sadness,0.4935,0.1878,anger,0.3056,0.1976,0.0026,0.0008,0.4935
+831,"packing nya bocor,oli kemana mana kecewa.",sadness,sadness,0.8843,0.788,anger,0.0963,0.0025,0.01,0.0069,0.8843
+840,sangat kecewa..barang rejectan di jual..pelayanan sangat buruk..kya ga butuh uang..respon buruk parah.kalo barang ga ada bisa konfirmasi dlu..gak asal kirim yg dibeli apa yg dikirim apa,sadness,anger,0.8857,0.8163,sadness,0.8857,0.0446,0.0001,0.0001,0.0695
+841,gak sesuai dgn pesanan dan pengiriman pengganyian produl tanpa konfirmasi,sadness,happy,0.5066,0.3222,sadness,0.0903,0.1561,0.5066,0.0626,0.1844
+854,"Kondisi barang rusak, karena packingnya asal-asalan",anger,anger,0.8346,0.7619,fear,0.8346,0.0727,0.0272,0.0041,0.0613
+860,bohong. Sama sekali tidak manjur.,anger,fear,0.419,0.09,anger,0.329,0.419,0.0039,0.0034,0.2446
+887,Produk original ??. Bikin helm saya makin keren!. Jadi tambah rapih.,love,happy,0.5014,0.1159,love,0.0097,0.0256,0.5014,0.3854,0.0779
+892,Mudah Dibersihkan. Sedotannya Kuat. Kabel Listrik Panjang. Harganya Murah. produk berkualitas....??????.......tks baseus,love,happy,0.5866,0.2491,love,0.0171,0.0379,0.5866,0.3375,0.0208
+915,good Ban jadi hitam kembali! Mantap.,love,love,0.5066,0.1332,happy,0.0483,0.0313,0.3734,0.5066,0.0404
+918,Ban jadi hitam kembali! Mantap.,love,love,0.6475,0.4204,happy,0.0441,0.0351,0.2271,0.6475,0.0461
+922,barang gak dikirim. gak usah ngadain flash sale kalau gak ada stok,fear,anger,0.5071,0.0785,fear,0.5071,0.4285,0.0035,0.0019,0.0591
+945,Baranh tidak dikirim. Penipuan,fear,fear,0.7795,0.601,anger,0.1785,0.7795,0.0015,0.0005,0.0399
+964,"barang sesuai, packing aman, pengiriman dan pengemasan cepat, blm dicoba, semoga cocok",happy,happy,0.9217,0.8473,love,0.0017,0.001,0.9217,0.0744,0.0012
+973,"cepet bgt sampai, packing termat sangat aman dan TDK bocor, bubble wrap tebellll sekali, blm dicoba semoga bermanfaat dengan baik",happy,happy,0.7988,0.6513,love,0.0253,0.0153,0.7988,0.1475,0.0132
+975,"Packing sangat baik. Buble warp sangat tebal. Pengemasan cepat, pengiriman kurir standar. Produk masih segel. Exp msh lama. Terima kasih.",happy,happy,0.8967,0.8212,love,0.0112,0.0078,0.8967,0.0755,0.0088
+981,"Pengiriman cepat, barang aman..tidak bocor, seller fast respons",happy,happy,0.931,0.8864,love,0.0088,0.0118,0.931,0.0446,0.0039
+1001,"semprotannya tidak berfungsi, sangat mengecewakan",sadness,sadness,0.975,0.9598,anger,0.0153,0.0055,0.0022,0.0021,0.975
+1006,"Pelayanannya yang sangat mengecewakan , padahal gojek instant , tp besoknya baru dikirim , di chat balasnya lama bangett , no rekomen kl yg buru2",sadness,sadness,0.4136,0.1043,anger,0.3092,0.2573,0.0012,0.0187,0.4136
+1012,Cupang tidak sesuai gambar,sadness,fear,0.6241,0.3504,sadness,0.0655,0.6241,0.0324,0.0043,0.2737
+1019,"kecewa gw belanja di sini gak amanah seller nya gw pesen 3 yg di kirim cuma 2 gak seberapa sih harga nya tapi gak jujur yg jual nya, moga berkah aja dah lu dagang dari hasil gak jujur??",sadness,sadness,0.5166,0.118,anger,0.3986,0.0688,0.0057,0.0103,0.5166
+1022,"maaf saya kasih bintang 1 karena penilaian saya tergantung efektifitas produk yg saya beli ,ini gada efek sama sekali udh smpe hbis saya pakainya",sadness,fear,0.4512,0.079,sadness,0.1376,0.4512,0.0224,0.0166,0.3722
+1023,tidak berfungsi sama sekali.. produk nya.. kutu tetap masih ada&tidak mati.. kecewa saya tdk sesuai speak nya,sadness,sadness,0.9706,0.9441,fear,0.0024,0.0265,0.0003,0.0002,0.9706
+1034,"Tetap kecewa, barang yang sampai ke kostumer sudah bocor. walau alasannya rusak di ekpedisinya ckck",sadness,sadness,0.8324,0.7129,anger,0.1195,0.0339,0.0107,0.0035,0.8324
+1038,"orng nnya responnya jutek bgt,, biasa aja kali, saya cm bertanya ga ngajak debat,, sombong bgt penjual kyak bgini...",anger,anger,0.8743,0.8305,sadness,0.8743,0.0317,0.0086,0.0417,0.0438
+1040,"chat ga di baca pdhl online, salah pengiriman tp ga ada tanggung jawab sama sekali. kaka mau ak doain bangkrut ga tokonya? lain kali jangan kek gitu lah GA BERKAH NANTI REJEKINYA!",anger,fear,0.7844,0.6105,anger,0.1739,0.7844,0.0014,0.007,0.0333
+1054,Bangke sampe Rumah mati semua. Jangan beli disini.,anger,fear,0.8607,0.7933,anger,0.0675,0.8607,0.0123,0.0468,0.0127
+1063,"di chat minta pengiriman instan, jawabanya menyanggupi, tp setelah di bayar, ngga di kirim2. kalo overload knp nyanggupin. kacau nih bikin kapok.",anger,anger,0.9531,0.9306,fear,0.9531,0.0225,0.006,0.002,0.0164
+1077,"Pelayanan cpt, packing rapi, pokokny toko ini the best deh..??",love,love,0.6713,0.3739,happy,0.0204,0.0056,0.2974,0.6713,0.0054
+1078,joooosssss gandooosss..pengiriman rapih & cepat,love,happy,0.6705,0.3662,love,0.0108,0.0034,0.6705,0.3043,0.011
+1080,mantap proses dan pengiriman sangat cepat pokonya puas !!! dah gitu aja,love,happy,0.6026,0.2279,love,0.019,0.0019,0.6026,0.3747,0.0017
+1110,bagus sekali kualitas sisirnya!!! tombolnya mudah dipencet sehingga bulu gampang lepas. kucing saya juga suka banget tiap disisir sampe merem melek,love,love,0.7309,0.6412,happy,0.0796,0.0658,0.0897,0.7309,0.034
+1124,"Sangat kecewa harga mahal, keong nya sangat kecil, tolong jangan sampai tertipu dengan gambar !",fear,sadness,0.6829,0.5232,anger,0.1597,0.1023,0.0356,0.0194,0.6829
+1140,kucingnya muntah muntah,fear,sadness,0.3784,0.1883,anger,0.1901,0.164,0.1544,0.1131,0.3784
+1198,"zooonk, produk ini tdk ada dlm paket yg sy order?? kecewa sm toko ini ??",sadness,sadness,0.8906,0.8318,fear,0.0199,0.0588,0.0077,0.0231,0.8906
+1215,service mengecewakan... sekali kecewa pasti saya kasi bintang 1 terus,sadness,sadness,0.9943,0.9902,anger,0.0041,0.0002,0.0006,0.0008,0.9943
+1243,"Hadiah Tempat Minum Lipatnya Mana? Qoq Tidak Ada!!! ???????????????????????????????????????????????????? Memang Ada Tulisan: Selama Persediaan Masih Ada, Tapi Kalau Hadiahnya sudah tidak ada Jangan ditampilkan lagi! itu namanya Pembohongan. Sudah Harganya tidak sesuai!!! Hadiahnya tidak ada lagi!!!",anger,sadness,0.5652,0.3026,anger,0.2627,0.1146,0.0127,0.0447,0.5652
+1245,"lucu , katanya di proses ke toko cabang tapi malah ujung nya di kirim padahal saya cuma mau ganti alamat penerima , repot sekali toko ini hanya untuk cancel pembelian saja di bikin ribet",anger,anger,0.5817,0.2855,fear,0.5817,0.2963,0.0067,0.0108,0.1045
+1254,"BELI PEPSODENT PAKET 4 PCS TAPI YG DIKIRIM 2, DI COMPLAIN MALAH MINTA VIDEO UNBOXING. GUE TAU ISINYA KURANG KARNA GUE BUKA PAKETNYA! WEY KALO GUE TAU ISI PAKETNYA KURANG UDAH GUE BUAT VIDEO DARI AWAL!!",anger,anger,0.3624,0.0125,fear,0.3624,0.3499,0.0036,0.0014,0.2826
+1273,"recommended seller!! barang udah sampai, packing rapih, barang sesuai deskripsi, thanks ya",love,love,0.5225,0.0533,happy,0.0029,0.0039,0.4692,0.5225,0.0016
+1290,"Pesan kemarin sore, hari ini uda sampai, packing super aman, dobel bubble wraps+dus, mantapppp...?? Nanti saya edit ulasannya, kalau sudah coba...terima kasih ??",love,love,0.5025,0.0934,happy,0.0382,0.0174,0.4091,0.5025,0.0328
+1306,"beli twinpack yg di kirim cm 1, mohon tanggung jawab nya ka... karena saya bayar dengan harga twinpack,",fear,fear,0.5817,0.2751,anger,0.3066,0.5817,0.0161,0.0116,0.084
+1318,Sy pesan 1 shampoo dan 2 body wash. Yg sy terima hanya 2 body wash. Shampoo tdk sy terima. Salah sy tdk membuat video unboxing (karena percaya sj dgn seller official). Win win solution sy berikan bintang 1. Terima ksh,fear,fear,0.4504,0.0767,sadness,0.0621,0.4504,0.0356,0.0781,0.3737
+1321,"Cukup sy yg di rugikan , krn brg yg dtg sy tdk vidio in , orderan sy ada 3 Yg dtg cuma 2, tp gift dpt 3 Brg uda mahal , di komplen pun gak bs",fear,fear,0.3552,0.0124,sadness,0.2914,0.3552,0.0048,0.0057,0.3429
+1324,barang datang tidak lengkap. yidak akan pernah belanja lagi di toko remi loreal,fear,fear,0.6486,0.459,anger,0.1896,0.6486,0.0248,0.0234,0.1137
+1332,"terima kasih barang sudah di terima, tapi lain kali tolong di packing yang baik, soalnya yang saya terima hanya 1/2 aja",fear,fear,0.4932,0.1439,happy,0.0262,0.4932,0.3493,0.0275,0.1039
+1333,"baunya pasaran, prtama kali pakai semua orang sekitar gue sakit kepala.. jangan trlalu expektasi tinggi... rugi kalian harga segitu..",fear,sadness,0.3565,0.0414,fear,0.183,0.3151,0.0565,0.0889,0.3565
+1335,kemasan hancurrr pecah berantakan... ga jadi kepakai... ssmoga kedepannya lebih safety lagi packingnya...,fear,fear,0.5115,0.1832,sadness,0.1014,0.5115,0.0378,0.021,0.3283
+1338,"Sdh claim percuma tidak ada prnggantian dan tgg jwb, pihak dettol blg kesalahan pengirim, dan byr insurance pun percuma tdk di ganti jg cape deh",fear,anger,0.4637,0.1818,fear,0.4637,0.2819,0.0156,0.0124,0.2264
+1347,bagus . packing aman,happy,happy,0.9746,0.9501,love,0.0006,0.0001,0.9746,0.0245,0.0002
+1354,"produk sesuai deskripsi, seller ramah & barang langsung dikirim",happy,happy,0.7867,0.6508,love,0.0232,0.0485,0.7867,0.1359,0.0056
+1364,"Kualitas mantap, pengiriman sangat cepat. Luar biasa..",happy,love,0.7211,0.4534,happy,0.0037,0.0012,0.2677,0.7211,0.0062
+1372,produk bagus. paking aman rapi. respon kirim cepat.,happy,happy,0.9937,0.9881,love,0.0001,0.0002,0.9937,0.0056,0.0004
+1375,barang sesuai Terima kasih,happy,happy,0.9906,0.9831,love,0.0003,0.0006,0.9906,0.0075,0.0011
+1391,"paketnya datang cuman bungkusnya doang, barangnya sudah nda ada,",sadness,anger,0.2885,0.0012,happy,0.2885,0.2796,0.2873,0.0071,0.1376
+1397,"barang yang di gambar itu sudah saya bereskan ulang . lem balon nya gak ada . sudah dikomplain ke pihak tokopedia , biaya nya sudah kembali ke saya tapi tetep ada rasa kecewa karna penjual lagi� tidak menginformasikan ketersediaan barang dan saya lagi perlu banget . maaf dikasih rate segitu .",sadness,fear,0.5266,0.2022,sadness,0.1398,0.5266,0.0023,0.0069,0.3244
+1425,Barang tidak dikirimkan ??,anger,fear,0.7741,0.6623,anger,0.1118,0.7741,0.003,0.0009,0.1101
+1428,kardus bekas dijual. itupun masih rusak susu nya,anger,anger,0.5287,0.1773,fear,0.5287,0.3514,0.0148,0.0083,0.0968
+1431,ga amanah !!,anger,anger,0.7339,0.6373,fear,0.7339,0.0966,0.0426,0.059,0.0679
+1455,"bagus banget, pengiriman cepat, seller ramah, tooop",love,love,0.8967,0.794,happy,0.0003,0.0001,0.1028,0.8967,0.0001
+1467,"mantabbbb, barang bagus dan berkuslitass.. topp dahhh",love,happy,0.676,0.3561,love,0.0022,0.0009,0.676,0.3199,0.001
+1482,Top Bgt ????????????????????????????????????????????,love,love,0.9978,0.9966,anger,0.0012,0.0003,0.0004,0.9978,0.0003
+1501,"Admin toko ini tdk punya sopan santun, bukannya cari solusi msalah, ini malah emosional dan hina pembeli. , gk pnya etika dan gk sekolah x, ,",fear,anger,0.4397,0.0216,fear,0.4397,0.4181,0.0227,0.0804,0.0391
+1515,lilinnya kecil tdk.sesuai gambar. pdhl sy perlu angka 1 yg sesuai gambar. buat nemenin angka yg lainnya .,fear,fear,0.5695,0.3282,sadness,0.0579,0.5695,0.1122,0.019,0.2413
+1556,"mantap, sesuai, cepat sampai, kualitas cakep juga",happy,happy,0.7446,0.4898,love,0.0001,0.0002,0.7446,0.2548,0.0003
+1557,"Adminnya ramah bgt asli, nanya apa aja dijawabnya gercep bgt",happy,anger,0.5881,0.3521,love,0.5881,0.0415,0.1083,0.236,0.0262
+1570,sudah dipasang & bagus deh....,happy,happy,0.5161,0.176,love,0.0804,0.0101,0.5161,0.3402,0.0532
+1576,besi pengganjal ga ada...jd ga bisa mengunci...,sadness,fear,0.6803,0.5042,anger,0.1761,0.6803,0.0041,0.0126,0.1269
+1585,ternyata lem pipa. tidak begitu rekat ngelem sepatu. sangat kecewa,sadness,sadness,0.9838,0.9725,anger,0.0113,0.0041,0.0003,0.0005,0.9838
+1594,sangat tipis.kecewa sekali.,sadness,sadness,0.9941,0.989,anger,0.0051,0.0002,0.0002,0.0004,0.9941
+1601,Memang filter showerhead ini tidak disebutkan mereknya. Jd tidak bs dikatakan palsu. Tp saya agak kecewa. Silahkan dicoba sendiri aja. Mungkin saya salah. ??,sadness,sadness,0.6284,0.3379,fear,0.0785,0.2905,0.0007,0.0019,0.6284
+1602,"Kecewa bgt, sudah packing nya kurang aman, expedisi juga asal-asalan. Produknya cacat, ada bekas baut nya udah dibuka padahal brg baru. Trus di body nya ada bekas lecet dan tombol power nya patah pula lagi????????",sadness,sadness,0.542,0.2156,anger,0.3264,0.0848,0.0104,0.0364,0.542
+1621,"low quality, harga nggak berbohong.",anger,sadness,0.3756,0.1276,happy,0.1052,0.218,0.2479,0.0533,0.3756
+1626,"ga bagus,ga ada kuat2nya lem apaan",anger,anger,0.5457,0.3741,fear,0.5457,0.1716,0.1233,0.0607,0.0988
+1628,"sangat terlalu mahal, kualitas lem sama seperti aibon .",anger,fear,0.4554,0.1953,sadness,0.1518,0.4554,0.0374,0.0953,0.2601
+1643,sepatu nya BUKAN KULIT...... !,anger,anger,0.9148,0.879,sadness,0.9148,0.0137,0.0159,0.0197,0.0358
+1660,no comment deh. udh berkali kali beli cat ini. TOP BGT,love,love,0.8038,0.666,anger,0.1379,0.0345,0.0075,0.8038,0.0163
+1678,"pengiriman cepat, packingan double. barang mantab. lgsg di coba n maknyus.. top dah",love,love,0.6213,0.2654,happy,0.0097,0.0084,0.3559,0.6213,0.0047
+1679,mantap Gan???? Produk Original. Barang Sesuai Deskripsi. Produk berfungsi dengan baik.,love,happy,0.6627,0.3262,love,0.0001,0.0005,0.6627,0.3365,0.0002
+1689,"Barang nya sampai dengan selamat ,sudah di coba dan lumayan bagus sesuai harga. next akan beli lagi alat yang lainnya .??Packaging aman dan bagus.",love,happy,0.9153,0.8333,love,0.0005,0.0007,0.9153,0.082,0.0014
+1696,"makin butek, jangan beli guys",fear,anger,0.5322,0.2291,fear,0.5322,0.3031,0.0433,0.0777,0.0436
+1731,"produk murah, sampai dengan selamat, dan wrapnya tebel. biar bintang yg bicara.",happy,happy,0.644,0.4328,love,0.0405,0.0523,0.644,0.2112,0.052
+1734,mantab barang susuai pesanan tepat waktu,happy,happy,0.8106,0.6415,love,0.0041,0.0048,0.8106,0.1692,0.0113
+1738,"Mantaapp, ringan rasanyaa, mantul produk dalam negeri..",happy,love,0.8404,0.7274,happy,0.0093,0.0177,0.1131,0.8404,0.0195
+1741,"mantap, sukses terus tokonya",happy,love,0.797,0.605,happy,0.0058,0.0016,0.192,0.797,0.0036
+1743,Barang bagus sesuai deskripsi,happy,happy,0.991,0.9832,love,0.0002,0.0007,0.991,0.0079,0.0001
+1756,mantap...pengiriman sangat cepat ....produk aman ..,happy,happy,0.634,0.2727,love,0.0015,0.0006,0.634,0.3613,0.0026
+1759,Mantul dan recomanded,happy,love,0.9908,0.9862,fear,0.0008,0.0046,0.0029,0.9908,0.0009
+1765,Barang jadi lebih aman dan pembeli tenang,happy,happy,0.7809,0.6846,sadness,0.0256,0.0643,0.7809,0.0329,0.0963
+1781,"Kecewa , produk banyak yg kurang",sadness,sadness,0.9991,0.9986,anger,0.0005,0.0003,0.0,0.0,0.9991
+1787,sambungannya tidak rapih..,sadness,sadness,0.8481,0.7628,fear,0.0436,0.0853,0.0194,0.0035,0.8481
+1789,kecewa iklannya biru orange kirimnya biru sirver. penjual yg yg asal kirim aja. di tanya enggak ditanggapi lagi.,sadness,anger,0.4968,0.0362,sadness,0.4968,0.0377,0.0025,0.0025,0.4606
+1795,beli bubble tp gak di kasih bubble biasax gak kecewa kali ini kecewa,sadness,sadness,0.9809,0.9652,anger,0.0157,0.0029,0.0002,0.0004,0.9809
+1808,Bocor. Tutup tidak tertutup dengan rapat,anger,sadness,0.4329,0.132,fear,0.2075,0.301,0.0472,0.0114,0.4329
+1812,Paket gepeng gosend gak bener Pelayanan kurang bertanggung jawab done.,anger,fear,0.6286,0.3502,anger,0.2784,0.6286,0.02,0.0033,0.0697
+1814,"Salah kirim bos! Dikirim yang menthol, mana rasa mentholnya strong banget lg overpower di mulut, ngilangin rasa tembakaunya.",anger,anger,0.716,0.5986,fear,0.716,0.1174,0.0112,0.0554,0.1001
+1835,payahhh.. packing asal cm plastik dustnya manaaa?,anger,anger,0.8931,0.8507,love,0.8931,0.0148,0.0197,0.0424,0.0299
+1841,payah...gk di ikut sertakan pdhl sudah byr. ma'af saya kirim hanya 1 bintang,anger,anger,0.6628,0.4187,sadness,0.6628,0.0758,0.0109,0.0064,0.244
+1854,"Packing rapi dan memuaskan, mantabh",love,happy,0.6958,0.3981,love,0.0014,0.0019,0.6958,0.2977,0.0032
+1856,Suka sama box nya ciamik dehhhhhhhhhhhhhhhhhhhhh,love,love,0.4905,0.23,sadness,0.1178,0.0666,0.0647,0.4905,0.2605
+1860,"Hasil memuaskan, bahan sesuai deskripsi, dan pengerjaan cepat was wes wus",love,happy,0.8443,0.6999,love,0.0011,0.0064,0.8443,0.1444,0.0038
+1867,mantab rekomended banget,love,love,0.9999,0.9998,fear,0.0,0.0001,0.0,0.9999,0.0
+1870,Recomended seller,love,love,0.9927,0.9858,fear,0.0001,0.0069,0.0002,0.9927,0.0001
+1879,mantap pokoknya.,love,love,0.9379,0.8778,happy,0.0009,0.0006,0.0601,0.9379,0.0004
+1890,warna gak sesuai..bukan hijau muda,fear,fear,0.5086,0.2315,anger,0.2771,0.5086,0.0457,0.0134,0.1551
+1916,"Kualitas bukan foto asli, tapi hanya cetakan foto digital dgn kretas kualitas rendah. Kami tidak bisa menggunakan ini untuk exhibition kami karena kualitasnya terlalu rendah.",fear,sadness,0.7225,0.5235,fear,0.0362,0.199,0.028,0.0144,0.7225
+1925,Terima kasih barang sampai dan sesuai deskripsi,happy,happy,0.9845,0.9732,love,0.0005,0.0031,0.9845,0.0113,0.0006
+1929,"Nyaman, ga licin, mantebbb",happy,happy,0.3677,0.122,love,0.0964,0.1492,0.3677,0.2457,0.141
+1942,Bagus dan ini order saya yang kedua.,happy,love,0.7436,0.5672,happy,0.0257,0.0191,0.1764,0.7436,0.0352
+1950,barang telah sampai dengan packaging yg bagus,happy,happy,0.9498,0.9238,love,0.0084,0.0091,0.9498,0.026,0.0067
+1954,mantap ... cepat sampai ...,happy,happy,0.8186,0.6393,love,0.0006,0.0004,0.8186,0.1793,0.001
+1957,barang sangat jelek .. tipis.. kaku .. tidak elastis .. tidak sesuai dengan harganya .. saya sangat kecewa berat .. jangan sampai beli ini disini lagi ..,sadness,sadness,0.7574,0.5562,anger,0.2012,0.0361,0.0016,0.0038,0.7574
+1960,"mengecewakan, barang tdk sesuai dgn yg ditawarkan, ada cacat (berlubang) dan buatan kasar.",sadness,sadness,0.9002,0.8447,anger,0.0555,0.0185,0.0227,0.0032,0.9002
+1961,gak bisa nyala.,sadness,sadness,0.504,0.2476,anger,0.2564,0.2251,0.0098,0.0047,0.504
+1973,barang yg dikirim tidak ada dilist barang yg surah ditulis tapi dianggap ada. padahal yg bikinnlist penjual sendiri. dia yg menginkarin sendiri,sadness,fear,0.4502,0.0278,anger,0.4224,0.4502,0.0012,0.0007,0.1256
+1974,"kecewa sama seller dan toko nya.. beli produk flash sale tp malah stok kosong.. udah gitu kirim nya lama banget, seller nya jaka sembung lagi..",sadness,sadness,0.3729,0.1016,fear,0.211,0.2713,0.0257,0.1191,0.3729
+2001,"TOKO TIDAK AMANAH. Diminta untuk dikirim kekurangannya yaitu karet, baut dll untuk penahan stick-nya namun kena GHOSTING. Tidak ada kabar dan itikad baik hingga saat ini. Terima kasih",anger,fear,0.5498,0.3755,sadness,0.0843,0.5498,0.1529,0.0387,0.1743
+2003,KURIR JNE ******** ******,anger,anger,0.7297,0.6183,happy,0.7297,0.0531,0.1114,0.0388,0.067
+2005,"Kurang memuaskan, pesan 2 matrass dengan motif yg sama tapi yang datang satunya tidak sesuai dengan deskripsi dan foto. Tidak ada motipnya. Dan seller tidak memberi solusi sampai saat ini.",anger,fear,0.845,0.7303,sadness,0.0166,0.845,0.019,0.0046,0.1147
+2017,"ini mah bukan pvc,bahanny tipis banget pu jg tipis tapi ga setipis ini, bikin rugi w aja dicutting melenceng mulu ,mending mesin w xiomi ini graphtec yg puluhan juta bener  kage beres nih toko sampah",anger,anger,0.788,0.6721,sadness,0.788,0.0714,0.0102,0.0144,0.116
+2029,"Pesan 3 buah XXXL ukuran lingkar dada 52 cm, yg datang 43, 44 dan 45 cm. Jauh bos ukurannya, cuma kepake buat lap motor aja ini mah",anger,sadness,0.4758,0.2615,anger,0.2143,0.1948,0.0853,0.0298,0.4758
+2034,Kualitas bahan tinggi ??. Packing aman ??. Dijamin Termurah. Produk nyaman & mudah dipakai.,love,happy,0.6313,0.2795,love,0.005,0.0027,0.6313,0.3518,0.0091
+2037,"Kualitas barangnya bagus banget, gampang dipasang, dan berfungsi dg baik. Packing aman. Very recommended!",love,love,0.8969,0.7962,happy,0.0004,0.0011,0.1008,0.8969,0.0008
+2061,"Kualitas bahan mantap ??. Berfungsi dengan baik. pengiriman cepat, respon cepat, Paking Rapi, Dijamin Termurah.",love,love,0.5556,0.1122,happy,0.0001,0.0003,0.4434,0.5556,0.0006
+2063,"Dijamin Termurah, tapi BUKA MURAHAN. Kualitas bahan mantap ??. Berfungsi dengan baik.",love,love,0.7342,0.4854,happy,0.0038,0.0053,0.2488,0.7342,0.008
+2069,Produk yang diterima lengkap. Pas di kepala. Lampunya terang. Mantap pokoknya rekomendasi ??,love,love,0.9219,0.8639,happy,0.0019,0.0156,0.0581,0.9219,0.0025
+2079,XXL nya kekecilan,fear,sadness,0.6973,0.5497,anger,0.1476,0.0641,0.0725,0.0185,0.6973
+2083,Fitting tidak sesuai dgn celana pendek umumnya.,fear,fear,0.5795,0.2599,sadness,0.0598,0.5795,0.0295,0.0116,0.3196
+2084,tidak sesuai dengan gambar,fear,fear,0.8563,0.7401,sadness,0.0113,0.8563,0.0131,0.003,0.1163
+2099,"barang datang dengan cepat, tapi salah barang. yang datang malah ab wheel aa.",fear,happy,0.283,0.0098,fear,0.1965,0.2732,0.283,0.0158,0.2315
+2109,"lucu,,thankyou",happy,happy,0.517,0.2603,love,0.1008,0.0432,0.517,0.2567,0.0824
+2127,"fast respons, original, mulus, pengiriman cepat, seller ramah dan tidak sombong ???? harga tolong dimurahin lagi",happy,love,0.6872,0.3959,happy,0.0067,0.0105,0.2913,0.6872,0.0043
+2138,makasih ya. barang sesuai pesanan lgsung cek certieye nya. packingnya mashaAllah rapi bener Dan safety. semoga sukses selalu.,happy,happy,0.881,0.7678,love,0.0013,0.0031,0.881,0.1132,0.0014
+2139,dijamin asli barangnya cuma packingnya pengirimannya sederhana sekali?? sampai ada lembar soal anak sd,happy,love,0.3224,0.1065,sadness,0.1318,0.1885,0.1414,0.3224,0.2159
+2146,"mantap, selalu ok sesuai produk deskripsi",happy,happy,0.7915,0.5836,love,0.0001,0.0004,0.7915,0.2079,0.0002
+2149,pengiriman cepat dan aman... ini sudah mulai repeat order buat nabung.,love,love,0.6457,0.3005,happy,0.0026,0.0026,0.3452,0.6457,0.0038
+2150,"Kiyowo. Suka banget sm koleksi BT21 nya. Thanks UBS, pengiriman cepet dan packing aman.",love,happy,0.5856,0.1806,love,0.0044,0.0027,0.5856,0.405,0.0023
+2153,uucchh gemezzz syukaaa,love,love,0.3863,0.1772,anger,0.2092,0.1141,0.1073,0.3863,0.1831
+2159,"harganya murce bgt, drpd jajan yg enggak enggak mending jajan emas untuk ditabung. seller gercep, dekat dr rumah jd kayanya bakalan langganan ini. terima kasih",love,love,0.665,0.4806,happy,0.0219,0.1145,0.1844,0.665,0.0142
+2162,"Kualitas barang sangat bagus, produksi terbaru, kemasan sederhana, seller cepat menanggapi.",love,happy,0.7197,0.4743,love,0.0148,0.0055,0.7197,0.2454,0.0146
+2163,"Ini pembelian yang ke berapa ya aku lupa yang jelas Insya Allah iki bakule Jujur dan Amanah, recommend",love,love,0.8183,0.7425,fear,0.0662,0.0759,0.0196,0.8183,0.0199
+2167,mantab barangnya sesuai dengan pesanan dan cepat sampai,love,happy,0.9684,0.9378,love,0.0,0.0004,0.9684,0.0306,0.0005
+2190,"akses sukses digunakan, sangat mudah buat yang punya hp nfc bisa kirim SS dan kartu langsung dikirim",happy,happy,0.5466,0.3788,love,0.0502,0.1058,0.5466,0.1678,0.1295
+2200,"model dan warnanya manis,kwalitas bahannya bagus...",happy,happy,0.794,0.6686,love,0.0118,0.0161,0.794,0.1254,0.0527
+2214,makasihhhhhhhhhhhhhhhhhhhhhhhhhh,love,love,0.5228,0.3332,happy,0.0998,0.0557,0.1895,0.5228,0.1322
+2218,Sudah diterima dan sesuai. Baguussssss,love,love,0.7452,0.5069,happy,0.0041,0.0066,0.2382,0.7452,0.006
+2224,mantaaff...,love,love,0.8304,0.7215,happy,0.0242,0.0143,0.1089,0.8304,0.0222
+2228,Mantabh surantab.. customer service nya very very reliable.. kartu nya dahsyat signal tetep seteroooong dibawa ke pelosok korea.. makasih yah kak,happy,love,0.4568,0.2423,happy,0.1281,0.1055,0.2145,0.4568,0.0952
+2252,"good seller, ramah dan proses cepat",happy,happy,0.8365,0.6868,love,0.0037,0.009,0.8365,0.1497,0.0011
+2256,Produk sesuai deskripsi. Good communication. Fast response.,happy,happy,0.9485,0.9066,love,0.0016,0.0062,0.9485,0.042,0.0018
+2260,"Murah, simpel, sampai sana tinggal tukar",happy,happy,0.3887,0.1989,sadness,0.1355,0.1309,0.3887,0.1551,0.1898
+2265,"Highly Recommend Seller, sangat ramah dan komunikatif dalam memberikan konsultasi serta sabar dalam menjelaskan detail pertanyaan. Proses ordering hingga terbit Vouchernya sangat cepat. Good Job ????????",love,love,0.8926,0.8383,happy,0.0067,0.0382,0.0544,0.8926,0.0081
+2268,mantap..kinerjannya cepat..sangat responsif...recommended !..,love,love,0.99,0.9812,happy,0.0001,0.0008,0.0088,0.99,0.0002
+2279,super bintang 5 buat store ini .. bahkan libur barang dikirim sangat recommended,love,love,0.5276,0.2518,anger,0.2758,0.1658,0.0051,0.5276,0.0257
+2314,"buku sedikit cacat di bagian kertas, tapi overall mantap",happy,happy,0.8972,0.8488,love,0.0144,0.0035,0.8972,0.0484,0.0363
+2339,"pengiriman cepat, packing rapi dan aman. barang nya sesuai gambar. maaf gak sempat di foto",happy,happy,0.9644,0.9466,love,0.0019,0.009,0.9644,0.0178,0.0069
+2353,"barang bagus sesuai dekripsi.,tapi sayang packingnya kurang rapi dan ada beberapa yang rusak yasinnya.",happy,happy,0.5267,0.2252,sadness,0.0152,0.1309,0.5267,0.0256,0.3016
+2354,"pengiriman cepat, packing rapih, buku masih tersegel dengan aman. terimakasih banyak.",happy,happy,0.945,0.8921,love,0.0006,0.0003,0.945,0.0529,0.0012
+2355,Kemasannya sangat bagus,happy,happy,0.5763,0.2361,love,0.0448,0.0145,0.5763,0.3402,0.0242
+2375,"komik asli, pengemasan tebal diisi bubble wrap, pengiriman cepat ??",happy,happy,0.9103,0.869,love,0.015,0.0109,0.9103,0.0413,0.0224
+2378,"Sempat terkendala dgn pengiriman, tapi dibayar dgn barang yang bagus dan packing nya rapih.",happy,happy,0.9273,0.895,sadness,0.0095,0.0111,0.9273,0.0199,0.0323
+2380,bagus dan cepat,happy,happy,0.9714,0.9429,love,0.0,0.0,0.9714,0.0285,0.0
+2388,bagus bgt bukunya. suka. makasih,love,love,0.9442,0.8902,happy,0.0009,0.0004,0.0539,0.9442,0.0007
+2458,"Cuakeeeep... maaf gapake poto.. barangnya oke, bahannya baguuusss??",love,happy,0.4306,0.1442,love,0.0508,0.0375,0.4306,0.2864,0.1947
+2476,"Barang sdh diterima sesuai deskripsi dan pengiriman cepat, thx",happy,happy,0.9785,0.9606,love,0.0003,0.0026,0.9785,0.0179,0.0007
+2479,"barang sdh diterima dalam kondisi baik, semoga bs berfungsi spt yg diharapkan, pengiriman cepat, tks seller",happy,happy,0.9619,0.9476,fear,0.0026,0.0142,0.9619,0.0141,0.0072
+2484,"bagus bgt, sesuai gambar, pngiriman jg cpt",love,love,0.7338,0.4872,happy,0.0105,0.0064,0.2467,0.7338,0.0026
+2494,Bagus kabelnya cepet buat ngecas jozz,happy,happy,0.9561,0.9314,love,0.0029,0.0104,0.9561,0.0247,0.0059
+2498,"Seller ramahhhhh banget, fast respons menjawab pertanyaan buyer, jadi buyer paham benar produk yg akan dibeli, pengiriman cepat, yg terpenting produknya bagus bgt, berfungsi normal, bisa atur semua warna termasuk rgb saat bermain dan putih saat bekerja, warna putih menyala terang, gampang connect ke wifi dan diatur di handphone, aplikasi mudah digunakan, memang ga salah pilih Bardi, yeayyyyy skrg kamar ada lampu rgb nya, suka bgt sama ambience nya",love,love,0.4308,0.0694,happy,0.0251,0.1464,0.3613,0.4308,0.0364
+2502,barang sudah diterima dan berfungsi dengan baik. terima kasih,happy,happy,0.9662,0.9385,love,0.0002,0.0037,0.9662,0.0277,0.0022
+2509,"Barang bagus, pengiriman juga cepat. Cuma minus di packaging nya kurang rapi (cuma pakai plastik. Tapi rekomen sih buat harga segini.",happy,happy,0.843,0.7739,love,0.0014,0.0678,0.843,0.0691,0.0186
+2513,"bagus, original, suara lumayan, semua touch control nya berfungsi dengan baik, batre lumayan awet.",happy,happy,0.9777,0.9626,love,0.0017,0.0017,0.9777,0.0151,0.0037
+2514,Barangnya original. Mutu terjamin SNI. Gampang dipakai. Hemat listrik. Modelnya keren. Hemat listrik,happy,happy,0.6035,0.3006,love,0.0207,0.043,0.6035,0.3029,0.0299
+2525,kurang bass tapi Harganya terjangkau. Proses pesanan cepat.,happy,happy,0.9165,0.8828,fear,0.0053,0.0337,0.9165,0.0157,0.0288
+2547,Drawlernya ga bisa kebuka manual ataupun yg otomatis,sadness,fear,0.4757,0.2065,sadness,0.1998,0.4757,0.0337,0.0217,0.2692
+2551,"ad retak di bagian kasingnya yg ad logo bluetooth nya, untuk unit MP3 kit blom di tes mudah2han nyala, setelah di tes ternyata gak ad suaranya padahal kalo pake modul MP3 lain nyala?? jadi keluar biaya 2x niat hemat malah buntung",sadness,fear,0.4514,0.0038,sadness,0.0688,0.4514,0.0286,0.0036,0.4476
+2579,Jelek! Silikon pelindungnya setelah ditekuk gampang pecah jadi sobek gitu. Kualitas lamounya juga tidak sebaik yg saya bayangkan. Jauh dibawah kualitasnya philips.,anger,sadness,0.6347,0.4363,fear,0.146,0.1984,0.0148,0.0061,0.6347
+2600,minta pink sama merah d kirim merah semua... untung anaknya mau...seller arogan.. jualnya memaksa... saya mau warna yg sesuai ... kapok deh gak lagi lagi,sadness,fear,0.5194,0.2279,anger,0.2915,0.5194,0.0087,0.0303,0.1502
+2602,semua mengecewakan,sadness,sadness,0.974,0.9558,anger,0.0182,0.001,0.0045,0.0024,0.974
+2619,barangnya ga rapih..terutama jahitannya dan masih ada benang yg ga beraturan,sadness,sadness,0.6154,0.4367,anger,0.1787,0.1102,0.0828,0.0129,0.6154
+2631,"kartu tidak terdeteksi jadi jam gk cocok, sudah coba2 cari di yutube tutorial tetap gk bisa.... akhirnya nyesel deh beli :(",fear,sadness,0.5481,0.2724,fear,0.1273,0.2757,0.0355,0.0134,0.5481
+2634,Ternyata tidak sesuai. Tidak dpat dipakai,fear,sadness,0.7529,0.5292,fear,0.0141,0.2236,0.0087,0.0007,0.7529
+2636,"barang lama dkirimnya,beli 2 tp 1nya rusak",anger,anger,0.5113,0.2594,fear,0.5113,0.2519,0.0046,0.0011,0.2311
+2640,Sayang banget dicuci pake mesin cuci langsung hancur??,sadness,sadness,0.7437,0.6097,love,0.0653,0.0361,0.0209,0.134,0.7437
+2658,"kecewa 0_1 th...anakku umur 5 bln GK muat, kain GK halus,GK melar, tipis kecewa pokoknya",sadness,sadness,0.9769,0.967,anger,0.01,0.0017,0.0034,0.008,0.9769
+2673,warna pinknya tdk sesuai????,fear,sadness,0.8084,0.6697,fear,0.0168,0.1387,0.0124,0.0237,0.8084
+2676,"Kurang sesuai dengan deskripsi, yg katanya muat untuk 7-13 tahun, anak 10 tahun aja kekecilan. panjangnya juga bukan 78, hanya 75.",fear,fear,0.3364,0.0417,sadness,0.1484,0.3364,0.1464,0.0741,0.2947
+2677,"barangnya gak sesuai gambar, biasa aja, pantes hrg murah",fear,anger,0.5026,0.2127,fear,0.5026,0.2899,0.0974,0.0175,0.0926
+2684,kecewa pesen 4 barang yg dikirim cuma 1 ga amanah banget semoga berkah aja deh,sadness,sadness,0.6724,0.3596,anger,0.3128,0.0059,0.0011,0.0078,0.6724
+2696,Penjual tidak membaca catatan yang diberikan pembeli,sadness,anger,0.7481,0.6098,fear,0.7481,0.1384,0.0096,0.006,0.098
+2699,barang gak sesuai..order warna hitam polos yg dtg malah motif,fear,anger,0.456,0.1461,sadness,0.456,0.2063,0.0196,0.0082,0.3099
+2707,"warna dusty difoto sm aslinya beda, sama ada bagian atasan depan kotor seperti tinta bolpen",sadness,sadness,0.6904,0.4392,fear,0.0329,0.2512,0.0196,0.0058,0.6904
+2708,"Emang harus hati2 belanja online ya, kayanya pas Beli ga ada tuh foto mukena �kombinasi�, tiba2 dikirim beda sama foto awal. untung tes Beli 1 sebelum beli puluhan untuk dikasih keorang. Cukup sekali aja Beli disini. Semoga bisa nemu toko yg amanah",fear,fear,0.9455,0.9043,anger,0.0411,0.9455,0.0023,0.0058,0.0052
+2709,"Megecewakan. sy hendak tukar warna, mbak nya iya� aja eeh dikirimnya ttp warna yg salah. padahal kalau tidak bisa ditukar kan bisa sy batalkan",sadness,sadness,0.8966,0.8367,anger,0.06,0.0424,0.0005,0.0005,0.8966
+2710,"order emerald, dikirim tosca tanpa konfirmasi. ??",sadness,anger,0.6606,0.5436,fear,0.6606,0.117,0.0698,0.0677,0.0849
+2719,"baru terima paket siang ini. beli mukena disini, di iklan gak bilang klo tanpa tas. saat komplain kenapa mukena kusut. malah respon klo sdh dicuci dan disetrika apa masih kusut?? becanda nya bikin kesel nih penjual nya",sadness,anger,0.6447,0.4199,fear,0.6447,0.2247,0.0148,0.0213,0.0945
+2730,tdk sesuai warna pesanan,fear,sadness,0.6841,0.4404,fear,0.0153,0.2437,0.0491,0.0078,0.6841
+2766,"pengiriman lama, barang sesuai harga , tlg QC nya lebih Di perbaiki Ada bolong2 bks jarum Di jahitannya, Ada garis putih Di kerudung abu yg lbh keliatan",anger,sadness,0.4492,0.2026,anger,0.2466,0.178,0.1193,0.0069,0.4492
+2768,Bahannya kurang bagus.. biasa aja,sadness,sadness,0.8562,0.8022,anger,0.054,0.0259,0.0532,0.0107,0.8562
+2774,"Produk tidak sesuai gambar, harusnya gambar depan diganti karena jilbab ini tanpa plat. Dan hrusnya di deskripsi dituliskan kalau gambar didepan berbeda dgn produk supaya pembeli jg paham kalau produk yg dikirim dgn gambar depan berbeda. Harga lumayan mahal klo tanpa plat besinya. Bijaklah dlm berdagang apalagi utk merk yg sudah mulai besar dan dikenal masyarakat luas.",fear,fear,0.9578,0.9419,sadness,0.0134,0.9578,0.0114,0.0015,0.0159
+2778,"Kata penjual biru muda, ternyata biru tua. Tidak ada kemasan kotak, hanya plastik biasa. Kain jilbab juga susah dibentuk sehingga tidak rapi. Tidak sesuai ekspektasi saya",sadness,fear,0.4609,0.003,sadness,0.0706,0.4609,0.0078,0.0028,0.4579
+2781,"Warna tidak sesuai permintaan padahal sudah di beri note, tetap saja dikirim warna random",sadness,fear,0.4851,0.2225,sadness,0.2443,0.4851,0.0037,0.0044,0.2626
+2789,"Barang sesuai ekpektasi, terimakasih",happy,happy,0.9333,0.8754,love,0.0022,0.0019,0.9333,0.0579,0.0047
+2796,"Puas banget, murah tapi ga murahan.. Gradasi warnanya elegan.. Melebihi ekspektasi saya..",love,sadness,0.3293,0.0534,love,0.1551,0.1006,0.1391,0.276,0.3293
+2797,pas untuk ukuran kaki 46 juga. bahan sesuai dengan harga. dan cukup tebal,happy,happy,0.9705,0.9516,love,0.0007,0.0031,0.9705,0.0189,0.0068
+2809,"Bahan halus,ketebalan seperti batik pada umumnya, motif keren. Akan lebih baik lagi kalo respon chatnya lebih responsif",happy,happy,0.381,0.0025,fear,0.015,0.3785,0.381,0.1358,0.0898
+2822,Nyaman dipakai. Bahannya kuat. Muat banyak barang. Potongannya rapi. Jahitannya rapi. Ukuran sesuai. Resletingnya lancar. Bahannya ringan. Modelnya keren ??.,happy,happy,0.9699,0.9483,love,0.001,0.0007,0.9699,0.0216,0.0068
+2824,"alhamdulillah memuaskan,walau sempet kehabisan stok tapi gamasalah diganti sama model lain juga bagus,kualitasnya mantap, pelayanan juga ramah,mungkin respon nya aja perlu di tingkatkan lagi",happy,happy,0.5716,0.1963,love,0.0049,0.0342,0.5716,0.3754,0.0139
+2832,"gak nyesel beli di sini sudah harga terjangkau, kualitas bagus, rekomendit banget deh pokok nya buat beli disini dan juga lengkap lagi. happy belanja di sini.",love,love,0.9494,0.9163,fear,0.0027,0.0331,0.0139,0.9494,0.0009
+2846,"harga oke dan bahannya halus + adem di pakai, recommended bgt buat yg lagi cari Piyama..",love,love,0.944,0.9167,happy,0.0012,0.0227,0.0273,0.944,0.0049
+2849,"Bahannya adem, halus, ukuran besar, gambar sesuai. Ngak sempat foto.",happy,happy,0.7031,0.5793,love,0.0349,0.0964,0.7031,0.1238,0.0419
+2863,"Piyama kualitas ????, seller responsive, prosesnya cepat, pengiriman juga cepat sampainya di Manado. Semoga next order bisa sebagus ini yah. Terima kasih.",happy,love,0.9024,0.8062,happy,0.0007,0.0004,0.0962,0.9024,0.0004
+2866,"Mantab, pengiriman cepat, bahan tebal tapi tidak panas, jahitan rapi, harga murah.",happy,happy,0.9246,0.869,love,0.0016,0.0021,0.9246,0.0556,0.0161
+2871,"oke banget barang lembut ,anti bakteri barang premium..enak dipake deh..saya udah 2 beli sekali beli 6...murah tapi gak murahan..yakin",happy,anger,0.4691,0.2635,love,0.4691,0.13,0.1114,0.2056,0.084
+2877,"Recommended seller, produk sesuai dengan yang dijelaskan oleh seller. Pengiriman dan respon seller super duper cepat",love,love,0.7607,0.5461,happy,0.0009,0.0233,0.2146,0.7607,0.0006
+2894,Produk bgs packing bgs pengiriman cpt,happy,happy,0.8465,0.7685,love,0.031,0.0246,0.8465,0.078,0.0198
+2900,Warnanya cantik ?? Bahannya adem Tebalnya pas! Jahitan rapi. Ini keren banget si harga terjangkau kualitasnya oke.. pelayanannya okee,love,love,0.6542,0.3137,happy,0.0012,0.0006,0.3405,0.6542,0.0034
+2905,bagus strap nya...seller jg krmnya cepat,happy,happy,0.9049,0.8197,love,0.0026,0.003,0.9049,0.0852,0.0042
+2934,pelayanan ramah. fast respon. cuma packing nya kok mohon maaf kerdus nya lecek lecek gitu ya. kurang rapih. overall oke lah. trims,happy,happy,0.5559,0.2915,anger,0.2644,0.0533,0.5559,0.0468,0.0795
+2941,"beli 2 beda warna, tp sama sis nya dikirim warna yg sama. udah terlanjur dipack sama sis nya, diganti ovo lho ke saya.. padahal sy terima 2 barang. tanggung jawab sekalii. celana sesuai deskripsi.",happy,fear,0.7731,0.6034,sadness,0.0411,0.7731,0.0104,0.0058,0.1696
+2951,"barang sesuai gambar,paking rapih??",happy,happy,0.889,0.8515,anger,0.0375,0.0195,0.889,0.0272,0.0267
+2954,Trimaksih daster sudah sampai. Dapat grtisan dari toped jdi gak perlu komplain aneh2 nmnya grtisan Yg datang emang gak sesuai sih sma gambar. bagus bahannya tebel trnyata gak nerawang. Ringan dipakai. Tidak menerawang. Ukuran sesuai. Warnanya bagus ??. Bahan menyerap keringat. Jahitannya rapi.,happy,happy,0.6532,0.4363,sadness,0.0479,0.0464,0.6532,0.0355,0.217
+2966,sesuai order,happy,love,0.5497,0.17,happy,0.0151,0.0071,0.3797,0.5497,0.0484
+2972,kaosnya enak di pakainya,happy,happy,0.4477,0.2324,fear,0.0709,0.2153,0.4477,0.0509,0.2151
+2974,cepet pengiriman nya....bahannya lumayan tebel.. mudah2an nyerap keringet,happy,happy,0.8193,0.7456,sadness,0.0147,0.0247,0.8193,0.0675,0.0737
+2975,Kualitas bahan bagus ?? Nyaman dipakai ? Tidak menerawang,happy,happy,0.9458,0.9199,sadness,0.0064,0.0028,0.9458,0.0191,0.0259
+2988,barang bagus,happy,happy,0.9918,0.985,love,0.0009,0.0002,0.9918,0.0068,0.0004
+2996,barangnya cepat sampai terimakasih,happy,happy,0.9938,0.9885,love,0.0001,0.0004,0.9938,0.0053,0.0006
+3006,"Barang cepat datang, respon penjual bagus dan semoga bisa",happy,happy,0.9286,0.8761,love,0.0089,0.0059,0.9286,0.0525,0.0042
+3008,"paking rapih, kondisi barang datang mantap. kualitas sesuai harga.. joss",happy,happy,0.9226,0.8712,love,0.0091,0.0038,0.9226,0.0514,0.013
+3024,Trima kasih szsdrum barang sdh sampai.Sukses terus szsdrum. ??????,happy,love,0.4525,0.0157,happy,0.0511,0.0249,0.4367,0.4525,0.0348
+3035,MENGECEWAKAN belanja disini. barang tidak sampai..ganti2kurir gak jelas.PENJUAL GAK KOPERATIF..,anger,sadness,0.3462,0.0104,fear,0.3022,0.3358,0.013,0.0028,0.3462
+3038,GK NYALAH PARAH,anger,anger,0.7851,0.6563,fear,0.7851,0.1288,0.0047,0.0016,0.0798
+3042,"Barang nya sdh di coba, tapi tdk bisa berpungsi dgn baik, nggak bisa conek dgn iphone sy.",sadness,sadness,0.5347,0.2396,fear,0.0421,0.2951,0.1215,0.0065,0.5347
+3051,Barang tidak sesuai dengan yg di iklankan seperti nya bekas,fear,fear,0.7002,0.4234,sadness,0.0191,0.7002,0.0024,0.0016,0.2768
+3072,sayang sekali mau tukar kerana ada yg tak fungsi tapi mahal di ongkir,fear,sadness,0.5591,0.321,anger,0.238,0.1895,0.0065,0.0069,0.5591
+3080,tidak untuk rekomended suara ancur nois nya kacau nyesel kualitas ga bagus. ga kepake,sadness,fear,0.6277,0.493,sadness,0.1121,0.6277,0.0136,0.1119,0.1347
+3086,"bisa hidup, tapi ga bisa ngecharge, di biarkan seharian batetai tidak terisi, berharap banyak sama alat ini, supaya stick nya anak anak bisa terpakai 2-2 nya",sadness,fear,0.4981,0.0966,sadness,0.0598,0.4981,0.013,0.0275,0.4015
+3095,Tidak pas. Terlalu longgar membuat Nintendo Switch teroyak - oyak di dalam pouch,fear,sadness,0.5163,0.087,fear,0.0236,0.4294,0.0162,0.0145,0.5163
+3108,Kenapa tombol kananny gerak sendiri? Gk bisa balik ke kiri. Seperti lengket gitu. Mau ngirim videony tpi gk bisa,fear,fear,0.6559,0.3918,anger,0.2642,0.6559,0.0113,0.0153,0.0533
+3111,"beli dua rencana nya buat jaga jaga kalo salah satu nya rusak, eh bener aja dua dua nya gak mau nyolok stik ps dengan sempurna ke converter nya, mau retur produk udah kadung males, untuk penjual sebelum kirim barang tolong dong di QC lebih maksimal lagi",sadness,fear,0.885,0.8246,anger,0.0605,0.885,0.005,0.0047,0.0447
+3114,"Pelayanan seller Positive, sayang converternya ga bisa dipake alias error, beli 2 error 2 2 nya ??",sadness,anger,0.3732,0.1159,sadness,0.3732,0.229,0.0768,0.0637,0.2573
+3123,Barang Sampah.. Kecewa belanja disini.. Modbo rusak kok dikirim,anger,anger,0.5732,0.1783,sadness,0.5732,0.0274,0.0026,0.0019,0.3949
+3159,"colokan adaptor mengalami kerusakan, respon seller butuh berhari2, diajak diskusi untuk cara memperbaiki sendiri tidak dibalas, akhirnya repair sendiri",fear,fear,0.5224,0.3238,anger,0.1986,0.5224,0.0804,0.0449,0.1536
+3169,Barang diterima dengan baik. Tapi sayang baterenya uda soak,fear,happy,0.7232,0.5711,sadness,0.0139,0.0618,0.7232,0.049,0.1521
+3177,Paking oke bagus. Mohon perbaikan. Stik bergetar terus tanpa henti. mesin agak sering hang mau ganti game. Mohon diperbaiki gan. Selisih ongkir juga. Trims.,fear,happy,0.3982,0.0715,fear,0.021,0.3267,0.3982,0.1558,0.0983
+3193,"pengalaman buruk belanja di toko official, barang di terima dalam keadaan tidak menyala dan tidak mau bertanggung jawab, replacement saya ajukan sendiri ke servis center, setelah barang pengganti datang, plastik wrap dan segel berbeda dengan yg dikirim seller, ntah repack barang yg bermasalah atau memang beda batch, tapi respon seller ini menurut saya sangat tidak profesional apalagi sekelas official store",fear,fear,0.7437,0.5398,anger,0.2039,0.7437,0.0031,0.0015,0.0478
+3257,"Pengiriman lama, Minta Nota Pembelian tidak di kasi",fear,anger,0.7839,0.6721,sadness,0.7839,0.0992,0.0029,0.0023,0.1118
+3259,"ribet, pelayanan mengecewakan",sadness,sadness,0.8941,0.8251,anger,0.069,0.0062,0.0227,0.0081,0.8941
+3276,"mati sebelah , kecewa pedahal udah kek percaya",sadness,sadness,0.9195,0.8475,fear,0.0054,0.072,0.0017,0.0015,0.9195
+3285,"Seller responsif, barang cukup baik dan sesuai harga. Bisa dilihat antar sambungannya kurang pas, saran saya beli warna gelap agar sela2 sambungan matras tidak tampak. overall saya cukup puas kok. thx seller ??",happy,happy,0.8332,0.7221,fear,0.0058,0.111,0.8332,0.0167,0.0333
+3286,Menggunakan bahan alami. Tidak memicu alergi. Tanpa bahan pengawet. Aman untuk bayi ??.,happy,happy,0.8582,0.8072,sadness,0.0285,0.0434,0.8582,0.0189,0.051
+3301,"kualitas barang bagus, dengan harga yg worth the money...bahan nya halus dan tidak gatal kata istri saya.",happy,happy,0.7161,0.595,sadness,0.0485,0.0634,0.7161,0.0509,0.1211
+3316,faster better cheaper,happy,sadness,0.2398,0.0018,happy,0.1582,0.1678,0.238,0.1962,0.2398
+3330,"Produk Original, harga murah, packing bagus dan pengiriman cepat.",happy,happy,0.9253,0.851,love,0.0001,0.0001,0.9253,0.0744,0.0001
+3335,"Nyaman banget dipakai, Tetap bisa gerak maksimal, Kualitas bahan bagusBkn legging yg tipis. Mantaaap",happy,happy,0.4799,0.0656,love,0.0236,0.0126,0.4799,0.4143,0.0696
+3340,"Suka bahannya, modelnya, harganya pun terjangkau.",happy,love,0.6178,0.2757,happy,0.012,0.0081,0.3421,0.6178,0.02
+3355,pengemasan okepenjual responnya bagusharga bersahabat pengantaran cepat puas belanja di sini,happy,happy,0.8258,0.6872,love,0.0082,0.0123,0.8258,0.1387,0.015
+3356,barang sesuai pesanan.pengirimancepat.pengemasan okey.....makasih...,happy,happy,0.9077,0.8305,love,0.0044,0.0021,0.9077,0.0772,0.0086
+3378,"Semua fitur berfungsi baik. hanya sayangnya ada beberapa bagian tripod yg penyok dan ada bagian kaca ringlight yg retak. mungkin pas pengiriman ya. tapi overall, alat berfungsi dengan baik??",happy,happy,0.6664,0.4777,sadness,0.0375,0.0838,0.6664,0.0236,0.1887
+3388,"Toko Alat Ukur dan Repeater memang oke nih layanannya, responsif dan cepat kirim dengan aman. Produk Drone FPV S89 lumayan untuk santai bermain camera di udara, perlu fine tuning aja untuk posisi stabil, karena bobot ringan, waspada kalo tiupan angin mulai berisik. Drone Tello gw sebelumnya lenyap kebawa angin kencang di perbukitan Sibea-bea bulan lalu. Enjoy playing this cheap drone. Thank you Boss.",happy,happy,0.5324,0.2232,love,0.0234,0.1057,0.5324,0.3093,0.0293
+3393,cepat sekali pengirimannya. sudah di coba produk sesuai deskripsi praktis dibawa kemana2 skrg sudh gk lagi layar hp yg kotor dan brminyak.,happy,love,0.4359,0.2131,happy,0.0192,0.2146,0.2227,0.4359,0.1076
+3398,"Kualitas bagus, pengirman cepat, dan pelayanan cukup baik. Terima kasih",happy,happy,0.9924,0.9849,love,0.0,0.0,0.9924,0.0075,0.0001
+3402,"gimbal yang sangat cocok utk Iphone dan HP flagship yang sudah memiliki stabilisasi bagus. sehingga gimbal ini hanya penambah support supaya lbh stabil. samsung note 10+ berfungsi dengan baik. dengan catatan tdk boleh menggunakan casing. jika mau menggunakan casing, maka bantalan pad nya harus dilepas, bs dilihat pada foto. fungsi zoom berfungsi dengan baik, fungsi mode video ke kamera juga berfungsi dengan baik, ganti kamera depan dg belakang juga berfungsi dengan baik. cuma jika menggunakan HP murah (seperti xiaomi note 9), gambarnya lebih goyang ketimbang pake HP flagship. stabilisasi ketika tongkat tongsis dipanjangkan tidak direkomendasikan kalau digunakan sambil berjalan, hasilnya tidak terlalu stabil. bahkan jika tongsisnya dimajukan 1CM saja hasilnya sudah ga bgt stabil.",happy,fear,0.66,0.4437,sadness,0.0085,0.66,0.0673,0.0478,0.2163
+3406,"Paket sudah sampai dan sesuai dengan pesanan, remote shutter nya berfungsi dengan baik dan tidak ribet kalok mau dipakai, praktis dibawa kemana�??????",happy,love,0.5148,0.1957,happy,0.0082,0.0695,0.3192,0.5148,0.0883
+3414,Senang sekali... karena sekarang untuk produk ini packingnya tidak dilakban lakban lagi. Sudah dimasukkan plastik per 5 pack.,happy,fear,0.7334,0.6018,sadness,0.064,0.7334,0.0263,0.0449,0.1315
+3420,"Brg berfungsi dg baik,walau terkendala diawal cara pengoprasian.tp stlah 1 jam mncba akhirnya bisa.smoga awet.",happy,happy,0.7136,0.6264,anger,0.0872,0.0514,0.7136,0.0807,0.0672
+3440,sedikit seret kalo dipadukan dengan produk original. pake sedikit kekuatan bisa masuk.. overall puas sekali dengan produk. bahan dan finishing bagus. haturnuhun,happy,happy,0.8981,0.8256,love,0.0033,0.013,0.8981,0.0725,0.0131
+3458,"Flash yg simple pengaturannya, harga terjangkau buat pemula oke lah. Sayang saya sudah pro hehehe",happy,happy,0.6415,0.4813,love,0.0375,0.0726,0.6415,0.1602,0.0883
+3468,tripodnya mantap. dipakai sesuai kebutuhan ygbsederhana untuk taro hp dan kamera buat suting dan foto sederhana mumpuni banget. budget fits the function! keren!,happy,happy,0.6345,0.2885,love,0.0055,0.0043,0.6345,0.346,0.0097
+3488,Warnanya lucu ??. Lembut di kulit. Proses pesanan cepat.,happy,happy,0.7061,0.467,love,0.0163,0.0182,0.7061,0.2391,0.0202
+3502,"warnanya cantik,baunya tidak menyengat, harga terjangkau, pengiriman cepat, packing aman..",happy,happy,0.7575,0.5554,love,0.0072,0.0143,0.7575,0.202,0.019
+3511,"Proses pesanan cepat. Packaging aman ??. Packaging rapi. Hasilnya matte. Aplikator mudah dipakai. Thank you,beli lg ah warna lain??",happy,happy,0.981,0.9667,love,0.0006,0.0024,0.981,0.0143,0.0017
+3521,"murah meriah jd lgsg beli 3, ccok nih buat yg bibir nya kering Kya aku, lumayan buat pelembab bibir ga perlu mahal ..",happy,anger,0.363,0.1163,happy,0.363,0.2036,0.2467,0.0599,0.1267
+3528,sedih ga dapet gratisannya padhl yg lainnya pd dapet,sadness,sadness,0.8231,0.7388,fear,0.0534,0.0843,0.0271,0.012,0.8231
+3536,kw kirim brg bekas dan rusak serta tdk menerima komplain kapok bgt ga bkl lnja lg dsni,anger,anger,0.5962,0.2239,fear,0.5962,0.3723,0.0011,0.0015,0.029
+3538,jujur kecewa karena yg di kirim bukam Choco Brown tapi yg di kirim malah Sunny Gold,sadness,sadness,0.9058,0.8263,anger,0.0795,0.0135,0.0005,0.0006,0.9058
+3542,seller tidak bertanggung jawab. ????,anger,anger,0.4219,0.0431,fear,0.4219,0.3789,0.0447,0.0857,0.0688
+3543,"kalo mau kirim baca note nya dong,...masa tiga2 nya dikirim warna sama,..trus fungsinya catatan buat apa",anger,anger,0.782,0.6491,fear,0.782,0.133,0.0072,0.0026,0.0752
+3551,di deskripsi produk 10gr tp real yg diterima 8gr,fear,fear,0.4987,0.244,happy,0.0266,0.4987,0.2547,0.076,0.144
+3568,"pengemasan lambat banget, pengiriman lamaaaaaa!!!",anger,anger,0.7454,0.6068,love,0.7454,0.0339,0.0171,0.1386,0.065
+3583,aromanya bikin pusing dan mual,anger,sadness,0.675,0.5385,anger,0.1364,0.0172,0.0704,0.101,0.675
+3592,kecewaaaaaaa...botol pecah!! ngenes bangeett,sadness,sadness,0.5274,0.2573,anger,0.2701,0.011,0.0065,0.185,0.5274
+3606,"Barang yg dikirim ga ada remote nya, ga lg belanja disini, toko kurang teliti�",anger,fear,0.9099,0.8331,anger,0.0768,0.9099,0.0003,0.0006,0.0125
+3617,Salep nya di bikin dulu jadi lama baru sampe... Beli tgl. 22 eh... Tgl. 28 baru sampe... Untung salep doang... Kalo obat mah keburu mati yg sakit... Mending beli di toko obat dah,anger,anger,0.4052,0.007,fear,0.4052,0.3982,0.0139,0.0125,0.1703
+3619,Respon lama... Tidak koperatif,anger,fear,0.5344,0.2657,sadness,0.1591,0.5344,0.0334,0.0042,0.2688
+3623,Bungkusannya ga kuat Pecah ??,sadness,anger,0.4878,0.1786,sadness,0.4878,0.1683,0.0237,0.0112,0.3091
+3628,Tipis banget dan talinya beneran sekendor itu tapi tali ga masalah si yang penting ketebalannua. Ini sama aja tebelnya kaya masker yg wrna biru/ijo itu. Awalnya baca komen ga percaya soalnya evo lumayan mereknya. Ternyata beneran tipis bngt.,sadness,fear,0.5978,0.3883,sadness,0.1617,0.5978,0.0118,0.0192,0.2094
+3652,Kali ini saya kecewa dengan program promonya yang kurang jelas bagi saya sehingga saya terjebak. Solusi atas keluhan juga mengecewakan.,sadness,sadness,0.9347,0.8986,anger,0.0361,0.0196,0.0039,0.0057,0.9347
+3658,"sngt mengecewakn, berhrap dpt hadiahnya ternyata tdk ada, sblm belanja sy chat ke pusat, ternyata dikirimnya dri kantor cabang. sy tahu nya bhw sy belanja nya di off.store bukan dri cabang, pengirimn dri kntr cabang tdk ada promo hadiah.., jdi yg mau beli produk susu, jk di etalase ada hadiahnya tanykn sejelas2nya dikirim nya drmn,kt sebgai konsumen harus jg kritis, biarlah hnya sy yg kecewa.jgn ikut yg lainnya yg sdh langgann minum susu ini.tetap sehat.",sadness,sadness,0.6073,0.3546,fear,0.1351,0.2527,0.002,0.0029,0.6073
+3691,"warnanya lucu, kecil, dan ringan. tp jd keliatan ga kokoh kayak mudah rusak. barang datangnya kayak ga baru, banyak yg lecet di body embernya. tangkainya mesti di wrapping biar ga gesek ke body ember",fear,fear,0.458,0.0021,sadness,0.0617,0.458,0.0107,0.0136,0.456
+3735,Dapet yang error. nilai ppm kebaca dalam ribuan. kualitasnya jeles banget gak dicek dulu sebelum dikirim. kecewa dan gak akan beli lagi disini.,sadness,sadness,0.7765,0.6544,anger,0.1221,0.0789,0.001,0.0215,0.7765
+3739,"Berat, ngga tajam, buat potong daun aja ngga bisa,",sadness,anger,0.4659,0.2423,fear,0.4659,0.2236,0.0666,0.0256,0.2183
+3743,Pesen yg besar sama yg kecil warna putih. Yg kecil warnanya kusem cenderung warna kuning kaya plastik murah. Beda ga kaya saya pertamakali pesen di sini. Terus tipis banget.,sadness,sadness,0.4449,0.062,fear,0.1621,0.3829,0.0025,0.0076,0.4449
+3769,ada yg baru 1x dipake penyangga plastiknya sudah keluar dari keranjangnya (sobek jaringnya). sedangkan yang lain pun engga sampai 1 minggu sudah keluar penyangganya. kualitasnya tolong di tingkatkan,fear,fear,0.8424,0.7346,sadness,0.0403,0.8424,0.0056,0.0039,0.1078
+3774,ada yg patah gantungannya,sadness,fear,0.5696,0.3428,sadness,0.132,0.5696,0.0541,0.0176,0.2268
+3793,"Kualitas kurang bagus, kertasnya tipis, bukan buku original",fear,sadness,0.8128,0.7181,happy,0.0516,0.0187,0.0947,0.0221,0.8128
+3798,pengirimannya lama banget,anger,love,0.4288,0.2085,anger,0.2203,0.081,0.0737,0.4288,0.1962
+3801,Buku palsu,anger,anger,0.5376,0.2657,sadness,0.5376,0.0533,0.1103,0.0269,0.2719
+3806,"Sampul gue yang dikasih ga bagus, ada bagian peyot. Padahal gue beli buku baru.",anger,sadness,0.4686,0.1787,anger,0.2898,0.1708,0.0501,0.0207,0.4686
+3810,Prosesnya dan sampainya lama. Eh datang2 bukunya penyok.,anger,anger,0.4871,0.2747,fear,0.4871,0.2124,0.112,0.0099,0.1787
+3816,Buku ini belum saya terima ....!,fear,sadness,0.3067,0.0244,anger,0.2823,0.1217,0.1483,0.1409,0.3067
+3823,ada halaman yg hilang,fear,sadness,0.5191,0.1477,fear,0.0749,0.3714,0.026,0.0086,0.5191
+3826,"Tidak ada pengaman sama sekali, bubblewrap juga gaada",anger,sadness,0.5264,0.2988,fear,0.1924,0.2276,0.0348,0.0188,0.5264
+3828,ujung hardcover pada penyok,anger,sadness,0.5396,0.2031,anger,0.3365,0.0662,0.0491,0.0086,0.5396
+3877,cepet banget rusaknya baru sebulan pake gak bisa nyala ._.,sadness,sadness,0.5988,0.3901,anger,0.2088,0.1607,0.0124,0.0193,0.5988
+3883,"harus lebih kompak lagi antara owner & admin, perhatikan stock barang, jangan kecewakan konsumen, Terima kasih",fear,fear,0.4007,0.0626,sadness,0.0568,0.4007,0.1505,0.0538,0.3382
+3885,anti lengketnya ok hanya saja woknya sangat ringan kl masak yg sedikit pancinya bergeser2 hrs dipegang terus dan yg plg buat kecewa lapisan bawah wok langsung terkelupas pdhl wokny hanya bergeser sedikit krn sy sll masak sll sambil megang woknya. smg anti lengketnya jg awet.,sadness,sadness,0.624,0.4132,happy,0.0836,0.0376,0.2108,0.044,0.624
+3899,Bahan tipis sekali dan cepat habis,sadness,sadness,0.4781,0.2571,fear,0.0337,0.221,0.1779,0.0893,0.4781
+3901,"engsel di penutupnya patah, terpaksa coba beli lem buat dibenerin karena ga bisa ketutup, mungkin dr pas pengirimannya, saran aja pada saat ngirim mungkin sebaiknya tutupnya dipisahin sama bodynya.",fear,fear,0.5251,0.1876,sadness,0.1177,0.5251,0.0105,0.0091,0.3375
+3908,"Pelayanan nya kurang baik barang juga salah kirim dari awal udah dibilang 0,3 malah dikirim 1,2",sadness,fear,0.4932,0.1738,anger,0.3194,0.4932,0.0119,0.0034,0.1721
+3914,kurang puas,sadness,sadness,0.9262,0.8978,happy,0.0221,0.0215,0.0284,0.0018,0.9262
+3919,sama dengan spos cuci piring yg lain cuma lebih mahal aja..,fear,fear,0.7428,0.5841,sadness,0.0796,0.7428,0.015,0.0039,0.1587
+3927,"abis pencet beli, eh cek di **** ternyata lebih murah. produk dibawah ekspetasi.",fear,fear,0.457,0.2426,sadness,0.2075,0.457,0.0825,0.0387,0.2144
+3938,miring dan penyok,sadness,sadness,0.2886,0.0021,anger,0.2865,0.1951,0.1939,0.0359,0.2886
+3942,bagian tombol ada kempot parah. pabrikan tidak jaga mutu,fear,anger,0.3804,0.0363,sadness,0.3804,0.2584,0.0102,0.007,0.3441
+3967,"barang tidak sesuai dengan produk, yang dipesan Gm Bear set pisau tapi yg datang terkirim merk Buck-I,",sadness,fear,0.5033,0.0783,sadness,0.0336,0.5033,0.0359,0.0022,0.425
+3973,"pengiriman cepat. barangnya kurang oke, tutupnya ga menutup rapat di satu sisi.",sadness,sadness,0.4692,0.2131,happy,0.0348,0.2115,0.2562,0.0283,0.4692
+3974,"kurang ya jamnya, harusny dijelasin display jam gk selalu hidup harus di idupin dulu.",sadness,fear,0.4926,0.1295,sadness,0.0917,0.4926,0.0303,0.0223,0.3631
+3978,"rice cooker baru beli tp nasi bau dan berair tp tidak bs di ganti barang baru dr toko ini tidak seperti toko2 lain yg kalo barang rusak itungan hari ada garansi toko bs di tukar dgn yg baru bukan diservice seperti yg di sarankan toko. saya sudah bawa ke service center dan hari ini nasinya tetap basah. jujur saya kecewa krn saya memilih toko ini biar kl kenapa2 ngak ribet,ternyata saya salah,saya beli rice cooker mahal menurut saya agar bisa punya rice cooker bagus tp nyatanya seperti ini saya sangat kecewa.",sadness,sadness,0.5594,0.3278,fear,0.2028,0.2316,0.0013,0.0049,0.5594
+3981,Harga di struk yang dimasukkan di kotaknya beda dengan harga yang ditampilkan di tokopedia. Kok bisa harganya lebih mahal ya? Di struk beda jauh harganya,fear,fear,0.5628,0.414,anger,0.1488,0.5628,0.1305,0.0183,0.1396
+3997,"Penggunaan di HP Samsung: Kualitas suara baik. Kualitas mic standar menuju buruk (suara harus keras baru bisa terdengar oleh lawan bicara). Pengguanan di MacBook: Ketika terhubung kualitas suara baik, namun selalu terputus (tidak stabil koneksinya), sehingga tidak bisa digunakan. Buat temen-temen yang perlu connect ke laptop gitu mending cari TWS lain deh. Soalnya koneksinya ke laptop enggak stabil. Sekian.",fear,fear,0.4465,0.0576,sadness,0.053,0.4465,0.0674,0.0441,0.3889
+4000,pesan 2 yang satu setengahnya mati.,sadness,fear,0.7615,0.5894,sadness,0.0393,0.7615,0.0199,0.0071,0.1722
+4040,"barang sangat bagus. no lecet, no rusak. super sekaliii. terimakasih, sukses selalu, jaga kesehatan ??????",happy,love,0.7387,0.537,happy,0.039,0.0048,0.2016,0.7387,0.0159
+4052,"berfungsi dngn baik,, playanan toko ini sangat bagus, saya saran kan belanja ditoko ini,, gak bikin kecewa pelanggan, best of the best lah toko ini,,",love,love,0.4271,0.1436,sadness,0.0377,0.0664,0.1853,0.4271,0.2835
+4058,barang sdh di terima dgn selamat dan barang nya muantaaap sekali.maju dan terus berkembang buat toko nya.,happy,happy,0.7361,0.6083,love,0.0326,0.0647,0.7361,0.1279,0.0387
+4059,"Makasi gan barang dah sampai aman dan langsung dipakai, barangnya bagus, slalu memuaskan terus belanja disini",happy,happy,0.8559,0.7175,love,0.0013,0.0021,0.8559,0.1384,0.0023
+4063,"Recommend banget beli disini, Respon cepet banget ga ada itungan menit, dikasih best price harga ok, mau tanya apapun di respon, sampe di kasih no WA, dan sabar banget tungguin semua sampe Ok, di call sampe 24 menit, jarang2 ketemu yg begini, thanks banget ya... PUAS BANGET DAN RECOMMEND BANGET",love,love,0.8572,0.8013,happy,0.0211,0.0543,0.0559,0.8572,0.0115
+4066,"Highly recomend ????Mantap seller ini pengiriman super kilat cuma 1x24jam sampai,ada yg kurang kirim saya wa cepat dibalas dan langsung dikirim kekurangannya,ramah,respon sangat baik.",happy,love,0.8411,0.7506,fear,0.0178,0.0905,0.0437,0.8411,0.0069
+4068,"Alhamdulillah paket sampai dgn cepat, suaranya jernih juga, ibu saya seneng bisa denger radio rodja lagi. Seller ramah dan responsif. Semoga awet produknya. Semoga berkah untuk seller",happy,happy,0.9127,0.828,love,0.0008,0.0014,0.9127,0.0846,0.0004
+4102,Ukuran sesuai. Bahannya berkualitas. Nyaman dipakai si kecil. Modelnya keren ??.,happy,happy,0.8507,0.7178,love,0.0021,0.0024,0.8507,0.1328,0.012
+4116,"tas nya bagus banget... bahannya juga tebel, pengiriman barang juga cepat",love,happy,0.6513,0.3089,love,0.002,0.0012,0.6513,0.3425,0.0031
+4131,Buat gonta ganti main sehari2 ga usah beli yg ratusan ribu.. mending buat belanja dapur ?? proses & delivery cepet ???? mantab,happy,fear,0.4753,0.2197,love,0.1067,0.4753,0.1341,0.2555,0.0283
+4132,"mantep banget,, bahan adem harga murah ,,langsung dipake anak saya.thanks seller",happy,love,0.7087,0.424,happy,0.0033,0.0018,0.2847,0.7087,0.0017
+4133,"sesuai pesanan, motif garis dan polos, bahan sesuai hrg, mksh",happy,happy,0.6562,0.4394,love,0.0285,0.045,0.6562,0.2169,0.0533
+4136,lumayan sesuai hrg. pengiriman cepat,happy,happy,0.9906,0.9828,love,0.0003,0.0006,0.9906,0.0079,0.0007
+4146,proses cepat.. celana lumayan bagus... makasih selleer,happy,happy,0.9178,0.8387,love,0.0006,0.0013,0.9178,0.0791,0.0013
+4152,dengan harga segitu lumayan bagus suka??,love,happy,0.8587,0.7253,love,0.0012,0.0014,0.8587,0.1334,0.0052
+4160,"pengiriman cepat, produk nyaman buat dipakai dirumah.",happy,happy,0.9796,0.9627,love,0.0007,0.0007,0.9796,0.0169,0.0022
+4181,Bahannya adem. Nyaman dipakai. agak menerawang dan tipis,happy,happy,0.9183,0.873,sadness,0.0047,0.0042,0.9183,0.0274,0.0453
+4182,barangnya bagus sesuai pesanan,happy,happy,0.9914,0.9838,love,0.0001,0.0002,0.9914,0.0076,0.0008
+4186,Bahannya tipis & agak kasar. Pengiriman cepet..,happy,happy,0.5116,0.1539,sadness,0.0532,0.0629,0.5116,0.0146,0.3577
+4200,bagus.. murah,happy,happy,0.9127,0.8331,love,0.0031,0.002,0.9127,0.0796,0.0026
+4201,"warnanya beda dgn gambar, Tidak menerawang. Bahannya adem. Nyaman dipakai.",happy,happy,0.6782,0.4785,sadness,0.0272,0.0603,0.6782,0.0346,0.1997
+4217,Bahannya adem. Jahitan rapi.,happy,happy,0.8852,0.8143,love,0.0067,0.0032,0.8852,0.071,0.0339
+4222,"Suka, jilbabnya bagus+nyaman dipake??????",love,love,0.6003,0.2523,happy,0.0359,0.005,0.3481,0.6003,0.0107
+4225,"barang sesuai , pengiriman cepat , makasih ??",happy,happy,0.9533,0.9071,love,0.0002,0.0001,0.9533,0.0461,0.0003
+4233,Jahitan rapi. Modelnya cantik ??. Nyaman dipakai. Bahannya adem. Tidak menerawang.,love,happy,0.8074,0.6383,love,0.007,0.0036,0.8074,0.1691,0.0129
+4234,suka banget. makasih kak,love,love,0.9943,0.9907,happy,0.0012,0.0002,0.0037,0.9943,0.0006
+4250,Tidak menerawang. Mudah dibentuk. Nyaman dipakai. Jahitan rapi. Bahannya adem. Warnanya cantik ??. Modelnya cantik ??,love,happy,0.6731,0.3654,love,0.0037,0.0039,0.6731,0.3076,0.0117
+4254,Tidak menerawang. Nyaman dipakai. Bahannya adem. Jahitan rapi.,happy,happy,0.9507,0.9274,sadness,0.0058,0.0029,0.9507,0.0173,0.0233
+4270,kopernya penuh lecet-lecet dan terkelupas dimana-mana,sadness,sadness,0.5211,0.2017,anger,0.3194,0.0246,0.0951,0.0398,0.5211
+4275,"Bagian dalam berantakan semua benang nya, seandainya bisa lebih bagus, tambah mahal sedikit pasti banyak yg mau ini, bagus luar nya",fear,sadness,0.4365,0.1944,happy,0.0738,0.1737,0.2421,0.0738,0.4365
+4321,bahannya dicuci luntur mengenai baju yg lain.,sadness,sadness,0.827,0.7637,happy,0.0517,0.0457,0.0633,0.0122,0.827
+4328,ga sesuai permintaan...udh jelas2 dikasi keterangan orderannya dan di chat biar inget eeh...malah barang yg datang warna tdk sesuai dengan jumlah warna yg diinginkan. pengen cepet ngirim aja ini lapaknya. klo ga punya stok jgn di approve.,anger,fear,0.7518,0.5412,anger,0.2107,0.7518,0.0059,0.0048,0.0268
+4337,bolong dikitt...lama lama bisa lebar nih..orderan kali ini yaa agak kecewa,sadness,sadness,0.9136,0.8505,anger,0.0631,0.0163,0.0035,0.0034,0.9136
+4370,"Barang -1, chat no resp",fear,anger,0.7387,0.5535,fear,0.7387,0.1852,0.0504,0.0083,0.0173
+4378,bahan terlalu tipis.. jahitan kurang kuat.. bs cpt sobek..,sadness,sadness,0.9321,0.904,fear,0.0277,0.028,0.0088,0.0034,0.9321
+4379,ini jg sy tdk rekomend krn body sy tinggi jd klu dpke pendek sy gak nyaman & klu berkeringat itu basah banget spt disiram air ini mungkin krn bahanya yg sutra jpg..oy tangannya jg pendek bingit...maaf y,fear,fear,0.337,0.0754,love,0.1796,0.337,0.0044,0.2617,0.2173
+4390,Bahannya beda dari orderan yg warna coklat dan baru di pakai sekali langsung robek,sadness,sadness,0.8588,0.755,fear,0.0135,0.1038,0.0128,0.0112,0.8588
+4401,"Boleh murah tp jangan murahan. Produk masih banyak reject nya. Jahitan berantakan, sol banyak longgar dan tidak rapih. Pengiriman pun di reschedule di pending se suka hati penjual tanpa memberikan alasan sebab yg jelas. Packaging tidak rapih. Anehnya foto tidak bisa di upload",fear,fear,0.4195,0.1437,sadness,0.2366,0.4195,0.0322,0.0359,0.2758
+4414,produknya mudah rusak Dan kalo kena kuku Dan yg tajam2 runcing langsung robek Dan benangnya terurai. mau komplain udah terlanjur dibuka Dan dipakai semua barang nya. Saya merasa dirugikan apalagi Saya biasa beli yg bermerek walaupun Mahal puas. ini Saya coba beli produk ini malah bikin habis uang. Saya harus beli lagi CD SKRG,sadness,fear,0.425,0.0274,anger,0.3976,0.425,0.0118,0.032,0.1336
+4419,dompetnya kecil bahannya tipis.,sadness,sadness,0.8599,0.7852,happy,0.0303,0.0282,0.0747,0.0069,0.8599
+4445,yg direquest sama dikirim warnanya beda,sadness,fear,0.6972,0.4814,sadness,0.0808,0.6972,0.0045,0.0017,0.2158
+4456,bahannya jelek ....pokoknya kecewaaaa aja,anger,sadness,0.6778,0.4375,anger,0.2404,0.0098,0.0062,0.0658,0.6778
+4462,tidak bisa hidup,fear,fear,0.4916,0.0439,sadness,0.0554,0.4916,0.0031,0.0023,0.4477
+4466,setelah dipakai selama beberapa hari suara menjadi tidak jelas apakah produk ini ori? saya liat di sarung seruling itu bukan made in indonesia tetapi di serulingnya itu made in indonesia apa itu yamaha kw?,fear,fear,0.494,0.209,anger,0.285,0.494,0.0452,0.0263,0.1496
+4472,Tipis banget bahan parasutnya. Dan tidak ada keterangan penjelasan tebal atau tipisnya. Mungkin seller perlu perjelas.,fear,anger,0.3617,0.0745,fear,0.3617,0.2872,0.0667,0.0414,0.2431
+4473,"barang lama sampai, tidak sesuai dengan timeline",fear,sadness,0.4502,0.0589,fear,0.0813,0.3913,0.0721,0.0052,0.4502
+4477,"Saya sangat kecewa dengan attitude dan respon penjual. Di awal confirm standbook warna putih tetapi saat kedatangan warna hitam. Saat di tanyakan slow response, sangat berbeda sekali saat sebelum pembelian yaitu bisa fast response. Dan tidak ada bahasa maaf sama sekali. Hati hati beli di toko ini, sakit hati dengan attitude dan tidak beretika. SAMA SEKALI GA REKOMENDASI !",sadness,fear,0.5413,0.1401,sadness,0.0347,0.5413,0.0019,0.0208,0.4012
+4491,Memang sih murah barangnya... Tp boleh lah ya komplain.... Btw ini sy yg ga bisa make nya apa barangnya yg rusak ya?? Udh pake splitter jg ga fungsi ??????,fear,fear,0.4212,0.1082,sadness,0.2308,0.4212,0.0076,0.0273,0.3131
+4504,suaranya tetep ae kecil ??,fear,sadness,0.3638,0.0038,fear,0.0642,0.36,0.1691,0.0428,0.3638
+4505,Lama pengirimannya.,fear,fear,0.2982,0.0577,sadness,0.2151,0.2982,0.1961,0.05,0.2405
+4521,barang sudah sampai??,happy,happy,0.7149,0.537,sadness,0.0531,0.0312,0.7149,0.0229,0.1779
+4523,"barangnya sampai dgn selamat. bonus 2 pic. pengirimannya aman. capo plastik motif kayu, bantalannya karet. semoga awet",happy,happy,0.9234,0.885,love,0.0102,0.0147,0.9234,0.0384,0.0133
+4527,"respon cepat, kiriman cepat, barang sesuai, recommended seller",love,love,0.9423,0.8867,happy,0.0001,0.0019,0.0556,0.9423,0.0001
+4543,Sesuai deskripsi. Packing Positive.,happy,happy,0.8329,0.7,love,0.0123,0.0144,0.8329,0.1329,0.0075
+4588,seller responsif dan membimbing step by step sampai bisa,happy,happy,0.7143,0.5841,love,0.0192,0.0955,0.7143,0.1302,0.0407
+4589,Gameny aman buat online offline. Anak saya suka banget mainnya. trims seller,love,love,0.9788,0.9636,happy,0.0031,0.0013,0.0152,0.9788,0.0015
+4597,"bagus, angin nya terasa kuat tapi belum kebiasa ama getarannya doang yang agak kuat",happy,happy,0.6033,0.3319,sadness,0.0438,0.0573,0.6033,0.0242,0.2714
+4606,"Gueeeercep pol! nanya2 di jam 9, jam 10 transaksi, jam 12 barang udah sampe dari tangerang ke sudirman. packing terbukti aman karena saat pengiriman terjadi hujan (instant courier), pas unboxing isi paket tetap kering! sukses terus gan! recsel!",happy,happy,0.5053,0.3352,love,0.078,0.0922,0.5053,0.1701,0.1545
+4637,"Puas lah, fast response. Cuman masih sering close sendiri, saking sibuk, belum sempat dicek. Recommended seller! gaming terbaik. Game nya seru!",love,love,0.8204,0.722,happy,0.0073,0.0582,0.0985,0.8204,0.0156
+4641,"respon cepat pengiriman cepat, sampai dengan baik dan bisa dimainkan",happy,happy,0.9204,0.8447,love,0.0004,0.0023,0.9204,0.0757,0.0012
+4665,IMEI terdaftar di Kemenperin Barangnya original ?? Penjualnya ramahbanget Barangnya mulus Proses pesanan cepat Berfungsi dengan baik Packaging rapi Ada garansi iBox,happy,happy,0.9751,0.9551,love,0.0002,0.0023,0.9751,0.0199,0.0025
+4672,Kemasan disegel. Spesifikasi sesuai . Warna sesuai pesanan.,happy,happy,0.6946,0.5728,sadness,0.0288,0.1027,0.6946,0.052,0.1218
+4676,"Recommended seller. fast respons, kualitas barang cukup, sesu�i harga. terimakasih",happy,love,0.6098,0.2255,happy,0.0009,0.0042,0.3843,0.6098,0.0008
+4691,Baru coba satu... Sip... Mantul.. Mudah mudahan yg satunya jg berfungsi sesuai deskripsi. Thanks Gan...,happy,happy,0.5685,0.2393,love,0.0133,0.0716,0.5685,0.3293,0.0172
+4693,barang sampai dan sesuai harapan.,happy,happy,0.9186,0.8757,sadness,0.0153,0.0083,0.9186,0.0149,0.0429
+4697,Original Amazon ?? Proses pesanan cepat Packaging aman ?? Packaging rapi Respon penjualnya top Gampang dibawa-bawa Enak buat baca,happy,happy,0.9669,0.9346,love,0.0002,0.0003,0.9669,0.0323,0.0003
+4724,Suara yang dihasilkan oke dan jelas. Tidak terdpat maslah. Mkasih,happy,happy,0.3504,0.103,fear,0.1958,0.2474,0.3504,0.067,0.1393
+4731,Ada garansi resmi. Kelengkapan sesuai. Kemasan disegel. Spesifikasi sesuai .,happy,happy,0.6783,0.5701,fear,0.0385,0.1082,0.6783,0.0878,0.0872
+4750,Barangnya original ??. Desainnya modern ??.,happy,happy,0.4858,0.0139,love,0.0121,0.0122,0.4858,0.4719,0.018
+4759,layanan pengiriman kurang memuaskan..kardus dlm keadaan penyok. untung bagian dalam tidak pecah..secara saya order product cair.,sadness,sadness,0.6409,0.4238,fear,0.0911,0.2171,0.0385,0.0124,0.6409
+4762,"ampuuuunnn dibngkus pake plastik bening.. jdi malu krn diperumahan ada yg jual tp mlh beli online, soalnya paket dtng ditaruh di kursi pos satpam (khusus buat semua paket seperumahan)mikir2 klo mau beli disini lgi",fear,fear,0.6801,0.4523,anger,0.2278,0.6801,0.007,0.0311,0.054
+4766,"Klaim produknya tdk mengkerut, trnyata baru bbrp hari dipake. Korsetnya mengkerut bikin ga nyaman. Sadd",sadness,sadness,0.5034,0.2935,anger,0.2099,0.1972,0.0788,0.0107,0.5034
+4778,PRODUK DIKIRIM TIDAK LENGKAP !!!,anger,anger,0.776,0.5818,fear,0.776,0.1942,0.0057,0.001,0.0231
+4811,sangat mengecewakan... mengira dapat bonus ternyata zonk gara2 penawaran paksa ektra shipping.... hati2 guys sama jebakan free ongkir ini yg ternyata menghilangkan menghapu bonus...,fear,sadness,0.6568,0.4689,fear,0.1006,0.1879,0.0268,0.0278,0.6568
+4824,"pihak toko lama dalam mengirim barang,warna barang tidak sesuai",sadness,fear,0.4787,0.2015,anger,0.2771,0.4787,0.011,0.0011,0.232
+4849,ganti mengunakan sirclo packing susu hancur semuapayah 4 kotak rusak semua .,sadness,anger,0.8474,0.7693,sadness,0.8474,0.0525,0.0156,0.0063,0.0781
+4861,"Judul & deskripsi misleading, bikin org salah paham & udah keburu yg nyampe nggak sesuai pesanan. Ini blm pasti dpt right light ya, hati2 kl beli",fear,fear,0.6765,0.5794,happy,0.0886,0.6765,0.0971,0.0644,0.0734
+4868,"Barang di terima banyak yg bocor keluar dan banyak yg kosong,barang tidak sesuai deskripsi",sadness,fear,0.9087,0.8526,sadness,0.0194,0.9087,0.0124,0.0033,0.0562
+4874,"Aduk Ka.kenapa ya makin ke sini pengiriman barang nya makin jelek..barang banyak yg keriput, kusut, rusak.. tolong dong ke depannya di perbaiki",anger,anger,0.8604,0.7583,fear,0.8604,0.1021,0.006,0.0057,0.0258
+4894,"Produk yang saya terima kondisi motor sabliziernya kurang baik, al hasil video bukannya jadi mulus malah unstableized",sadness,sadness,0.5864,0.3786,fear,0.0361,0.2078,0.1564,0.0133,0.5864
+4897,"kabel jack nya sangat tidak bagus. saya colok ke mic nya tidak terbaca, saya coba colok ke speaker harus di teken biar nyala suara. untuk mic nya bagus tapi saya harus pake jack yang lain.",sadness,fear,0.5272,0.1728,sadness,0.0475,0.5272,0.0629,0.008,0.3544
+4902,"Udah bbrp kali beli disini (di app ijo & oren), puas dgn barangnya. Hanya saja di pembelian terakhir ini, kecewa sih. Saya beli Oyster Cement, dengan asumsi warnanya abu muda seperti Dove Grey Cement, hanya saja lebih mulus teksturnya (sprti di katalog). Sudah saya cari referensi foto2 ulasan juga blm menemukan foto realnya. Jadi saya order saja. Ternyata pas datang, hasilnya jauh lebih kuning dari bayangan. Lalu saya bandingkan dengan Dove Grey Cement saya dari pembelian sebelumnya, tnyata beda banget (photo attached). Mgkn lain kali Seller kalo foto produknya, disetting dulu lighting/white balancenya supaya akurat & netral warnanya antar produk. Seller jg kurang komunikatif, sblmnya pernah minta foto produknya yg lebih jelas / zoom in, tidak diberikan. Bagi customer selanjutnya, pls note Oyster Cement sprti ini ya. Plus point: packing rapi & pengiriman cepat",sadness,fear,0.6301,0.3983,sadness,0.0183,0.6301,0.0461,0.0737,0.2318
+4909,pengiriman cepat...tp kurang teliti saat dikirim...Macro Lensnya tidak ada..saya cuma dapet fish eye sama wide angle... :( padahal macro lens yg saya mau..Mohon dicek dulu seblm dikirim..agak kecewa..,sadness,sadness,0.8034,0.6232,fear,0.0151,0.1802,0.001,0.0003,0.8034
+4927,Gampang lepas dan kurang nge-grip di new Fujifilm X-T3 saya,sadness,fear,0.6915,0.4555,sadness,0.037,0.6915,0.0229,0.0126,0.236
+4940,"Respon seller bagus tapi produknya tidak, suaranya kecil masih kalah dengan mic hp internal. Harga sangat tidak sesuai dengan kualitas",fear,happy,0.5933,0.4213,fear,0.0173,0.1721,0.5933,0.0609,0.1564
+4949,kualitasnya mengecewakan..blm dipake sudah rusak bola joinnya..,sadness,sadness,0.9708,0.9585,anger,0.0123,0.0068,0.0072,0.0028,0.9708
+4954,barang yg sampai tidak sesuai pesanan,sadness,sadness,0.5865,0.3597,fear,0.0999,0.2268,0.0852,0.0016,0.5865
+4968,Kardusnya penyot packingnya kurang aman terus katanya dpat gratis 10pc masker padahl Gak ada!,anger,anger,0.3835,0.0424,fear,0.3835,0.3412,0.0292,0.0068,0.2393
+4971,"Kualitas produk bgs sebenarnya, tapi sayangnya isi pensil alisnya patah2, ajukan komplain n seller mau tukarkan, tapi kan repot pembeli hrs krm balik lagi barangnya yg ga seberapa. Kalo dituker n dtg brg rusak lg kan apes, bikin kerjaan namanya. Saran aja, klo bs gnti lsg ke pembeli tanpa hrs retur2 krn nama brand ini lumayan baik n marketnya bsr. Kalo ga bs gnti stdknya kompensasi potongan hrga. Klo pembeli hrs krm balik lagi pensil alis rusak yg hrganya 10rban lebih, keknya mending ikhlaskan aja kebetulan dpet brg cacat.",fear,anger,0.4937,0.1113,fear,0.4937,0.3824,0.0233,0.0127,0.088
+4977,Ada 1 shade yg salah kirim,sadness,fear,0.4408,0.0538,anger,0.387,0.4408,0.0083,0.0055,0.1585
+4981,"barang yg dikirim tdk sesuai, harusnya cat kuku, yg datangnya eyesedo",sadness,sadness,0.4033,0.0576,anger,0.3457,0.245,0.0052,0.0008,0.4033
+4982,"kecewa banget pengiriman hanya dibungkus buble wrap doang sehinga ptodak ada yg pecah , dan ada prodak yg bocor tetap dikirim ketika dikomplain disuruh kirim balik bayar ongkosnya rp 10 ribu tapi dikembalikan hanya rp 6 ribu sj , quality kontrolnya jelek , pengemasan nya seadanya sj",fear,anger,0.6741,0.4366,sadness,0.6741,0.0853,0.0021,0.0011,0.2374
+4995,warna tdk sesuai dg yg diinginkan,sadness,fear,0.4566,0.0494,sadness,0.0587,0.4566,0.056,0.0215,0.4072
+4998,sudah sampai tapi tutupnya pecah ????,sadness,sadness,0.6631,0.5411,happy,0.0419,0.1202,0.122,0.0528,0.6631
+5017,"barangnya bagus, cuman agak berdebu aja.",happy,happy,0.9241,0.8969,fear,0.0088,0.0272,0.9241,0.0152,0.0247
+5018,"Barang sesuai harapan, muat banyak barang sehingga membuat meja rias lebih rapi",happy,happy,0.8019,0.7146,sadness,0.0292,0.0674,0.8019,0.0141,0.0874
+5021,barangny persis di gambar sesuai dg pesanan,happy,happy,0.4532,0.0879,fear,0.0417,0.3653,0.4532,0.0409,0.0989
+5035,Nyaman di kulit. Packaging simpel. Proses pesanan cepat. Packaging aman ??. Packaging rapi.,happy,happy,0.972,0.9461,love,0.0007,0.0009,0.972,0.0259,0.0005
+5036,Proses pesanan cepat Packaging aman ??,happy,happy,0.9875,0.9765,love,0.0003,0.0008,0.9875,0.011,0.0004
+5051,mantep pake segel.. asli..,happy,happy,0.4023,0.136,love,0.1017,0.0822,0.4023,0.2663,0.1474
+5072,Barang diterima dengan baik. Terimakasihh ya... semoga bermanfaat.,happy,happy,0.9564,0.9204,love,0.0011,0.0047,0.9564,0.036,0.0018
+5075,puas ini mao pesen lagi ya kak,happy,love,0.362,0.1334,sadness,0.1329,0.113,0.1634,0.362,0.2287
+5077,"Pelayanan cepat, barang sesuai dan service bagus",happy,happy,0.9833,0.9678,love,0.0005,0.0002,0.9833,0.0155,0.0004
+5087,"barang sudah sampai dengan cepat, sesuai dengan deskripsi produk berfungsi dengan baik, packingnya rapih dan dibungkus dengan tebal recommended banget",love,love,0.756,0.5155,happy,0.0001,0.0026,0.2405,0.756,0.0007
+5091,Puasss banget packing aman. barang diterima dengan selamat. thank you,happy,happy,0.7914,0.5873,love,0.0026,0.0007,0.7914,0.2041,0.0011
+5138,Slalu beli di official shop.. ga pernah kecewa.. makasi seller,happy,sadness,0.7793,0.6957,love,0.0723,0.0397,0.0252,0.0835,0.7793
+5143,"Produk sesuai deskripsi.Packing rapi dan aman dengan dus dan bubble wrap. Pengiriman cepat. Pagi pesan, sore sampai.",happy,happy,0.9399,0.8822,love,0.0006,0.0013,0.9399,0.0577,0.0005
+5176,payungnya bagus... tapi warnanya seharusnya yg ungu tapi yg dtg pink.. btw terima kasih buat hadiah pembelian pertamanya.. Kualitas Product Bagus. Recomended. Material bagus.,happy,happy,0.5355,0.1876,love,0.0093,0.0391,0.5355,0.3479,0.0681
+5180,"Barang dateng dengan kondisi baik, pengiriman sesuai estimasi, dan seller fast respon. Terima kasih ????",happy,happy,0.9346,0.877,love,0.0005,0.0063,0.9346,0.0576,0.0009
+5182,"alhamdulillah, produk ini sangat membantu. yang biasanya membersihkan wc pakai sikat, berisik, kerak tertinggal pada sikat, kelihatan kotor. sekarang tergantikan dengan cooger sikat toilet ini. bahan karetnya membantu saya membersihkan wc disegala waktu, tidak lagi membangunkan anak saya yang masih bayi karena berisik bunyi sikat saat membersihkan toilet / ember mandi. bahkan bisa membersihkan disela-sela bagian dalam dudukan wc (yang tidak bisa dijangkau sikat toilet konvensional). sedikit tips untuk menempelkan ke dinding keramik kamar mandi. setelah dibersihkan dengan lap kering/tisu kering, bisa ditambahkan hair dryer/korek api dibagian yang akan ditempel perekatnya. cara menempelkannya seperti memasang pelindung kaca layar hp. dikeluarkan bagian udara didalamnya dengan cara menempelkan bagian atas/bagian bawah (tergantung mana duluan). gosok2 pakai jari/kuku udara didalamnya sampai tidak ada udara didalam perekatnya.. cooger emang sesuai sama slogannya. rekomended jelas.",happy,fear,0.6845,0.5489,sadness,0.0377,0.6845,0.0598,0.0824,0.1356
+5202,"bahannya bagus , jahitan rapi , tebal tdk menerawang, udah 3x beli di toko ini dan hasilnya memuaskan ,respon penjual cepat dan kiriman jg cepat",happy,happy,0.9158,0.8418,love,0.0011,0.004,0.9158,0.074,0.0051
+5208,"Alhamdulillah barang diterima dlm keadaan baik, cuma lecet dikit tpi gak ngaruh, dianter pakai mobil juga, Rekomended. warna sesuai. HArga terjangkau.",happy,happy,0.8501,0.7854,love,0.0044,0.0546,0.8501,0.0647,0.0262
+5217,Harganya ok banget dengan keiritan solution tineco ini. Lantai jd keset bersih dan wanginya ga lebay. Mantap,happy,love,0.9179,0.854,happy,0.0058,0.0049,0.0639,0.9179,0.0075
+5221,"Proses cepat, paket dikemas dengan baik dan sampai dengan aman. Desain dan warna cantik dan minimalis, tidak boros tempat dan cocok untuk di kamar tidur.",happy,happy,0.7019,0.4769,love,0.0046,0.0361,0.7019,0.225,0.0324
+5222,"Keren, Sampai Langsung Pasang, jepitannya kelebihan satu, Lemari Gampang dirakit, Warna sesuai, Kualitas Ok, Kokoh. mantap mantap",happy,happy,0.6215,0.2498,love,0.0008,0.0016,0.6215,0.3716,0.0045
+5241,"Harga bersaing, barang sesuai pesanan. Saya nambah extra packing kardus dan bubble wrap supaya barang aman dan benar sampai dengan selamat alhamdulillaah.. Saya sengaja beli dengan tujuan untuk mungut sampah puntung rokok dan saya tanyakan ke Seller apakah bisa, kemudian Seller menjawab bisa. Setelah sampai saya tes dan berhasil bisa untuk mungut sampah puntung rokok. Memakainya mudah, hanya saja lumayan juga ya ternyata beratnya kalo sudah lama megangnya pegel juga hehe.. Anyways, terima kasih ya Seller :)",love,happy,0.9605,0.9413,love,0.0084,0.0093,0.9605,0.0192,0.0027

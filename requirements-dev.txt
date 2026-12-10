@@ -1,0 +1,15 @@
+# Everything needed to re-run the data preparation, experiments, figures and tests.
+#   pip install -r requirements-dev.txt
+-r requirements.txt
+
+datasketch>=1.5        # MinHash near-duplicate removal (src/data_loader.py)
+matplotlib>=3.7        # report figures
+lightgbm>=4.0          # E3 gradient-boosting condition and the legacy model
+gensim>=4.3            # FastText aspect experiment (evaluated, then rejected - see src/aspects.py)
+pytest>=7.4
+
+# Transformer experiments (src/train_transformer.py). CPU wheels are enough:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
+huggingface_hub>=0.23

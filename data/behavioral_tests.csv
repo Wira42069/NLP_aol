@@ -1,0 +1,45 @@
+capability,test_type,text_a,text_b,expectation,author_note
+emotion vocabulary,MFT,"Kesal banget, barang tidak dikirim-kirim dan seller tidak bisa dihubungi.",,anger,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Penipu! Barang yang datang beda jauh dengan foto, minta refund tidak dilayani.",,anger,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Pelayanan buruk, admin jutek dan marah-marah waktu ditanya.",,anger,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Takut barangnya palsu, soalnya harganya jauh lebih murah dari toko resmi.",,fear,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Khawatir paketnya hilang, sudah seminggu status pengiriman tidak berubah.",,fear,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Agak was-was mau pakai, baunya menyengat seperti bahan kimia.",,fear,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Sedih, barang yang ditunggu-tunggu ternyata rusak padahal buat kado ulang tahun.",,sadness,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Kecewa, ukurannya kekecilan dan warnanya pudar setelah dicuci sekali.",,sadness,drafted with AI assistant - team to review
+emotion vocabulary,MFT,Sayang sekali kualitasnya tidak sesuai harapan.,,sadness,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Barang sesuai deskripsi, pengiriman cepat, terima kasih seller.",,happy,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Mantap, berfungsi dengan baik dan packing aman.",,happy,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Puas belanja di sini, respon penjual cepat.",,happy,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Suka banget! Bahannya lembut, modelnya cantik, pasti beli lagi.",,love,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Cinta sama produk ini, wanginya enak dan tahan lama.",,love,drafted with AI assistant - team to review
+emotion vocabulary,MFT,"Anakku senang sekali dengan mainannya, lucu banget, love it!",,love,drafted with AI assistant - team to review
+negation,DIR,Barangnya bagus.,Barangnya tidak bagus.,positive_to_negative,drafted with AI assistant - team to review
+negation,DIR,Kualitasnya sesuai dengan harga.,Kualitasnya tidak sesuai dengan harga.,positive_to_negative,drafted with AI assistant - team to review
+negation,DIR,Seller ramah dan responsif.,Seller tidak ramah dan tidak responsif.,positive_to_negative,drafted with AI assistant - team to review
+negation,DIR,Pengiriman cepat.,Pengiriman tidak cepat.,positive_to_negative,drafted with AI assistant - team to review
+negation,DIR,Saya puas dengan produk ini.,Saya tidak puas dengan produk ini.,positive_to_negative,drafted with AI assistant - team to review
+negated negative,MFT,"Tidak mengecewakan, sesuai ekspektasi.",,positive,drafted with AI assistant - team to review
+negated negative,MFT,"Barangnya tidak rusak sama sekali, aman sampai tujuan.",,positive,drafted with AI assistant - team to review
+negated negative,MFT,"Awalnya ragu, ternyata kualitasnya tidak jelek, malah bagus.",,positive,drafted with AI assistant - team to review
+negated negative,MFT,Tidak menyesal beli di sini.,,positive,drafted with AI assistant - team to review
+slang / abbreviation,INV,"Barang bagus banget, pengiriman cepat, terima kasih.","Brg bgs bgt, pengiriman cpt, makasih.",same_emotion,drafted with AI assistant - team to review
+slang / abbreviation,INV,"Tidak sesuai pesanan, kecewa sekali.","Gak sesuai pesanan, kcewa bgt.",same_emotion,drafted with AI assistant - team to review
+slang / abbreviation,INV,"Sudah sampai, sesuai dengan deskripsi.","Udh sampe, sesuai sm deskripsi.",same_emotion,drafted with AI assistant - team to review
+slang / abbreviation,INV,"Mantap sekali, recommended seller.","Mantul, rekomen seller.",same_emotion,drafted with AI assistant - team to review
+slang / abbreviation,INV,"Barang belum sampai juga, padahal sudah dua minggu.","Brg blm nyampe jg, pdhl udh 2 minggu.",same_emotion,drafted with AI assistant - team to review
+typos,INV,Kualitasnya sangat bagus dan awet.,Kualitasnya sanggat baguss dan awett.,same_emotion,drafted with AI assistant - team to review
+typos,INV,"Pengiriman lama sekali, kecewa.","Pengirimn lma skali, kecewaa.",same_emotion,drafted with AI assistant - team to review
+typos,INV,Penjual tidak bertanggung jawab.,Penjul tdak bertangung jawab.,same_emotion,drafted with AI assistant - team to review
+contrast / mixed,MFT,"Pengiriman cepat, tapi barangnya rusak.",,negative,drafted with AI assistant - team to review
+contrast / mixed,MFT,"Harganya agak mahal, tapi kualitasnya sepadan dan sangat memuaskan.",,positive,drafted with AI assistant - team to review
+contrast / mixed,MFT,"Barang bagus sih, tapi seller sombong dan tidak membalas chat.",,negative,drafted with AI assistant - team to review
+intensifier,INV,Barangnya bagus.,Barangnya bagus banget!!!,same_polarity,drafted with AI assistant - team to review
+intensifier,INV,Kecewa dengan pelayanannya.,Sangat sangat kecewa dengan pelayanannya.,same_polarity,drafted with AI assistant - team to review
+code-switching,MFT,"Good quality, fast response, recommended banget!",,positive,drafted with AI assistant - team to review
+code-switching,MFT,"Very disappointed, barangnya broken pas sampai.",,negative,drafted with AI assistant - team to review
+code-switching,MFT,"Packing rapi, overall nice, thank you seller.",,positive,drafted with AI assistant - team to review
+sarcasm,MFT,"Hebat sekali, pesan warna merah yang datang biru. Terima kasih banyak ya.",,negative,drafted with AI assistant - team to review
+sarcasm,MFT,"Mantap, baru dipakai sehari langsung rusak.",,negative,drafted with AI assistant - team to review
+sarcasm,MFT,"Pengiriman super cepat, cuma tiga minggu.",,negative,drafted with AI assistant - team to review
+lost emoji (??),INV,"Bagus banget, suka!","Bagus banget, suka!??",same_emotion,drafted with AI assistant - team to review

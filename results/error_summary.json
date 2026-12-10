@@ -1,0 +1,36 @@
+{
+  "test_reviews": 525,
+  "test_errors": 178,
+  "errors_within_same_polarity": 159,
+  "share_errors_within_same_polarity": 0.8933,
+  "polarity_accuracy": 0.9638,
+  "top_confusions": [
+    {
+      "true": "sadness",
+      "pred": "fear",
+      "errors": 30
+    },
+    {
+      "true": "happy",
+      "pred": "love",
+      "errors": 24
+    },
+    {
+      "true": "fear",
+      "pred": "sadness",
+      "errors": 23
+    },
+    {
+      "true": "love",
+      "pred": "happy",
+      "errors": 21
+    },
+    {
+      "true": "fear",
+      "pred": "anger",
+      "errors": 19
+    }
+  ],
+  "oof_confident_disagreements_(conf>=0.75)": 314,
+  "behavioural_pass_rate_overall": 0.6591
+}

@@ -1,15 +1,24 @@
-"""CPU-optimized training pipeline using Subword Feature Union, Calibrated LightGBM, and FastText Aspect Embeddings.
+"""LEGACY: the previously deployed system (word+char TF-IDF + one-vs-rest calibrated LightGBM).
 
     python src/train_baseline.py
 
+Kept so the old model can be reproduced and compared with the new one in ``src/train_final.py``
+("Previous system" row). The deployed model is now chosen by ``src/experiments.py`` and trained by
+``src/train_final.py``; aspect tagging moved to ``src/aspects.py``.
+
+Changes made during the December 2026 code review (see docs/ai_usage_log.md, row 4):
+* the 5-fold CV score used a multi-label 0.5 threshold and exact-match accuracy while the test score used
+  argmax, so CV (0.495) and test (0.598) were not comparable - CV now uses argmax like the test set;
+* it no longer overwrites results/model_comparison.csv (that table now holds all finalists);
+* the FastText aspect model (800 MB because of gensim's default 2M hashing buckets) is no longer
+  trained here - see src/aspects.py for the replacement and the evidence for it.
+
 Outputs
 -------
-models/baseline.joblib                 Fitted FeatureUnion + Calibrated LightGBM Pipeline
-models/mlb.joblib                      Fitted MultiLabelBinarizer
-models/fasttext_aspects.model          Trained Gensim FastText model for aspect similarity
-models/baseline_meta.json              Pipeline metadata, classes, aspect seeds, and metrics
-results/predictions_baseline_test.csv  Calibrated probabilities across clean and noisy test sets
-results/model_comparison.csv           Summary metrics table
+models/baseline.joblib                       fitted FeatureUnion + calibrated OVR LightGBM pipeline
+models/mlb.joblib                            fitted MultiLabelBinarizer
+models/baseline_meta.json                    metadata and metrics
+results/predictions_legacy_lightgbm_test.csv probabilities on the clean and noisy test sets
 """
 from __future__ import annotations
 
@@ -21,7 +30,6 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from gensim.models import FastText
 from lightgbm import LGBMClassifier
 from sklearn.calibration import CalibratedClassifierCV
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -34,7 +42,6 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from data_loader import EMOTIONS, PROC_DIR, RESULTS_DIR, SEED, load_dataset_and_split  # noqa: E402
-from evaluate import update_model_comparison  # noqa: E402
 
 MODELS_DIR = ROOT / "models"
 
@@ -99,19 +106,6 @@ def build_calibrated_pipeline() -> Pipeline:
     ])
 
 
-def train_fasttext_aspects(sentences: list[list[str]]) -> FastText:
-    """Trains a subword-aware FastText embedding model for semantic aspect matching."""
-    return FastText(
-        sentences=sentences,
-        vector_size=100,
-        window=5,
-        min_count=2,
-        workers=4,
-        epochs=10,
-        seed=SEED
-    )
-
-
 def main() -> int:
     t0 = time.time()
     MODELS_DIR.mkdir(exist_ok=True)
@@ -141,10 +135,11 @@ def main() -> int:
         fold_pipe.fit(train_fold["text"], y_tr)
 
         val_probs = fold_pipe.predict_proba(val_fold["text"])
-        val_preds = (val_probs >= 0.5).astype(int)
+        # single-label task: take the arg-max, exactly as on the test set below
+        val_preds = [EMOTIONS[i] for i in val_probs.argmax(axis=1)]
 
-        f1 = f1_score(y_va, val_preds, average="macro", zero_division=0)
-        acc = accuracy_score(y_va, val_preds)
+        f1 = f1_score(val_fold["emotion"], val_preds, average="macro", zero_division=0)
+        acc = accuracy_score(val_fold["emotion"], val_preds)
         cv_f1s.append(f1)
         cv_accs.append(acc)
 
@@ -159,12 +154,6 @@ def main() -> int:
 
     pipeline = build_calibrated_pipeline()
     pipeline.fit(train_val["text"], train_val_labels)
-
-    # 4. Train FastText Aspect Embeddings on full Train + Val corpus
-    print("Training FastText Aspect Embeddings...")
-    tokenized_corpus = [text.lower().split() for text in train_val["text"]]
-    ft_model = train_fasttext_aspects(tokenized_corpus)
-    ft_model.save(str(MODELS_DIR / "fasttext_aspects.model"))
 
     # 5. Evaluate on Clean vs. Noisy (Synthetic Typos) Test Sets
     print("Evaluating on Clean vs. Noisy Test Sets...")
@@ -195,7 +184,7 @@ def main() -> int:
     for idx, emotion in enumerate(EMOTIONS):
         out[f"prob_{emotion}"] = np.round(test_clean_probs[:, idx], 4)
 
-    out.to_csv(RESULTS_DIR / "predictions_baseline_test.csv", index=False)
+    out.to_csv(RESULTS_DIR / "predictions_legacy_lightgbm_test.csv", index=False)
 
     # 6. Save Model Artifacts & Metadata
     joblib.dump(pipeline, MODELS_DIR / "baseline.joblib")
@@ -213,8 +202,6 @@ def main() -> int:
     }
     (MODELS_DIR / "baseline_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
-    table = update_model_comparison()
-    print("\n" + table.to_string(index=False))
     print(f"\nPipeline training complete in {time.time() - t0:.1f}s.")
     return 0
 

@@ -1,0 +1,34 @@
+id_a,id_b,split_a,split_b,crosses_split,jaccard,same_label,label_a,label_b,text_a,text_b,tokens_a
+126,2300,train+val,train+val,False,1.0,True,love,love,Recommended Seller??????,Recommended seller ????????????,2
+127,1482,train+val,test,True,1.0,True,love,love,TOP BGT,Top Bgt ????????????????????????????????????????????,2
+208,209,train+val,train+val,False,1.0,True,happy,happy,Kartu nya lengkap. Harga Kompetitif. Seru bgt game nya!.,Kartu nya lengkap Seru bgt game nya! Harga Kompetitif,8
+212,1082,train+val,train+val,False,0.875,False,happy,love,barang sesuai deskripsi. pengiriman cepat. recommended seller.,"Barang bagus sesuai deskripsi, pengiriman cepat...recommended seller.",7
+258,876,train+val,train+val,False,1.0,False,sadness,anger,KECEWA,kecewa !!!,1
+341,2157,train+val,train+val,False,1.0,True,love,love,bagus banget,Bagus banget ??,2
+623,811,train+val,train+val,False,1.0,True,sadness,sadness,Mengecewakan????????????????,Mengecewakan,1
+623,4955,train+val,train+val,False,1.0,False,sadness,anger,Mengecewakan????????????????,mengecewakan!!!,1
+701,2280,train+val,train+val,False,1.0,True,love,love,"fast respon, recommended Seller",Fast respon Recommended seller,4
+769,3506,train+val,train+val,False,1.0,True,happy,happy,Sesuai pesanan,Sesuai pesanan.,2
+797,1930,train+val,train+val,False,1.0,True,happy,happy,Produk original ??.,Produk original ??,2
+811,4955,train+val,train+val,False,1.0,False,sadness,anger,Mengecewakan,mengecewakan!!!,1
+882,908,train+val,train+val,False,1.0,True,love,love,mantap,mantap??????????,1
+882,1747,train+val,train+val,False,1.0,False,love,happy,mantap,mantap...!!!,1
+882,1872,train+val,train+val,False,1.0,True,love,love,mantap,mantap??,1
+908,1747,train+val,train+val,False,1.0,False,love,happy,mantap??????????,mantap...!!!,1
+908,1872,train+val,train+val,False,1.0,True,love,love,mantap??????????,mantap??,1
+955,4454,train+val,train+val,False,1.0,True,fear,fear,Barang Tidak sesuai deskripsi..!!!,barang tidak sesuai deskripsi,4
+971,1926,train+val,train+val,False,1.0,True,happy,happy,bagus sesuai deskripsi,bagus.. sesuai deskripsi,3
+1179,3374,train+val,train+val,False,1.0,True,happy,happy,mantap barangnya,mantap barangnya ??????,2
+1232,3776,train+val,train+val,False,1.0,True,anger,anger,Pengiriman Lama!,Pengiriman lama,2
+1375,1377,test,train+val,True,1.0,True,happy,happy,barang sesuai Terima kasih,"Barang sesuai, Terima kasih",4
+1747,1872,train+val,train+val,False,1.0,False,happy,love,mantap...!!!,mantap??,1
+1871,2055,train+val,train+val,False,1.0,True,love,love,Barang mantap,Barang mantap??????,2
+1922,3007,train+val,train+val,False,1.0,True,happy,happy,Berfungsi dengan baik.,Berfungsi dengan baik,3
+2379,3002,train+val,train+val,False,1.0,True,happy,happy,Barang sesuai,barang sesuai...,2
+2414,2426,train+val,train+val,False,0.857,True,happy,happy,Material Produk Bagus. Kualitas Produk Bagus. Ukuran Produk Sesuai. Produk Original.,Material Produk Bagus Kualitas Produk Bagus Produk Sesuai Produk Original,7
+2424,2461,train+val,train+val,False,1.0,True,happy,happy,Material Produk Bagus Ukuran Produk Sesuai,Material Produk Bagus. Ukuran Produk Sesuai.,5
+2504,4699,train+val,train+val,False,1.0,True,happy,happy,Proses pesanan cepat. Packaging aman ??. Packaging rapi.,"Proses pesanan cepat,Packaging aman ,Packaging rapi",6
+2790,2819,train+val,train+val,False,0.889,True,happy,happy,Jahitannya rapi. Ukuran sesuai. Nyaman dipakai. Modelnya keren,Ukuran sesuai. Modelnya keren ??. Potongannya rapi. Nyaman dipakai. Jahitannya rapi.,8
+2953,4236,train+val,train+val,False,1.0,True,happy,happy,adem bahannya,Bahannya adem.,2
+3286,3309,test,train+val,True,0.917,True,happy,happy,Menggunakan bahan alami. Tidak memicu alergi. Tanpa bahan pengawet. Aman untuk bayi ??.,mantulllll....??????Tidak memicu alergi. Menggunakan bahan alami. Aman untuk bayi ??. Tanpa bahan pengawet.,11
+3332,3339,train+val,train+val,False,1.0,True,happy,happy,Nyaman banget dipakai. Kualitas bahan bagus. Tetap bisa gerak maksimal.,Nyaman banget dipakai Tetap bisa gerak maksimal Kualitas bahan bagus,10

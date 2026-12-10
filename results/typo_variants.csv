@@ -1,0 +1,22 @@
+model,kind,rate,macro_f1,std,retained,reviews_changed_pct
+deployed,clean,0.0,0.6318,0.0,1.0,
+b0,clean,0.0,0.572,0.0,1.0,
+indobert_finetuned,clean,0.0,0.6671,0.0,1.0,
+deployed,vowel/repeat,0.2,0.6118,0.0166,0.968,0.839
+b0,vowel/repeat,0.2,0.5447,0.015,0.952,0.839
+indobert_finetuned,vowel/repeat,0.2,0.6341,0.0192,0.951,0.839
+deployed,keyboard,0.2,0.6082,0.007,0.963,0.836
+b0,keyboard,0.2,0.5449,0.0108,0.953,0.836
+indobert_finetuned,keyboard,0.2,0.6097,0.0169,0.914,0.836
+deployed,transposition,0.2,0.6014,0.0221,0.952,0.841
+b0,transposition,0.2,0.534,0.0026,0.933,0.841
+indobert_finetuned,transposition,0.2,0.6237,0.0067,0.935,0.841
+deployed,missing space,0.2,0.6264,0.0064,0.991,0.808
+b0,missing space,0.2,0.541,0.0042,0.946,0.808
+indobert_finetuned,missing space,0.2,0.6482,0.0093,0.972,0.808
+deployed,phonetic,0.2,0.6228,0.0061,0.986,0.439
+b0,phonetic,0.2,0.5756,0.0056,1.006,0.439
+indobert_finetuned,phonetic,0.2,0.6641,0.0054,0.996,0.439
+deployed,mixed,0.2,0.6165,0.0144,0.976,0.798
+b0,mixed,0.2,0.5428,0.0155,0.949,0.798
+indobert_finetuned,mixed,0.2,0.6449,0.0173,0.967,0.798

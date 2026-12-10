@@ -1,19 +1,12 @@
-# Python 3.10+
-pandas>=2.0.0
-numpy<2.0.0
-scikit-learn>=1.3.0
-lightgbm>=4.0.0
-gensim>=4.3.0
-datasketch>=1.5.0
-joblib>=1.3.0
-
-# Dashboard & Visualization
-matplotlib>=3.7.0
-plotly>=5.18.0
-streamlit>=1.30.0
-
-# Testing
-pytest>=7.4.0
-
-# Huggingface
-huggingface_hub
+# Runtime requirements: the Streamlit app and the classical (scikit-learn) model.
+# This is what a cloud host installs. Research/experiment extras live in requirements-dev.txt.
+#
+# scikit-learn is pinned because models/emotion_model.joblib is a pickled scikit-learn pipeline and must be
+# loaded with the version it was trained with.
+pandas>=2.0,<3
+numpy>=1.26,<2.0
+scikit-learn==1.7.2
+scipy>=1.11
+joblib>=1.3
+streamlit>=1.40
+plotly>=5.18
